@@ -1,0 +1,50 @@
+[
+  {
+    "path": "README.md",
+    "size": 4116,
+    "sha256": "86c231c4a7bf0ee2435295413ad5c7cf567c9426f00b79711ce8eda884b7a8d3",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  },
+  {
+    "path": "config.json",
+    "size": 432,
+    "sha256": "cd85b3d28829722820bcb89a2cfbb4160e55fd359249a3044da724166a8d9688",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  },
+  {
+    "path": "model.safetensors",
+    "size": 812672320,
+    "sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+    "revision": "1483cadb2cb8602ac0376a1beb14c1ffd98917f1"
+  },
+  {
+    "path": "preprocessor_config.json",
+    "size": 368,
+    "sha256": "d11ccb80f15d358a11bdb070e92e2d889005874b7db15823d5f10d9b2533b14a",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  },
+  {
+    "path": "special_tokens_map.json",
+    "size": 409,
+    "sha256": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  },
+  {
+    "path": "spiece.model",
+    "size": 798330,
+    "sha256": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+    "revision": "1483cadb2cb8602ac0376a1beb14c1ffd98917f1"
+  },
+  {
+    "path": "tokenizer.json",
+    "size": 2399357,
+    "sha256": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  },
+  {
+    "path": "tokenizer_config.json",
+    "size": 711,
+    "sha256": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb",
+    "revision": "2a9dfdbdf6e883587be4f5469c4e49184b2cff46"
+  }
+]

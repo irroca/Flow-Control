@@ -1,0 +1,19 @@
+{
+  "experiment": "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "script": "0481359690631fc6fe4e6d5f328574db213dee26047025bf0e18d246747d544d",
+  "dev_only": false,
+  "sizes": [
+    512,
+    256
+  ],
+  "radius": 1,
+  "canny": [
+    100,
+    200
+  ],
+  "resize": "INTER_AREA on RGB",
+  "density_groups": "1024 px control tertiles by split",
+  "empty_policy": "either blank scores zero",
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 971
+}

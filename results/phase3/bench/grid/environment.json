@@ -1,0 +1,65 @@
+{
+ "status": "complete",
+ "start_utc": "2026-12-13T06:54:44.336613+00:00",
+ "lock": "23a31e1854c31171c8fff050f9595f1b1b17a9f1614ccab2e974737855e3a73b",
+ "script": "1ff7f912b70d2b00809bb640468e1eeb383e7179bdf72b335321cc9da2e6b30c",
+ "bench": "b7261ff52f86beb4fbe37ab3aa694ede2dc2806a5c19a42b89b6016b1f7f11ac",
+ "weights": "13018f5e679f26370ea7e137c20007058f18285e6e23fcab0fdf9679cdb6d65e",
+ "device": "NVIDIA L40",
+ "gpu": "2",
+ "pytorch": "2.7.1+cu126",
+ "cuda": "12.6",
+ "driver": "595.112.07",
+ "cpu_threads": 2,
+ "dtype": "torch.float16",
+ "resolution": 1024,
+ "batch": 1,
+ "cfg": 4.5,
+ "control": 0.8,
+ "case": "coco000000454798",
+ "seed": 74123,
+ "noise_hash": "20f1119758676c0fd9b522122f7658784d65532baa6635be4a7f53e2e605f533",
+ "condition_hash": "2e677e65e618d951be5258cbcadc5fe3db3dc9137c2559bbe76d65e4b59ccf35",
+ "text_hash": "0359ead876c50409ca7306271f2d2768b24ed86a9d8fe8bdb5822aecbcdaabce",
+ "pooled_hash": "782c53e17b8edaf775464be62a0f13436d2602bcb8d539d2a69bcc02bf3e0fda",
+ "arms": [
+  "split",
+  "move",
+  "move_conv",
+  "full"
+ ],
+ "rounds": 7,
+ "order_seed": 3578,
+ "timed": "Schedule reset, all forwards, VAE decode, PIL. Inputs precomputed. Conv head resident.",
+ "warmup": {
+  "split": {
+   "n_dit": 6,
+   "n_control": 2,
+   "n_head": 0,
+   "image_hash": "0b7b3768ad5c44a638d200aeea7d2c60cbe0e5335e6ddc3e99f0ae2ea97aa87e"
+  },
+  "move": {
+   "n_dit": 6,
+   "n_control": 2,
+   "n_head": 0,
+   "image_hash": "43d780550203a9b19c156797cf39b82009e2e53a829489bcb9e7266b6d47aa9e"
+  },
+  "move_conv": {
+   "n_dit": 6,
+   "n_control": 2,
+   "n_head": 1,
+   "image_hash": "00c053ab9134ec28b01c3b94b9ed3d9cccbfe51ef2ff70040eca2a7345f19acb"
+  },
+  "full": {
+   "n_dit": 6,
+   "n_control": 6,
+   "n_head": 0,
+   "image_hash": "4976d49c627e5ddbb51c8247d340e8762d3141b5537c70ac6505eeee3de91f76"
+  }
+ },
+ "end_utc": "2026-12-13T06:56:18.932421+00:00",
+ "files": {
+  "summary.csv": "a1d7c12054f78b50dcf1e9a964262cf6db28fee7e82ba986561dfd6397ade354",
+  "raw.csv": "3a10d096c593271b404a49553de176ce625419c73f2947bf9f0007dc4b0bbcb0"
+ }
+}

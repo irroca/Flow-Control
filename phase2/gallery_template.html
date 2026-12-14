@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逐图对照 · 六步生成的控制时机</title>
+<style>
+:root{--ink:#162d32;--muted:#576b70;--line:#d7dfde;--paper:#f5f7f5;--a:#136e65;--b:#a2481c}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1184px;margin:auto;padding:32px 26px 38px}
+header,nav,.controls,.case,figcaption,.table-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:19px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,3vw,29px);font-weight:650;letter-spacing:-.03em}
+h2{font-size:18px}.tag{font:600 11px/1.8 ui-monospace,monospace;color:var(--a);letter-spacing:.13em}
+small,.note,#count,#density,.label{color:var(--muted);font-size:13px}
+a{color:var(--a);text-underline-offset:3px}
+nav{justify-content:start;padding:18px 0 12px;flex-wrap:wrap}
+.controls,.case{gap:6px}nav .controls{margin-left:auto}
+button,select{background:white;border:1px solid #c5cecd;color:var(--ink);border-radius:7px;padding:7px 10px;font-family:inherit;line-height:1.4;font-weight:500;min-height:37px;cursor:pointer;font-size:14px}
+button:hover,select:hover{border-color:var(--a)}
+button:focus-visible,select:focus-visible{outline:3px solid #70bdb2;outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+#prompt{font-size:16px;min-height:28px;margin-bottom:14px}
+section.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+figure{min-width:0}figcaption{margin-bottom:9px;min-height:38px;font-weight:600}
+figcaption select{max-width:calc(100% - 36px);flex:1;color:inherit;font-weight:550}
+.badge{border-radius:7px;font:bold 15px/30px ui-monospace,monospace;width:30px;display:inline-block;text-align:center;color:white}
+.aa{color:var(--a)}.bb{color:var(--b)}.aa .badge{background:var(--a)}.bb .badge{background:var(--b)}
+.frame{aspect-ratio:1;background:#e3e8e7;overflow:hidden;border-radius:9px;display:grid;place-items:center;color:var(--muted)}
+.frame img{display:block;width:100%;height:100%;object-fit:contain;grid-area:1/1}
+.frame:empty::before{content:"此项暂无图片"}
+.table-head{margin:22px 0 10px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:7px 14px;border-bottom:1px solid #e4e8e7}
+th{font-weight:550}th:first-child{text-align:left}thead{background:#e7edeb}
+td:nth-child(4){background:#f1f5f4;font-weight:550}
+td:last-child,th:last-child{text-align:left;color:var(--muted);width:47%;font-size:13px}
+footer{margin-top:15px}.note{margin-top:5px}
+@media(max-width:790px){
+main{padding:18px 13px}header{align-items:start}header>div:last-child{text-align:right}
+section.images{gap:10px}.table-head{gap:4px}th,td{padding:7px 6px}nav .controls{margin-left:0}
+td:last-child,th:last-child{width:34%}figcaption{gap:4px;flex-wrap:wrap}
+}
+@media(max-width:620px){
+main{max-width:480px}header{display:block}.tag{font-size:10px}header>div:last-child{text-align:left}
+section.images{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure:first-child{grid-column:1/-1;width:55%;margin:auto}
+figcaption{font-size:13px}figcaption select{padding:5px 3px;font-size:12px;max-width:calc(100% - 25px)}
+.badge{width:21px;line-height:24px;font-size:12px}#prompt{font-size:14px}
+nav{gap:8px}.controls,.case{flex-wrap:wrap}.case{width:100%}#sample{flex:1;min-width:0}
+table,thead,tbody,tr{display:block}tr{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr}
+td,th{font-size:13px;border:none}th:last-child{display:none}
+td:last-child{width:100%;grid-column:1/-1;padding-top:1px;border-bottom:1px solid var(--line);font-size:12px}
+}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+label{font-size:13px;color:var(--muted)}
+#prompt{margin:0 0 2px}#notice{margin:0 0 14px}
+input{border:1px solid #c5cecd;padding:9px 10px;min-height:37px;border-radius:7px;min-width:100px;flex:1;font:inherit;font-size:14px}
+nav{padding-bottom:10px}#list{max-width:100%;min-width:0}#status{font-size:13px;color:var(--muted)}
+.filters{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}
+#pair{font-variant-numeric:tabular-nums}
+figcaption{margin-bottom:7px;align-items:center}
+figure .keys{height:23px;display:flex;gap:4px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}
+.keys span{display:inline-block;text-align:center;line-height:20px;font-weight:550;flex:1;border-radius:3px;background:#e6ebe9;font-size:12px}
+.keys .fresh{background:#295b55;color:white}.keys .reuse{background:#c6e4dc;color:#144741}
+#filtering{font-size:13px;margin:0 0 12px;color:var(--muted)}
+#filtering[hidden]{display:none}
+summary{cursor:pointer;font-weight:600}details{padding:8px 0;color:var(--muted);font-size:13px}
+#labels{font-size:13px;color:var(--muted);margin-top:4px}
+#labelControl{font-size:12px}
+@media(max-width:620px){
+ #list{width:calc(100% - 90px)}.case{flex-wrap:nowrap}.controls{width:100%}
+ #status{font-size:12px}#sort{flex:1}.filters{gap:5px}.filters input{width:100%;flex-basis:100%}
+ figure:first-child{width:65%}#labelControl{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><div class="tag">SD 3.5 MEDIUM　/　COCO VAL 2017</div><h1>六步生成的控制时机</h1></div>
+ <div><span id="count"></span>　<a href="rows.csv">逐图指标 CSV</a></div>
+</header>
+<div class="filters">
+ <select id="split" aria-label="数据划分"></select>
+ <select id="sort" aria-label="按方案 B 相对 A 的变化排序">
+  <option value="">按样本顺序浏览</option>
+  <option value="net_f1">校正 F1 下降最多</option>
+  <option value="siglip">SigLIP 下降最多</option>
+  <option value="f1">边缘 F1 下降最多</option>
+ </select>
+ <input id="query" type="search" placeholder="查样本编号、种子或英文描述" aria-label="搜索样本">
+ <button id="reset" type="button">清除筛选</button>
+</div>
+<nav aria-label="样本">
+ <div class="case">
+  <button type="button" id="prev" aria-label="上一个样本">←</button>
+  <select id="list" aria-label="样本及种子"></select>
+  <button type="button" id="next" aria-label="下一个样本">→</button>
+ </div>
+ <div class="controls">
+  <span id="status" aria-live="polite"></span>
+  <button type="button" id="swap">交换 A / B</button>
+ </div>
+</nav>
+<p id="filtering" hidden></p>
+<p id="prompt" lang="en"></p>
+<p class="note" id="notice">英文描述来自 COCO 原图。中心裁剪可能移除部分描述对象，解读图文分数时请核对边缘图。</p>
+<section class="images" aria-label="同图同种子对照">
+ <figure><figcaption>输入边缘图 <span id="density"></span></figcaption>
+ <div id="control" class="frame"></div><div id="labelControl" class="keys"></div></figure>
+ <figure><figcaption class="aa"><label for="a" class="badge">A</label><select id="a"></select></figcaption>
+ <div id="left" class="frame"></div><div id="akeys" class="keys"></div></figure>
+ <figure><figcaption class="bb"><label for="b" class="badge">B</label><select id="b"></select></figcaption>
+ <div id="right" class="frame"></div><div id="bkeys" class="keys"></div></figure>
+</section>
+<p id="labels">时间步从左到右，深绿表示计算控制残差，浅绿表示复用，灰色表示关闭。两项等积分方案将 ∑|Δσ|w 调到与前两步方案相同。</p>
+<div class="table-head"><h2>同图同种子差值</h2><small id="pair"></small></div>
+<table>
+ <thead><tr><th scope="col">指标</th><th scope="col" class="aa">A</th><th scope="col" class="bb">B</th><th scope="col">B − A</th><th scope="col">如何解读</th></tr></thead>
+ <tbody id="scores"></tbody>
+</table>
+<footer>
+<p class="note" id="method"></p>
+<p class="note">按退化排序时只比较当前 A、B 都有有效分数的记录，最不利于 B 的样本排在前面。单个案例不能代表整体效果。空缺项显示为 —。</p>
+<details><summary>图像与标注来源</summary>
+ <p>输入边缘图取自 COCO val2017 中以 <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> 发布的照片，经过中心裁剪、缩放与 Canny 处理。图像描述来自 COCO Captions，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 提供。页面只加载边缘图和生成结果的缩略图。</p>
+ <p id="credit"></p>
+</details>
+</footer>
+</main>
+<script id="data" type="application/json">__PHASE2_DATA__</script>
+<script>
+"use strict";
+const $ = id=>document.getElementById(id);
+const data = JSON.parse($("data").textContent);
+const definitions = {
+ front:["前两步","110000"], mid:["中间两步","001100"], back:["最后两步","000011"],
+ mid_eq:["中间两步 · 等积分","001100"], back_eq:["最后两步 · 等积分","000011"],
+ off:["关闭控制","000000"], full:["全程控制","111111"], spread:["第 1、4 步","100100"],
+ hold:["第 1、4 步刷新并复用","122122"]
+};
+const splits={dev:"开发集",test:"测试集"};
+const metrics = [
+ ["net_f1","校正 F1 ↑","边缘 F1 减去环移 F1，帮助识别密集纹理的偶然重合。"],
+ ["siglip","SigLIP ↑","图文特征的余弦相似度，越高通常越贴近描述。"],
+ ["f1","边缘 F1 ↑","生成图与输入图的边缘匹配程度。"],
+ ["shift_f1","环移 F1","将生成图的边缘环移四次后，取匹配分数的平均值。"]
+];
+const menu=(id,values,label,selected)=>{
+ const s=$(id);
+ s.replaceChildren(...values.map((v,i)=>new Option(label(v,i),v)));
+ if(values.includes(selected))s.value=selected;
+};
+const fmt=(v,k,delta=false)=>{
+ if(v==null)return "—";
+ const digits=4;
+ const n=Number(v.toFixed(digits));
+ return (delta&&n>0?"+":"")+n.toFixed(digits);
+};
+const armName=a=>definitions[a]?definitions[a][0]+" · "+a:a;
+const diff=(pair,k)=>{
+ const a=pair.arms[$("a").value]?.[k],b=pair.arms[$("b").value]?.[k];
+ return a==null||b==null ? null : b-a;
+};
+function renderImage(id,path,alt){
+ const box=$(id);
+ box.replaceChildren();
+ if(!path)return;
+ const im=new Image();
+ im.alt=alt;
+ im.onerror=()=>im.remove();
+ im.src=path;
+ box.append(im);
+}
+function schedule(id){
+ const box=$(id+"keys");
+ box.replaceChildren();
+ const seq=definitions[$(id).value]?.[1]||"";
+ [...seq].forEach((v,i)=>{
+  const cell=document.createElement("span");
+  cell.className=["","fresh","reuse"][v];
+  cell.textContent=i+1;
+  cell.title="第 "+(i+1)+" 步 · "+["关闭","计算","复用"][v];
+  box.append(cell);
+ });
+}
+let shown=[];
+function draw(){
+ const p=shown[$("list").selectedIndex];
+ const a=p?.arms[$("a").value],b=p?.arms[$("b").value];
+ $("prompt").textContent=p?.prompt|| (p ? "该图没有英文描述" : "没有匹配的记录，请更改方案或筛选条件。");
+ $("density").textContent=p?.density==null?"":"密度 "+(p.density*100).toFixed(2)+"%";
+ $("labelControl").textContent=p ? (splits[p.split]||p.split)+" · 生成分辨率 "+data.resolution+"²" : "";
+ renderImage("control",p?.control,"输入 Canny 边缘图");
+ renderImage("left",a?.image,"A · "+$("a").value);
+ renderImage("right",b?.image,"B · "+$("b").value);
+ schedule("a");schedule("b");
+ $("pair").textContent=!p ? "暂无记录" : (a&&b ? "A · "+$("a").value+"　/　B · "+$("b").value : "当前样本缺少所选方案，已有 "+Object.keys(p.arms).join("、"));
+ $("scores").replaceChildren();
+ for(const [key,title,desc] of metrics){
+  const tr=document.createElement("tr");
+  [title,fmt(a?.[key],key),fmt(b?.[key],key),fmt(p?diff(p,key):null,key,true),desc].forEach((value,i)=>{
+   const cell=document.createElement(i?"td":"th");
+   if(!i)cell.scope="row";
+   cell.textContent=value;
+   tr.append(cell);
+  });
+  $("scores").append(tr);
+ }
+ $("credit").textContent=p ? "样本 "+p.id+" · 标注 "+(p.caption??"—")+" · 来源 "+(p.source||"见样本清单") : "";
+}
+function refresh(keep=false){
+ const prev=shown[$("list").selectedIndex], k=$("sort").value;
+ const query=$("query").value.toLowerCase().trim();
+ const subset=data.pairs.filter(p=>(!$("split").value||p.split===$("split").value)
+    &&[p.id,p.seed,p.prompt].join(" ").toLowerCase().includes(query));
+ shown=subset;
+ if(k){
+  shown=subset.filter(p=>diff(p,k)!=null).sort((l,r)=>diff(l,k)-diff(r,k));
+ }
+ menu("list",shown.map((_,i)=>String(i)),(_,i)=>{
+  const p=shown[i];
+  return (i+1)+" · "+p.id+" / "+p.seed+(k?"　Δ "+fmt(diff(p,k),k,true):"");
+ },keep?String(shown.indexOf(prev)):"0");
+ $("status").textContent=shown.length+" / "+subset.length+(k?" 组可配对":" 组图与种子");
+ $("list").disabled=!shown.length;
+ $("prev").disabled=$("next").disabled=shown.length<2;
+ $("filtering").hidden=!k;
+ if(k){
+  const count=shown.filter(p=>diff(p,k)<0).length;
+  $("filtering").textContent="按 B − A 排序，"+count+" 组分数下降。其余可配对记录排在后面。";
+ }
+ draw();
+}
+function reset(){
+ $("split").value="";$("query").value="";$("sort").value="";refresh();
+}
+function move(delta){
+ if(!shown.length)return;
+ $("list").selectedIndex=($("list").selectedIndex+delta+shown.length)%shown.length;
+ draw();
+}
+$("count").textContent=data.n_images+" 张输入图 · "+data.count+" 条结果";
+$("method").textContent="原尺寸下的边缘匹配容差为 "+data.radius+" 像素。校正 F1 可为负值。不同方案共享部分计算，CSV 中的 seconds 仅记录新增计算耗时。请用独立测速结果比较延迟。";
+menu("split",["",...new Set(data.pairs.map(p=>p.split).filter(Boolean))],s=>splits[s]||s||"全部样本","");
+if(data.pairs.some(p=>p.split==="test")) $("split").value="test";
+const first=data.pairs[0].arms;
+const choices=data.order.filter(k=>first[k]);
+const start=choices.includes("back_eq")?"back_eq":choices[0];
+const alternative=["front","full",...choices].find(k=>k!==start&&choices.includes(k))||data.order.find(k=>k!==start);
+menu("a",data.order,armName,start);
+menu("b",alternative?data.order:[""],v=>v?armName(v):"暂无对照",alternative);
+$("b").disabled=$("swap").disabled=$("sort").disabled=!alternative;
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
+$("list").onchange=draw;
+$("sort").onchange=$("split").onchange=$("query").oninput=()=>refresh();
+$("reset").onclick=reset;
+let prior=[$("a").value,$("b").value];
+function change(){
+ if($("a").value===$("b").value){
+  $("a").value=prior[1];$("b").value=prior[0];
+ }
+ prior=[$("a").value,$("b").value];
+ refresh(!$("sort").value);
+}
+$("swap").onclick=()=>{[$("a").value,$("b").value]=[$("b").value,$("a").value];change()};
+$("a").onchange=$("b").onchange=change;
+refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "relocate",
+  "split": "dev",
+  "replicas": 1,
+  "arms": [
+    "hold",
+    "split",
+    "conv",
+    "merged",
+    "first2",
+    "move",
+    "move_conv",
+    "full30"
+  ]
+}

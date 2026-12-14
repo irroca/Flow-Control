@@ -1,0 +1,100 @@
+{
+ "lock": "9b0b48e481ab555e9c61945fdf2d3ea8ce36fbe009f0d25f7d6304a0fa3a3f34",
+ "id": "coco000000552883",
+ "seed": 110750,
+ "arms": {
+  "split": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "c1a9bad79607dafb06323c1507744c8e3c30285c70be239638184b9ef2731d19",
+   "metadata": "2529315d9088acf335ea4f7a222306ac4ac5fcaeccdff1938ff51526a55c3be7",
+   "sigmas": [
+    1.0,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.21611253917217255,
+    0.0
+   ]
+  },
+  "move": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "383f04ad73d7e28342cf353f485b12471a5abe929de9076196e178eba2b983d3",
+   "metadata": "9a8df3a87bd18660ea210d22d10aea195ac1c9b1800baa311092d9f806e831ac",
+   "sigmas": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+   ]
+  },
+  "move_conv": {
+   "calls": [
+    6,
+    2,
+    1
+   ],
+   "rgb": "d33fe61ef4eb10dda495b43e749048b4b3ae4b22b9ed918a6189b9cc936b86ed",
+   "metadata": "53bd25c083295dbe6b607c00bf0c863445d1fde77c9883d5c459aa72b86f2f77",
+   "sigmas": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+   ]
+  },
+  "full": {
+   "calls": [
+    6,
+    6,
+    0
+   ],
+   "rgb": "5054adbfc182e58b1d70577b827c1a657f97141388ffd7e6c73ce2105cf5cb0b",
+   "metadata": "77adcc8efc313bdbea78c6b4af07c8dae54d0781b739b59ac2b67f27bc23db65",
+   "sigmas": [
+    1.0,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.008928571827709675,
+    0.0
+   ]
+  }
+ },
+ "physical_calls": {
+  "split": [
+   6,
+   2,
+   0
+  ],
+  "pair": [
+   6,
+   2,
+   1
+  ],
+  "full": [
+   6,
+   6,
+   0
+  ]
+ },
+ "noise_hash": "2d8cc5953daf7ae91c5849c4badd2a14d87acdd974bde3771cb5e00dde137d5e",
+ "condition_hash": "b29fedc612b7e8ed8f3d12af8e266c0ba2efe4654c00fbdfa0d2a7f0ac4c60bd",
+ "text_hash": "2aafb2282e81aac434eef52c9162095b348a8d36afa2ed81c22fda42d7fc339b",
+ "pooled_hash": "e4cf25dffa26f74a5be2890a8bc2fff4a22b82c2cd53d9afe23fa49ed1a56855"
+}

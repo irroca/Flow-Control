@@ -1,0 +1,127 @@
+{
+ "primary": {
+  "net_512": {
+   "split": "test",
+   "arm_a": "conv",
+   "arm_b": "split",
+   "metric": "net_512",
+   "n_images": 32,
+   "delta": 0.0029938399764731314,
+   "low": 0.0010315129500804493,
+   "high": 0.005162733300988783,
+   "wins": 16,
+   "ties": 0,
+   "losses": 16
+  },
+  "siglip": {
+   "split": "test",
+   "arm_a": "conv",
+   "arm_b": "split",
+   "metric": "siglip",
+   "n_images": 32,
+   "delta": -0.0005689434474334121,
+   "low": -0.002707768451728043,
+   "high": 0.0015422002761624697,
+   "wins": 15,
+   "ties": 0,
+   "losses": 17
+  },
+  "net_f1": {
+   "split": "test",
+   "arm_a": "conv",
+   "arm_b": "split",
+   "metric": "net_f1",
+   "n_images": 32,
+   "delta": 0.0054074319542572625,
+   "low": 0.0027885066845263064,
+   "high": 0.007941398896635997,
+   "wins": 25,
+   "ties": 0,
+   "losses": 7
+  }
+ },
+ "structure_and_text_preserved": true,
+ "text_improved": false,
+ "joint": {
+  "both": 6,
+  "structure_only": 10,
+  "text_only": 9,
+  "neither": 7
+ },
+ "leave_one_range": {
+  "net_512": [
+   0.002510764211828703,
+   0.00322449604807878
+  ],
+  "siglip": [
+   -0.0009752896524244739,
+   -6.470228395154399e-05
+  ],
+  "net_f1": [
+   0.004949233405864281,
+   0.006180656949686869
+  ]
+ },
+ "by_replica": [
+  {
+   "replica": 0,
+   "delta": {
+    "net_512": 0.004111202570627875,
+    "siglip": -0.0004554043407551944,
+    "net_f1": 0.007393850238223288
+   },
+   "wins": {
+    "net_512": 19,
+    "siglip": 15,
+    "net_f1": 25
+   }
+  },
+  {
+   "replica": 1,
+   "delta": {
+    "net_512": 0.0018764773823183858,
+    "siglip": -0.0006824825541116297,
+    "net_f1": 0.0034210136702912406
+   },
+   "wins": {
+    "net_512": 17,
+    "siglip": 16,
+    "net_f1": 25
+   }
+  }
+ ],
+ "selected": [
+  "coco000000190140",
+  "coco000000314251",
+  "coco000000507015"
+ ],
+ "lock": "59734d5c531f0368aa3127f8b5c6d3481557d994bde51d253e80e58020f9be4b",
+ "verified_rows": 576,
+ "teacher_velocity": {
+  "hold": {
+   "mse": 0.018840338438167237,
+   "reduction": 0.0,
+   "wins_in_64": 0
+  },
+  "linear": {
+   "mse": 0.007788329850882292,
+   "reduction": 0.5866141217981258,
+   "wins_in_64": 63
+  },
+  "point": {
+   "mse": 0.0065245624573435634,
+   "reduction": 0.65369186552796,
+   "wins_in_64": 63
+  },
+  "conv": {
+   "mse": 0.005318816165527096,
+   "reduction": 0.7176899882672966,
+   "wins_in_64": 64
+  },
+  "cache": {
+   "mse": 0.018549087624705862,
+   "reduction": 0.015458894988391036,
+   "wins_in_64": 60
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "checks": {
+    "controls": {
+      "by_run": {
+        "budget": 24,
+        "phase2": 320,
+        "phase2-color": 22,
+        "pilot": 24
+      },
+      "matched_control_png": 390,
+      "regenerated_sources": 332
+    },
+    "inputs": {
+      "caption_cache_verified": true,
+      "matched_crops": 1304,
+      "photos": 652
+    },
+    "models": {
+      "by_model": {
+        "base": 28,
+        "control": 4,
+        "siglip": 8
+      },
+      "bytes": 22020885219,
+      "files": 40,
+      "matched_lock_and_models_json": true
+    },
+    "paths": {
+      "exact_file_set": true,
+      "matched_receipts": 10,
+      "matched_sizes": 15246,
+      "runs_json": 6860,
+      "runs_png": 7250,
+      "scope": "runs/, three experiment caches and retrain/. Excludes records and model files."
+    },
+    "plan": {
+      "batches": {
+        "dev": 832,
+        "early": 1056,
+        "edited": 22,
+        "extra": 486,
+        "features": 121,
+        "grid": 1024,
+        "main": 6400,
+        "p0": 3400,
+        "students": 1264,
+        "text": 641
+      },
+      "controls": 390,
+      "files_excluding_records": 15246,
+      "generated": 6860,
+      "phase2_score_files": 320,
+      "teacher_samples": 72,
+      "text_files": 663,
+      "unique_rgb": 6540
+    },
+    "scores": {
+      "identical_original_rgb_references": true,
+      "matched_caches": 320,
+      "matched_rows": 2880,
+      "scope": "Replayed cache vs raw JSON, blocks.csv and traces.json. Metrics compared separately."
+    },
+    "text": {
+      "dtype": "float16",
+      "historical_cfg_hashes": {
+        "pooled": 592,
+        "tokens": 614
+      },
+      "negative_included": true,
+      "replay_comparisons": {
+        "edited_records": 88,
+        "train_pairs": 48
+      },
+      "scope": "Original records omit 48 training prompt hashes and 22 edited pooled hashes. These are cross-checked against replay metadata only in the full text stage.",
+      "tensor_files": 663
+    }
+  },
+  "errors": {},
+  "requested": [
+    "plan",
+    "inputs",
+    "models",
+    "paths",
+    "controls",
+    "text",
+    "scores"
+  ],
+  "status": "verified"
+}

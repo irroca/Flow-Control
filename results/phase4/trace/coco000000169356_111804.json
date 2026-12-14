@@ -1,0 +1,100 @@
+{
+ "lock": "9b0b48e481ab555e9c61945fdf2d3ea8ce36fbe009f0d25f7d6304a0fa3a3f34",
+ "id": "coco000000169356",
+ "seed": 111804,
+ "arms": {
+  "split": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "839ff4a5fdedc3ea4bb8a2969f08909b8825a7cfc0090c712e6df40ba2e6f752",
+   "metadata": "afa3e4f4812a00102ad07c9c105d9860a11ee983dece5a9adea2cd8fdd9ea212",
+   "sigmas": [
+    1.0,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.21611253917217255,
+    0.0
+   ]
+  },
+  "move": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "29d6c0bdf05d987f75195958b7b75bca04af66975ecc4d0cd7fd5b9a0dd84a16",
+   "metadata": "b8ff2a3aceaa321dbb7f6f6e7d5a1d7b4b73a62bcaddf88df4650fb8cc745955",
+   "sigmas": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+   ]
+  },
+  "move_conv": {
+   "calls": [
+    6,
+    2,
+    1
+   ],
+   "rgb": "f9fa97dbc34207fa1cf0611e10e9c12d632af8f4fda3d49df6b4a43dd6a1fbff",
+   "metadata": "ebe4c176b54f1e2b241c200f59e0669bf31e1a6011dbd902fb6a907190475f59",
+   "sigmas": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+   ]
+  },
+  "full": {
+   "calls": [
+    6,
+    6,
+    0
+   ],
+   "rgb": "ea72d7d78861a7a2f7a1113c17eedc779e217f3874115f90248e96ccd591b4b3",
+   "metadata": "655d10ddddb39af005f22d2aacd9a838ab25c122eb319ec91b67b8e692980694",
+   "sigmas": [
+    1.0,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.008928571827709675,
+    0.0
+   ]
+  }
+ },
+ "physical_calls": {
+  "split": [
+   6,
+   2,
+   0
+  ],
+  "pair": [
+   6,
+   2,
+   1
+  ],
+  "full": [
+   6,
+   6,
+   0
+  ]
+ },
+ "noise_hash": "ea268ef9ad514bd0caba9fba56acf192cec648f78c67102b87aa2f5a9efee1d4",
+ "condition_hash": "879536dc717c3daaaa54e7227a9b738dc64a8d9ab45d027e7b5e8a13e58450fc",
+ "text_hash": "703bd363887a2d8b3b44e30b9477814937e2b41276096adc6fc46d7931eff1a3",
+ "pooled_hash": "7ec854a4203ef2f7d430c4f0bf5cd5c3e68e9d12193670437d66b23de1c2b2cc"
+}

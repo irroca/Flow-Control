@@ -1,0 +1,351 @@
+{
+ "arm": "point",
+ "kind": "point",
+ "target": "held4",
+ "width": 48,
+ "weights_sha256": "327f2a72f3c73f2d6b55474c391874f6e883e4fdd88078e0427cbd1b90c635c3",
+ "parameters": 1296,
+ "config": {
+  "seed": 6717,
+  "steps": 1200,
+  "batch": 4,
+  "every": 40,
+  "lr": 0.002,
+  "width": 48,
+  "weight_decay": 0.01,
+  "arms": {
+   "linear": [
+    "scalar",
+    "held4"
+   ],
+   "point": [
+    "point",
+    "held4"
+   ],
+   "conv": [
+    "spatial",
+    "held4"
+   ],
+   "cache": [
+    "spatial",
+    "fresh1"
+   ]
+  }
+ },
+ "version": [
+  "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "929811fe30a9ddc15017cc76a1779205eb565294b83bb7baca4343fa98fd5051",
+  "ad27527103bf91e09e241c8d63c8e672121398559dae59c9944f1ba249d81deb",
+  "f03c520083feb060a5a9ade9fddb676b3c3e6bf73aed35a59af6ad06e0908e2b",
+  "f9e8e88bb3a5728b728940efdcefb6b0b956330beb41bc53d6036b61970c7f04"
+ ],
+ "code": {
+  "configs/phase3_train.json": "16faa8a3399c9a724f028cdd92cba0bd85c0339b665d82b952f689ec4f5159c9",
+  "phase3/learner.py": "08ae91e39cb7190f2b691e573c005c4519871dabbb5f536ef631b08f0ad877dd"
+ },
+ "train_file_sha256": "b0fd4eb5767fc2303166e0efc21f6b0b95d3c5da2649a0479f26bb0ffd83cc36",
+ "sources": {
+  "train": [
+   {
+    "id": "coco000000434479",
+    "seed": 93821,
+    "sha256": "c16c12b2f64c9296f9a7deaacfb2a8cc8818e47393e19dde8cc6d0b7709bb537"
+   },
+   {
+    "id": "coco000000312720",
+    "seed": 93822,
+    "sha256": "b2f605f6704565b279f666b771d61305527dc15da25334a0cadeed0488565e18"
+   },
+   {
+    "id": "coco000000013659",
+    "seed": 93823,
+    "sha256": "f4b87b8e2129694426784865f7f12223c4d09f32d1a5466d3a26689752202fa4"
+   },
+   {
+    "id": "coco000000338191",
+    "seed": 93824,
+    "sha256": "69c9b7408e971b9d8825c4aacac75ce99804d5780ee59d3f7579231ebc45362c"
+   },
+   {
+    "id": "coco000000578922",
+    "seed": 93825,
+    "sha256": "1c1cfddd3c85b1d5558285c32db604bceb4d8b5b707d92c5f3acc6202e77ad34"
+   },
+   {
+    "id": "coco000000058636",
+    "seed": 93826,
+    "sha256": "4d397068e0014644b6cd679b7a356e58a49806d40dd1143674e88f7236124c7b"
+   },
+   {
+    "id": "coco000000464872",
+    "seed": 93827,
+    "sha256": "9362e3d9a99dd762bdd20937f83aa42cdf9ab14970f2fa6b5b85efc1217308b6"
+   },
+   {
+    "id": "coco000000274460",
+    "seed": 93828,
+    "sha256": "804ddb5c3a6396b2637d6cf0bfa62430f774c55fb537e85f3f2e01e655fbf484"
+   },
+   {
+    "id": "coco000000490515",
+    "seed": 93829,
+    "sha256": "d9155e7f990e2232496597f8911af6f6881d2edd15203e437fcdde53575354a7"
+   },
+   {
+    "id": "coco000000571857",
+    "seed": 93830,
+    "sha256": "cfa02cc31737574ec5d33fe621a852902ca35a6a5a8abb03c15c0b3d1cc9a612"
+   },
+   {
+    "id": "coco000000352760",
+    "seed": 93831,
+    "sha256": "e1912e33dcbf057000c78d2b59abff6714f90fa6506efaed096e4b5fbdcae701"
+   },
+   {
+    "id": "coco000000383842",
+    "seed": 93832,
+    "sha256": "3d11a4edf91011116484753dff421b3eb9e5697ea15ee468753e129496b756ab"
+   },
+   {
+    "id": "coco000000392818",
+    "seed": 93833,
+    "sha256": "1dc9b41832cdb6bf19b5a7efa87006e594c4d3b8903d1bb6746b7a58c52b41fb"
+   },
+   {
+    "id": "coco000000231747",
+    "seed": 93834,
+    "sha256": "e56217f3e973eb201e4af8af0b2f1d2a7f11353bf1a7d4315ae4372fbd2558ba"
+   },
+   {
+    "id": "coco000000045070",
+    "seed": 93835,
+    "sha256": "7068dfc15ab651b562ef2c7152df03caaaa2adda74e686753d79edf3b42220ed"
+   },
+   {
+    "id": "coco000000154000",
+    "seed": 93836,
+    "sha256": "2e73274743fe9e0d8013b39485bef59ef490eaf83aa5e8a34c5d5b4d67c1afb0"
+   },
+   {
+    "id": "coco000000007574",
+    "seed": 93837,
+    "sha256": "1322a92b54e0c99bfd69118620458a120583e3ba26e62e4a73a64d7921de5e66"
+   },
+   {
+    "id": "coco000000382734",
+    "seed": 93838,
+    "sha256": "c77765157a03a6e0f73dfd31da7424cf9a253c2c0a4235a14f7974aa25bf48fa"
+   },
+   {
+    "id": "coco000000163155",
+    "seed": 93839,
+    "sha256": "e0f1dac073979c0e02a799c2932547e13796bffe35b93e52f895bb731a15f2cf"
+   },
+   {
+    "id": "coco000000455085",
+    "seed": 93840,
+    "sha256": "da9e553d9846f90c58f405459ddb4093f8db7448ac491595c496b60b19066fa5"
+   },
+   {
+    "id": "coco000000389812",
+    "seed": 93841,
+    "sha256": "c5ce5826e61ce92ec3b3eac2827d8b4c03850d0bda6c64acb44aeeb6a9953e58"
+   },
+   {
+    "id": "coco000000378244",
+    "seed": 93842,
+    "sha256": "91b664df6333d50834ca8c329de800d30d98a8c9c3bcd6ac5af2cb940fdb8ffa"
+   },
+   {
+    "id": "coco000000268375",
+    "seed": 93843,
+    "sha256": "2cf218acfeaeec7f52f9df1af220be7d39de7a387108350a080407afc6c1d7d6"
+   },
+   {
+    "id": "coco000000015517",
+    "seed": 93844,
+    "sha256": "ac07487d2f662f17b72824d7e7b7cce0e9e88b581bfddc371f38b54afc4f57bd"
+   },
+   {
+    "id": "coco000000527427",
+    "seed": 93845,
+    "sha256": "3f76c3018fdb5b4076e08df2cbf88f621c9358278234aeb48758d54f6bbac5c5"
+   },
+   {
+    "id": "coco000000253835",
+    "seed": 93846,
+    "sha256": "f51f6ce69cf09458a384d2ba08470fc0265a47c7fffa1e93bd54be0820c0c6fe"
+   },
+   {
+    "id": "coco000000090108",
+    "seed": 93847,
+    "sha256": "96b8e34416e712bcd2e18865fe1b4168bb646368bad42b1d54671b4cac155e40"
+   },
+   {
+    "id": "coco000000168883",
+    "seed": 93848,
+    "sha256": "f35154faf0427fb17f7be4ae590c155c3d8c0b70373f6c9ba9ac4d7d487c99f3"
+   },
+   {
+    "id": "coco000000301135",
+    "seed": 93849,
+    "sha256": "384f6de551ab54bd5f64edf1832e7d78d4ed04ffd0898a59ebd63cd78957082c"
+   },
+   {
+    "id": "coco000000475678",
+    "seed": 93850,
+    "sha256": "26ac92326a3af77e31d1be2fd7948dbeb1596f9a6bacff674c0109419266ddc1"
+   },
+   {
+    "id": "coco000000080671",
+    "seed": 93851,
+    "sha256": "f8672257bcb58f0347a6ce4a914f151a9dc0c9981fcf6e086298e34e9c3db29f"
+   },
+   {
+    "id": "coco000000456496",
+    "seed": 93852,
+    "sha256": "b51be014a59ef02b6653ed6392267bcce46f2183ce763d2047c7f9570fabb0c7"
+   },
+   {
+    "id": "coco000000188465",
+    "seed": 93853,
+    "sha256": "ea33e0e583941dc3d7a99def12e9c4a712f3dde5625d9e2a49821f38e6152397"
+   },
+   {
+    "id": "coco000000290081",
+    "seed": 93854,
+    "sha256": "2e051c246f358fc3fc53c6ea046ceb150c0fd20fe1ac333c8c5112b6e2bb955f"
+   },
+   {
+    "id": "coco000000085772",
+    "seed": 93855,
+    "sha256": "34d3919eddb11796d567a1d6f3a9be5278b49d68b1ef59d99d73fa1e68db6a7a"
+   },
+   {
+    "id": "coco000000462614",
+    "seed": 93856,
+    "sha256": "929827fc60803d95f3cf6e122ada50406fa8b3304ba23333d687cac8abbf2c0e"
+   },
+   {
+    "id": "coco000000343149",
+    "seed": 93857,
+    "sha256": "d8429095dbe1dbd05eb204e15153a7d46e35401a9b6486dbfd91165afd506e44"
+   },
+   {
+    "id": "coco000000356505",
+    "seed": 93858,
+    "sha256": "ce064b05c6f1eb5d8be87ba7c5755b8620e156fd1ddc0ec782d80e13c34e05e5"
+   },
+   {
+    "id": "coco000000276707",
+    "seed": 93859,
+    "sha256": "115b6f4c38fbfd21eda38d46f8435a633bd1d93c7034b910f202790361848fab"
+   },
+   {
+    "id": "coco000000160666",
+    "seed": 93860,
+    "sha256": "2cb790dff5305ad0b3d9a2d129920b572581ee909354974b49c0cbc9df0900b4"
+   },
+   {
+    "id": "coco000000166918",
+    "seed": 93861,
+    "sha256": "82436df3013c3b0f12f133f0d805497f56b89cb8f63a00545448172c64056900"
+   },
+   {
+    "id": "coco000000250137",
+    "seed": 93862,
+    "sha256": "ea30f7b0f8750dedcb109205370034991143c6468301623b676b3b29b19b4b95"
+   },
+   {
+    "id": "coco000000181816",
+    "seed": 93863,
+    "sha256": "927a71b61efd11846ffa6a4fb66d23d380b1c783ed2c9bec09b494be5d79cc9a"
+   },
+   {
+    "id": "coco000000356424",
+    "seed": 93864,
+    "sha256": "9c0e8d67cd2395f315a68c183f70ddc61bffaa3ef1024525446bd2dbf11e7473"
+   },
+   {
+    "id": "coco000000427034",
+    "seed": 93865,
+    "sha256": "6715d4bb3ab10723474a64353b93b789ebc1a527c85f261c01b5290212049fa4"
+   },
+   {
+    "id": "coco000000242946",
+    "seed": 93866,
+    "sha256": "eb7cf32c63faceb0eb0b4934c1910ee32860391edd157d1a174ae845800c142f"
+   },
+   {
+    "id": "coco000000064898",
+    "seed": 93867,
+    "sha256": "ae9b587917d968ac0d91eca586a92dd554e93045853a632cbb7abfea24761698"
+   },
+   {
+    "id": "coco000000295316",
+    "seed": 93868,
+    "sha256": "c09d1ed1c6f53935700038e2cde8346ae419ada869b12cb8fe79dfca1a15fbe5"
+   }
+  ],
+  "val": [
+   {
+    "id": "coco000000392722",
+    "seed": 93869,
+    "sha256": "4537092abeff9c9e778062fe168a89accba829b96b32d0c0c4682bf4c11369fc"
+   },
+   {
+    "id": "coco000000239537",
+    "seed": 93870,
+    "sha256": "f1af50a0a297f00cf5ed49a104ba4cb12812949ba9116c571b53ca22aa6b42a0"
+   },
+   {
+    "id": "coco000000110972",
+    "seed": 93871,
+    "sha256": "2c85887782bf60dac4ddf4922abc9db8e7c5677dbc5cfb8d9d7542aadc63a2a4"
+   },
+   {
+    "id": "coco000000343315",
+    "seed": 93872,
+    "sha256": "0838e3c0ada1c6da5f743f4330f0142e1d385c54b8e7cc4d739cd92f6b9721c8"
+   },
+   {
+    "id": "coco000000203931",
+    "seed": 93873,
+    "sha256": "b6c1250ad61729c89553415d3a1ced70eabd97f79b6fa2a71938d68b2a710bcd"
+   },
+   {
+    "id": "coco000000179174",
+    "seed": 93874,
+    "sha256": "a612c8ed9946cbd86591cda1cbed80e0dfb95ad5f63b1d51a9ef9c92fe65fcef"
+   },
+   {
+    "id": "coco000000579307",
+    "seed": 93875,
+    "sha256": "abf9666d59317a13a35c147433a01a07d27e167b28358bcd5810eff9d5998049"
+   },
+   {
+    "id": "coco000000181859",
+    "seed": 93876,
+    "sha256": "f008fdc1c32491fb1667be6d25a9e6813d5eb6a448581e39b5fc784a63098a35"
+   }
+  ]
+ },
+ "history": [
+  {
+   "step": 0,
+   "val_mse": 0.021543331444263458,
+   "train_mse": 0.017108656466007233
+  },
+  {
+   "step": 1,
+   "val_mse": 0.007456094026565552,
+   "train_mse": 0.006471027620136738
+  }
+ ],
+ "best_step": 1,
+ "val_mse_fraction": 0.34609754047816754,
+ "peak_gib": 1.2773499488830566,
+ "fit_seconds": 0.22606736002489924,
+ "device": "NVIDIA L40",
+ "torch": "2.7.1+cu126"
+}

@@ -1,0 +1,6902 @@
+{
+  "status": "different",
+  "self_comparison": false,
+  "scope": {
+    "arrays": "Original first, replay second. CSV cells compared exactly after key alignment.",
+    "runtime": "Times, GPU ordinals, peak memory and time-derived statistics may vary.",
+    "runtime_digest": "Phase 2 trace and block digests include run-specific timing data.",
+    "calls": "Row sums count logical calls per rendered file. Physical calls with reuse are separate.",
+    "renders": "Counts from score tables. Includes repeated outputs, excludes reused tail/factorial anchors.",
+    "training": "Frozen heads used for inference. Compare independent refit via retrain/comparison.json.",
+    "excluded_csv": {
+      "qkv.csv": "GPU kernel diagnostic outside the image-generation benchmarks",
+      "phase2/latency_interrupted.csv": "interrupted timing",
+      "phase3/bench/raw.csv": "incomplete timing",
+      "phase3/bench/isolated/raw.csv": "incomplete timing"
+    },
+    "unsealed_development_exports": [
+      "phase2-dev/contrasts.csv",
+      "phase2-dev/per_image.csv",
+      "phase2-dev/probe.csv",
+      "phase2-dev/rows.csv",
+      "phase2-dev/summary.csv"
+    ]
+  },
+  "coverage": {
+    "csv_expected": 116,
+    "csv_compared": 116,
+    "csv_same_bytes": 84,
+    "csv_stable_equal": 108,
+    "json_expected": 16,
+    "json_compared": 16,
+    "render_paths_expected": 6860,
+    "render_paths": [
+      6860,
+      6860
+    ],
+    "distinct_recorded_rgb_hashes": [
+      6540,
+      6540
+    ],
+    "matched_rgb_at_same_key": 6860,
+    "benchmarks_checked": 6
+  },
+  "changed_stable_fields": [
+    "phase2/detail/calibration/contrasts.csv",
+    "phase2/detail/calibration/per_image.csv",
+    "phase2/detail/calibration/summary.csv",
+    "phase3/grid/paired.csv",
+    "phase3/grid_refs/paired.csv",
+    "phase3/oracle/paired.csv",
+    "phase3/test/paired.csv",
+    "phase3/val/paired.csv",
+    "phase4/crosscheck.json"
+  ],
+  "errors": {},
+  "highlights": {
+    "phase2/decision.json": {
+      "original": {
+        "contrast": "front-back_eq",
+        "n": 304,
+        "structure": true,
+        "text": false
+      },
+      "replay": {
+        "contrast": "front-back_eq",
+        "n": 304,
+        "structure": true,
+        "text": false
+      }
+    },
+    "phase2/verification.json": {
+      "original": {
+        "samples": 320,
+        "physical_dit": 12503,
+        "physical_control": 5463,
+        "probes": 96
+      },
+      "replay": {
+        "samples": 320,
+        "physical_dit": 12503,
+        "physical_control": 5463,
+        "probes": 96
+      }
+    },
+    "phase3/grid/decision.json": {
+      "original": {
+        "primary": {
+          "net_512": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "net_512",
+            "n_images": 32,
+            "delta": 0.042533390147603115,
+            "low": 0.02630481397346277,
+            "high": 0.06001852852431864,
+            "wins": 27,
+            "ties": 0,
+            "losses": 5,
+            "median": 0.028047228845394425,
+            "leave_one": [
+              0.03892835838332708,
+              0.045514535578155386
+            ],
+            "replicas": [
+              0.03790107038707357,
+              0.04716570990813267
+            ],
+            "both_win": 18,
+            "both_lose": 1,
+            "sign_flip": 13
+          },
+          "siglip": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "siglip",
+            "n_images": 32,
+            "delta": 0.012846687342971563,
+            "low": 0.006461424443841679,
+            "high": 0.02046400354665819,
+            "wins": 27,
+            "ties": 0,
+            "losses": 5,
+            "median": 0.009840806946158409,
+            "leave_one": [
+              0.010198095092369665,
+              0.014348815736030378
+            ],
+            "replicas": [
+              0.015374448208604008,
+              0.010318926477339119
+            ],
+            "both_win": 18,
+            "both_lose": 3,
+            "sign_flip": 11
+          },
+          "net_f1": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "net_f1",
+            "n_images": 32,
+            "delta": 0.04741805823864183,
+            "low": 0.02263572856571056,
+            "high": 0.07450713263094547,
+            "wins": 20,
+            "ties": 0,
+            "losses": 12,
+            "median": 0.031095989534918614,
+            "leave_one": [
+              0.03982932473495091,
+              0.050961310588244796
+            ],
+            "replicas": [
+              0.05411386011022054,
+              0.04072225636706312
+            ],
+            "both_win": 17,
+            "both_lose": 7,
+            "sign_flip": 8
+          }
+        },
+        "joint": {
+          "both": 24,
+          "structure_only": 3,
+          "text_only": 3,
+          "neither": 2
+        },
+        "posthoc_joint": {
+          "per_replica": [
+            21,
+            17
+          ],
+          "both_replicas": 12,
+          "either_replica": 26,
+          "neither_metric_improved": [
+            "coco000000214205",
+            "coco000000342128"
+          ]
+        }
+      },
+      "replay": {
+        "primary": {
+          "net_512": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "net_512",
+            "n_images": 32,
+            "delta": 0.042533390147603115,
+            "low": 0.02630481397346277,
+            "high": 0.06001852852431864,
+            "wins": 27,
+            "ties": 0,
+            "losses": 5,
+            "median": 0.028047228845394425,
+            "leave_one": [
+              0.03892835838332708,
+              0.045514535578155386
+            ],
+            "replicas": [
+              0.03790107038707357,
+              0.04716570990813267
+            ],
+            "both_win": 18,
+            "both_lose": 1,
+            "sign_flip": 13
+          },
+          "siglip": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "siglip",
+            "n_images": 32,
+            "delta": 0.012846687342971563,
+            "low": 0.006461424443841679,
+            "high": 0.02046400354665819,
+            "wins": 27,
+            "ties": 0,
+            "losses": 5,
+            "median": 0.009840806946158409,
+            "leave_one": [
+              0.010198095092369665,
+              0.014348815736030378
+            ],
+            "replicas": [
+              0.015374448208604008,
+              0.010318926477339119
+            ],
+            "both_win": 18,
+            "both_lose": 3,
+            "sign_flip": 11
+          },
+          "net_f1": {
+            "split": "test",
+            "arm_a": "move_conv",
+            "arm_b": "split",
+            "metric": "net_f1",
+            "n_images": 32,
+            "delta": 0.04741805823864183,
+            "low": 0.02263572856571056,
+            "high": 0.07450713263094547,
+            "wins": 20,
+            "ties": 0,
+            "losses": 12,
+            "median": 0.031095989534918614,
+            "leave_one": [
+              0.03982932473495091,
+              0.050961310588244796
+            ],
+            "replicas": [
+              0.05411386011022054,
+              0.04072225636706312
+            ],
+            "both_win": 17,
+            "both_lose": 7,
+            "sign_flip": 8
+          }
+        },
+        "joint": {
+          "both": 24,
+          "structure_only": 3,
+          "text_only": 3,
+          "neither": 2
+        },
+        "posthoc_joint": {
+          "per_replica": [
+            21,
+            17
+          ],
+          "both_replicas": 12,
+          "either_replica": 26,
+          "neither_metric_improved": [
+            "coco000000214205",
+            "coco000000342128"
+          ]
+        }
+      }
+    },
+    "phase3/test/quality.json": {
+      "original": {
+        "primary": {
+          "net_512": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "net_512",
+            "n_images": 32,
+            "delta": 0.0029938399764731314,
+            "low": 0.0010315129500804493,
+            "high": 0.005162733300988783,
+            "wins": 16,
+            "ties": 0,
+            "losses": 16
+          },
+          "siglip": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "siglip",
+            "n_images": 32,
+            "delta": -0.0005689434474334121,
+            "low": -0.002707768451728043,
+            "high": 0.0015422002761624697,
+            "wins": 15,
+            "ties": 0,
+            "losses": 17
+          },
+          "net_f1": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "net_f1",
+            "n_images": 32,
+            "delta": 0.0054074319542572625,
+            "low": 0.0027885066845263064,
+            "high": 0.007941398896635997,
+            "wins": 25,
+            "ties": 0,
+            "losses": 7
+          }
+        },
+        "joint": {
+          "both": 6,
+          "structure_only": 10,
+          "text_only": 9,
+          "neither": 7
+        },
+        "teacher_velocity": {
+          "hold": {
+            "mse": 0.018840338438167237,
+            "reduction": 0.0,
+            "wins_in_64": 0
+          },
+          "linear": {
+            "mse": 0.007788329850882292,
+            "reduction": 0.5866141217981258,
+            "wins_in_64": 63
+          },
+          "point": {
+            "mse": 0.0065245624573435634,
+            "reduction": 0.65369186552796,
+            "wins_in_64": 63
+          },
+          "conv": {
+            "mse": 0.005318816165527096,
+            "reduction": 0.7176899882672966,
+            "wins_in_64": 64
+          },
+          "cache": {
+            "mse": 0.018549087624705862,
+            "reduction": 0.015458894988391036,
+            "wins_in_64": 60
+          }
+        }
+      },
+      "replay": {
+        "primary": {
+          "net_512": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "net_512",
+            "n_images": 32,
+            "delta": 0.0029938399764731314,
+            "low": 0.0010315129500804493,
+            "high": 0.005162733300988783,
+            "wins": 16,
+            "ties": 0,
+            "losses": 16
+          },
+          "siglip": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "siglip",
+            "n_images": 32,
+            "delta": -0.0005689434474334121,
+            "low": -0.002707768451728043,
+            "high": 0.0015422002761624697,
+            "wins": 15,
+            "ties": 0,
+            "losses": 17
+          },
+          "net_f1": {
+            "split": "test",
+            "arm_a": "conv",
+            "arm_b": "split",
+            "metric": "net_f1",
+            "n_images": 32,
+            "delta": 0.0054074319542572625,
+            "low": 0.0027885066845263064,
+            "high": 0.007941398896635997,
+            "wins": 25,
+            "ties": 0,
+            "losses": 7
+          }
+        },
+        "joint": {
+          "both": 6,
+          "structure_only": 10,
+          "text_only": 9,
+          "neither": 7
+        },
+        "teacher_velocity": {
+          "hold": {
+            "mse": 0.018840338438167237,
+            "reduction": 0.0,
+            "wins_in_64": 0
+          },
+          "linear": {
+            "mse": 0.007788329850882292,
+            "reduction": 0.5866141217981258,
+            "wins_in_64": 63
+          },
+          "point": {
+            "mse": 0.0065245624573435634,
+            "reduction": 0.65369186552796,
+            "wins_in_64": 63
+          },
+          "conv": {
+            "mse": 0.005318816165527096,
+            "reduction": 0.7176899882672966,
+            "wins_in_64": 64
+          },
+          "cache": {
+            "mse": 0.018549087624705862,
+            "reduction": 0.015458894988391036,
+            "wins_in_64": 60
+          }
+        }
+      }
+    },
+    "phase4/audit-remote.json": {
+      "original": {
+        "generated": 1700,
+        "verified_raw_png": 1700,
+        "physical_calls": {
+          "dit": 10200,
+          "control": 7000,
+          "head": 400
+        }
+      },
+      "replay": {
+        "generated": 1700,
+        "verified_raw_png": 1700,
+        "physical_calls": {
+          "dit": 10200,
+          "control": 7000,
+          "head": 400
+        }
+      }
+    },
+    "phase4/decision.json": {
+      "original": {
+        "primary": {
+          "net_512": {
+            "n_images": 200,
+            "delta": 0.03727346441699656,
+            "low": 0.03137380514647781,
+            "high": 0.043466148606678814,
+            "wins": 174,
+            "ties": 0,
+            "losses": 26
+          },
+          "siglip": {
+            "n_images": 200,
+            "delta": 0.020338223471771926,
+            "low": 0.01690431920121773,
+            "high": 0.02392715138616039,
+            "wins": 166,
+            "ties": 0,
+            "losses": 34
+          },
+          "net_f1": {
+            "n_images": 200,
+            "delta": 0.04292175865498077,
+            "low": 0.03356400343903602,
+            "high": 0.052374445173400334,
+            "wins": 154,
+            "ties": 0,
+            "losses": 46
+          }
+        },
+        "consistency": {
+          "joint_wins": 145,
+          "all_three_wins": 122,
+          "joint_wins_by_seed": [
+            125,
+            124
+          ],
+          "joint_wins_both_seeds": 77,
+          "sign_reversals": {
+            "net_512": 57,
+            "siglip": 72,
+            "net_f1": 59
+          }
+        },
+        "primary_pass": true,
+        "ref30_gap_recovery": {
+          "net_512": {
+            "gain": 0.04479628062294275,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.07616553641157758,
+              "low": 0.06021766375583753,
+              "high": 0.09214552697690419,
+              "wins": 48,
+              "ties": 0,
+              "losses": 2
+            },
+            "ratio": 0.5881437029587238,
+            "low": 0.4596204347141711,
+            "high": 0.7333400745785376,
+            "status": "ok"
+          },
+          "siglip": {
+            "gain": 0.02005447222618386,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.042503201342187824,
+              "low": 0.032532224485243205,
+              "high": 0.05329284371220273,
+              "wins": 46,
+              "ties": 0,
+              "losses": 4
+            },
+            "ratio": 0.4718343934784553,
+            "low": 0.35447426976439894,
+            "high": 0.5775903964996798,
+            "status": "ok"
+          },
+          "net_f1": {
+            "gain": 0.05731181262722557,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.050032573513793505,
+              "low": 0.0187254925333997,
+              "high": 0.08133936818060208,
+              "wins": 36,
+              "ties": 0,
+              "losses": 14
+            },
+            "ratio": 1.1454899998582972,
+            "low": 0.7847570100357739,
+            "high": 2.3095089920618848,
+            "status": "ok"
+          }
+        }
+      },
+      "replay": {
+        "primary": {
+          "net_512": {
+            "n_images": 200,
+            "delta": 0.03727346441699656,
+            "low": 0.03137380514647781,
+            "high": 0.043466148606678814,
+            "wins": 174,
+            "ties": 0,
+            "losses": 26
+          },
+          "siglip": {
+            "n_images": 200,
+            "delta": 0.020338223471771926,
+            "low": 0.01690431920121773,
+            "high": 0.02392715138616039,
+            "wins": 166,
+            "ties": 0,
+            "losses": 34
+          },
+          "net_f1": {
+            "n_images": 200,
+            "delta": 0.04292175865498077,
+            "low": 0.03356400343903602,
+            "high": 0.052374445173400334,
+            "wins": 154,
+            "ties": 0,
+            "losses": 46
+          }
+        },
+        "consistency": {
+          "joint_wins": 145,
+          "all_three_wins": 122,
+          "joint_wins_by_seed": [
+            125,
+            124
+          ],
+          "joint_wins_both_seeds": 77,
+          "sign_reversals": {
+            "net_512": 57,
+            "siglip": 72,
+            "net_f1": 59
+          }
+        },
+        "primary_pass": true,
+        "ref30_gap_recovery": {
+          "net_512": {
+            "gain": 0.04479628062294275,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.07616553641157758,
+              "low": 0.06021766375583753,
+              "high": 0.09214552697690419,
+              "wins": 48,
+              "ties": 0,
+              "losses": 2
+            },
+            "ratio": 0.5881437029587238,
+            "low": 0.4596204347141711,
+            "high": 0.7333400745785376,
+            "status": "ok"
+          },
+          "siglip": {
+            "gain": 0.02005447222618386,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.042503201342187824,
+              "low": 0.032532224485243205,
+              "high": 0.05329284371220273,
+              "wins": 46,
+              "ties": 0,
+              "losses": 4
+            },
+            "ratio": 0.4718343934784553,
+            "low": 0.35447426976439894,
+            "high": 0.5775903964996798,
+            "status": "ok"
+          },
+          "net_f1": {
+            "gain": 0.05731181262722557,
+            "gap": {
+              "n_images": 50,
+              "delta": 0.050032573513793505,
+              "low": 0.0187254925333997,
+              "high": 0.08133936818060208,
+              "wins": 36,
+              "ties": 0,
+              "losses": 14
+            },
+            "ratio": 1.1454899998582972,
+            "low": 0.7847570100357739,
+            "high": 2.3095089920618848,
+            "status": "ok"
+          }
+        }
+      }
+    }
+  },
+  "benchmarks": {
+    "phase2/timing.csv": {
+      "original": {
+        "measure": "seconds",
+        "raw_rows": 42,
+        "exclusive": true,
+        "arms": {
+          "off": {
+            "median": 2.1133875059895217,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.48622674905085495,
+            "faster": 7
+          },
+          "front": {
+            "median": 2.8104274682700634,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.31639114962388515,
+            "faster": 7
+          },
+          "back_eq": {
+            "median": 2.7902185008861125,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.32148240268932693,
+            "faster": 7
+          },
+          "spread": {
+            "median": 2.7963081477209926,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.3245461529214446,
+            "faster": 7
+          },
+          "hold": {
+            "median": 2.816059279255569,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.3138965310514997,
+            "faster": 7
+          },
+          "full": {
+            "median": 4.113463482353836,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.0,
+            "faster": 0
+          }
+        }
+      },
+      "replay": {
+        "measure": "seconds",
+        "raw_rows": 42,
+        "exclusive": true,
+        "arms": {
+          "off": {
+            "median": 1.8444464127533138,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.48338917178510477,
+            "faster": 7
+          },
+          "front": {
+            "median": 2.4207293950021267,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.32002241262380415,
+            "faster": 7
+          },
+          "back_eq": {
+            "median": 2.4080572817474604,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.3239492759370006,
+            "faster": 7
+          },
+          "spread": {
+            "median": 2.4181367298588157,
+            "n": 7,
+            "peak_gib": 11.824758529663086,
+            "median_paired_saving": 0.32303628025906017,
+            "faster": 7
+          },
+          "hold": {
+            "median": 2.4389659631997347,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.314928699812004,
+            "faster": 7
+          },
+          "full": {
+            "median": 3.5659939949400723,
+            "n": 7,
+            "peak_gib": 12.363821029663086,
+            "median_paired_saving": 0.0,
+            "faster": 0
+          }
+        }
+      }
+    },
+    "phase3/bench/clean/raw.csv": {
+      "original": {
+        "measure": "seconds",
+        "raw_rows": 35,
+        "exclusive": true,
+        "arms": {
+          "hold": {
+            "median": 2.9809025367721915,
+            "n": 7,
+            "peak_gib": 12.357316493988037,
+            "median_paired_saving_vs_full": 0.3085929067936882,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 0.0
+          },
+          "split": {
+            "median": 2.9552915948443115,
+            "n": 7,
+            "peak_gib": 12.357316493988037,
+            "median_paired_saving_vs_full": 0.31263604878192275,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 2.385408617556095
+          },
+          "linear": {
+            "median": 2.9371806560084224,
+            "n": 7,
+            "peak_gib": 12.358293056488037,
+            "median_paired_saving_vs_full": 0.31745334966754035,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 18.982742447406054
+          },
+          "conv": {
+            "median": 2.944574360270053,
+            "n": 7,
+            "peak_gib": 12.358293056488037,
+            "median_paired_saving_vs_full": 0.32179786629555374,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 9.053416550159454
+          },
+          "full": {
+            "median": 4.303308127913624,
+            "n": 7,
+            "peak_gib": 11.815812587738037,
+            "median_paired_saving_vs_full": 0.0,
+            "faster_than_full": 0,
+            "median_paired_delta_vs_hold_ms": 1330.4540663957596
+          }
+        }
+      },
+      "replay": {
+        "measure": "seconds",
+        "raw_rows": 35,
+        "exclusive": true,
+        "arms": {
+          "hold": {
+            "median": 2.4916011290624738,
+            "n": 7,
+            "peak_gib": 12.357316493988037,
+            "median_paired_saving_vs_full": 0.3178824262624639,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 0.0
+          },
+          "split": {
+            "median": 2.4938700823113322,
+            "n": 7,
+            "peak_gib": 12.357316493988037,
+            "median_paired_saving_vs_full": 0.3151252380886955,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 2.268953248858452
+          },
+          "linear": {
+            "median": 2.4951517446897924,
+            "n": 7,
+            "peak_gib": 12.358293056488037,
+            "median_paired_saving_vs_full": 0.31461025015136135,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 10.76588500291109
+          },
+          "conv": {
+            "median": 2.49644891731441,
+            "n": 7,
+            "peak_gib": 12.358293056488037,
+            "median_paired_saving_vs_full": 0.31723706204407465,
+            "faster_than_full": 7,
+            "median_paired_delta_vs_hold_ms": 0.4850011318922043
+          },
+          "full": {
+            "median": 3.6532547581009567,
+            "n": 7,
+            "peak_gib": 11.815812587738037,
+            "median_paired_saving_vs_full": 0.0,
+            "faster_than_full": 0,
+            "median_paired_delta_vs_hold_ms": 1160.26906715706
+          }
+        }
+      }
+    },
+    "phase3/bench/clean/heads.csv": {
+      "original": {
+        "measure": "ms_per_call",
+        "raw_rows": 30,
+        "exclusive": true,
+        "arms": {
+          "linear": {
+            "median": 0.10004960298538208,
+            "n": 15
+          },
+          "conv": {
+            "median": 0.33696959018707273,
+            "n": 15
+          }
+        }
+      },
+      "replay": {
+        "measure": "ms_per_call",
+        "raw_rows": 30,
+        "exclusive": true,
+        "arms": {
+          "linear": {
+            "median": 0.10255839824676513,
+            "n": 15
+          },
+          "conv": {
+            "median": 0.34486238956451415,
+            "n": 15
+          }
+        }
+      }
+    },
+    "phase3/bench/grid/raw.csv": {
+      "original": {
+        "measure": "seconds",
+        "raw_rows": 28,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 2.5844536097720265,
+            "n": 7,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.31579018561227445,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.31956588938444774,
+            "paired_delta_vs_split_ms": 0.0
+          },
+          "move": {
+            "median_s": 2.575648405123502,
+            "n": 7,
+            "peak_gib": 12.355850219726562,
+            "paired_saving_vs_full": 0.32188412081686846,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.32188412081686846,
+            "paired_delta_vs_split_ms": -13.04985722526908
+          },
+          "move_conv": {
+            "median_s": 2.610358136706054,
+            "n": 7,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.31416462153716185,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.3127457539103091,
+            "paired_delta_vs_split_ms": 25.739636272192
+          },
+          "full": {
+            "median_s": 3.798242283053696,
+            "n": 7,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "faster_than_full": 0,
+            "saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 1213.7886732816696
+          }
+        }
+      },
+      "replay": {
+        "measure": "seconds",
+        "raw_rows": 28,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 2.4701226600445807,
+            "n": 7,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.3125687882937075,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.3194990795211202,
+            "paired_delta_vs_split_ms": 0.0
+          },
+          "move": {
+            "median_s": 2.4735152712091804,
+            "n": 7,
+            "peak_gib": 12.355850219726562,
+            "paired_saving_vs_full": 0.3151115214251926,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.3185644396922238,
+            "paired_delta_vs_split_ms": -1.446759793907404
+          },
+          "move_conv": {
+            "median_s": 2.4946933779865503,
+            "n": 7,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.31419177039407287,
+            "faster_than_full": 7,
+            "saving_vs_full": 0.31273002450745724,
+            "paired_delta_vs_split_ms": -2.001833636313677
+          },
+          "full": {
+            "median_s": 3.629859395790845,
+            "n": 7,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "faster_than_full": 0,
+            "saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 1134.3978429213166
+          }
+        }
+      }
+    },
+    "phase4/latency/p0/raw.csv": {
+      "original": {
+        "measure": "seconds",
+        "raw_rows": 20,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 3.9759366773068905,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.3422605560387323,
+            "paired_delta_vs_split_ms": 0.0,
+            "speedup_vs_full30": 7.088234259818073,
+            "paired_saving_vs_full30": 0.867793130850446
+          },
+          "move_conv": {
+            "median_s": 3.76187628461048,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.33119657401952074,
+            "paired_delta_vs_split_ms": 6.493692751973867,
+            "speedup_vs_full30": 7.491572938282326,
+            "paired_saving_vs_full30": 0.8678893390574572
+          },
+          "full": {
+            "median_s": 6.143744081258774,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 2107.4656802229583,
+            "speedup_vs_full30": 4.5871654480080055,
+            "paired_saving_vs_full30": 0.7951766397443542
+          },
+          "full30": {
+            "median_s": 28.182370570953935,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": -3.882255611624921,
+            "paired_delta_vs_split_ms": 24082.847082987428,
+            "speedup_vs_full30": 1.0,
+            "paired_saving_vs_full30": 0.0
+          }
+        }
+      },
+      "replay": {
+        "measure": "seconds",
+        "raw_rows": 20,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 2.482489147223532,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.31835942039075915,
+            "paired_delta_vs_split_ms": 0.0,
+            "speedup_vs_full30": 7.011994999122931,
+            "paired_saving_vs_full30": 0.8570864972289056
+          },
+          "move_conv": {
+            "median_s": 2.4864627928473055,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.3146381976626019,
+            "paired_delta_vs_split_ms": 12.876958586275578,
+            "speedup_vs_full30": 7.000789046907463,
+            "paired_saving_vs_full30": 0.8562082083469202
+          },
+          "full": {
+            "median_s": 3.6309594558551908,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 1162.6817635260522,
+            "speedup_vs_full30": 4.7941051662358705,
+            "paired_saving_vs_full30": 0.791703222397355
+          },
+          "full30": {
+            "median_s": 17.407201485708356,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": -3.800842391847458,
+            "paired_delta_vs_split_ms": 14917.779089417309,
+            "speedup_vs_full30": 1.0,
+            "paired_saving_vs_full30": 0.0
+          }
+        }
+      }
+    },
+    "phase4/latency/panel/raw.csv": {
+      "original": {
+        "measure": "seconds",
+        "raw_rows": 20,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 3.2208797289058566,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.34430080766650983,
+            "paired_delta_vs_split_ms": 0.0,
+            "speedup_vs_full30": 8.398224513086934,
+            "paired_saving_vs_full30": 0.8726954189508627
+          },
+          "move_conv": {
+            "median_s": 4.1069846879690886,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.35584728049027226,
+            "paired_delta_vs_split_ms": -23.821385577321053,
+            "speedup_vs_full30": 6.586260516685313,
+            "paired_saving_vs_full30": 0.8707538446821871
+          },
+          "full": {
+            "median_s": 5.965495808050036,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 2202.93233031407,
+            "speedup_vs_full30": 4.534354220230989,
+            "paired_saving_vs_full30": 0.8066761630909416
+          },
+          "full30": {
+            "median_s": 27.04967109300196,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": -4.172667871631425,
+            "paired_delta_vs_split_ms": 23995.600285939872,
+            "speedup_vs_full30": 1.0,
+            "paired_saving_vs_full30": 0.0
+          }
+        }
+      },
+      "replay": {
+        "measure": "seconds",
+        "raw_rows": 20,
+        "exclusive": true,
+        "arms": {
+          "split": {
+            "median_s": 2.5753057268448174,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.3195335821566644,
+            "paired_delta_vs_split_ms": 0.0,
+            "speedup_vs_full30": 7.010715211623815,
+            "paired_saving_vs_full30": 0.859618769856064
+          },
+          "move_conv": {
+            "median_s": 2.5568496491760015,
+            "n": 5,
+            "peak_gib": 12.357315063476562,
+            "paired_saving_vs_full": 0.3184696423165372,
+            "paired_delta_vs_split_ms": 16.1912115290761,
+            "speedup_vs_full30": 7.061320574556038,
+            "paired_saving_vs_full30": 0.8591627070432161
+          },
+          "full": {
+            "median_s": 3.784618401899934,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": 0.0,
+            "paired_delta_vs_split_ms": 1209.3126750551164,
+            "speedup_vs_full30": 4.77055626657344,
+            "paired_saving_vs_full30": 0.7908735611022271
+          },
+          "full30": {
+            "median_s": 18.054735033772886,
+            "n": 5,
+            "peak_gib": 11.815811157226562,
+            "paired_saving_vs_full": -3.781796148161013,
+            "paired_delta_vs_split_ms": 15479.429306928068,
+            "speedup_vs_full30": 1.0,
+            "paired_saving_vs_full30": 0.0
+          }
+        }
+      }
+    }
+  },
+  "tables": {
+    "budget/contrasts.csv": {
+      "sha256": [
+        "097f7a531a9dfadd7bdab75144a7869dbd033ca4b11446f710748173e66843ba",
+        "f8969341248e98879d27c39373bb335459a6931f592cc15c8fe18a6339b7464d"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        364,
+        364
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric"
+      ],
+      "common": 364,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1848
+        },
+        "runtime": {
+          "cells": 336,
+          "changed_cells": 204,
+          "changed_rows": 56
+        }
+      },
+      "differences": {
+        "delta:runtime": {
+          "category": "runtime",
+          "changed": 56,
+          "first_key": [
+            "dev",
+            "back6-base4",
+            "denoise_s"
+          ],
+          "original": "0.0917540893554688",
+          "replay": "-0.024834777832031196",
+          "max_abs_diff": 2.6264663698966615,
+          "max_key": [
+            "dev",
+            "front6-base6",
+            "seconds"
+          ]
+        },
+        "low:runtime": {
+          "category": "runtime",
+          "changed": 56,
+          "first_key": [
+            "dev",
+            "back6-base4",
+            "denoise_s"
+          ],
+          "original": "-0.07418518066406254",
+          "replay": "-0.0475976562499999",
+          "max_abs_diff": 3.157913527218625,
+          "max_key": [
+            "dev",
+            "front6-base6",
+            "seconds"
+          ]
+        },
+        "high:runtime": {
+          "category": "runtime",
+          "changed": 56,
+          "first_key": [
+            "dev",
+            "back6-base4",
+            "denoise_s"
+          ],
+          "original": "0.25769335937500015",
+          "replay": "-0.0020718994140624947",
+          "max_abs_diff": 2.278361145019531,
+          "max_key": [
+            "dev",
+            "base6-base4",
+            "denoise_s"
+          ]
+        },
+        "positive:runtime": {
+          "category": "runtime",
+          "changed": 36,
+          "first_key": [
+            "dev",
+            "back6-base4",
+            "denoise_s"
+          ],
+          "original": "3",
+          "replay": "1",
+          "max_abs_diff": 4.0,
+          "max_key": [
+            "dev",
+            "front6-spread6",
+            "denoise_s"
+          ]
+        }
+      }
+    },
+    "budget/per_image.csv": {
+      "sha256": [
+        "dc43227b3ddac5f92471006500599abbf8f63373136c7224eaff67dd0de80ca7",
+        "2add04a21b1dfaf7794c73ed9b78e092edf9772cae3288ce68ee3a41685c8ff0"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        120,
+        120
+      ],
+      "columns": [
+        17,
+        17
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 120,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1320
+        },
+        "runtime": {
+          "cells": 360,
+          "changed_cells": 240,
+          "changed_rows": 120
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 120,
+          "first_key": [
+            "dev",
+            "bulb",
+            "back6"
+          ],
+          "original": "6.862716811941937",
+          "replay": "2.7449312414973974",
+          "max_abs_diff": 6.528757019201294,
+          "max_key": [
+            "dev",
+            "bulb",
+            "base6"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 120,
+          "first_key": [
+            "dev",
+            "bulb",
+            "back6"
+          ],
+          "original": "5.650111572265625",
+          "replay": "2.2344437255859377",
+          "max_abs_diff": 5.979644897460938,
+          "max_key": [
+            "dev",
+            "bulb",
+            "base6"
+          ]
+        }
+      }
+    },
+    "budget/rows.csv": {
+      "sha256": [
+        "ee254c7a3f44ded561bbe952ff0bde61b8c1ec6927ba7622a4a672f1dc3ebae3",
+        "76e3202ca997999d07ff7b2dea1066db92b2e0127fa9b1adc81935faae92b7c2"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        240,
+        240
+      ],
+      "columns": [
+        26,
+        26
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 240,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 2400
+        },
+        "runtime": {
+          "cells": 960,
+          "changed_cells": 480,
+          "changed_rows": 240
+        },
+        "calls": {
+          "cells": 720
+        },
+        "provenance": {
+          "cells": 960
+        },
+        "rgb": {
+          "cells": 240
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 240,
+          "first_key": [
+            "dev",
+            "bulb",
+            "317",
+            "back6"
+          ],
+          "original": "5.982821438927203",
+          "replay": "2.750587816350162",
+          "max_abs_diff": 7.435593983158469,
+          "max_key": [
+            "dev",
+            "bulb",
+            "941",
+            "base6"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 240,
+          "first_key": [
+            "dev",
+            "bulb",
+            "317",
+            "back6"
+          ],
+          "original": "4.86045703125",
+          "replay": "2.242890869140625",
+          "max_abs_diff": 6.730674072265624,
+          "max_key": [
+            "dev",
+            "bulb",
+            "941",
+            "base6"
+          ]
+        }
+      },
+      "rendered_outputs": [
+        240,
+        240
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1392,
+          "n_control": 576
+        },
+        {
+          "n_dit": 1392,
+          "n_control": 576
+        }
+      ]
+    },
+    "budget/summary.csv": {
+      "sha256": [
+        "e66af85e95015762d094dcdbb703fd24e2e7084854cc3b72abe031cf2128c108",
+        "c94a844f3f06a2442a86162a2194f0aecf161ba8f48d5692b3f516efdd681274"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        20,
+        20
+      ],
+      "columns": [
+        22,
+        22
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 20,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 240
+        },
+        "runtime": {
+          "cells": 120,
+          "changed_cells": 80,
+          "changed_rows": 20
+        },
+        "calls": {
+          "cells": 40
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "dev",
+            "back6"
+          ],
+          "original": "6.523590040509589",
+          "replay": "2.797983212163672",
+          "max_abs_diff": 5.498288758448325,
+          "max_key": [
+            "dev",
+            "base6"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "dev",
+            "back6"
+          ],
+          "original": "5.3914553222656245",
+          "replay": "2.2804360351562503",
+          "max_abs_diff": 4.903254516601562,
+          "max_key": [
+            "dev",
+            "base6"
+          ]
+        },
+        "median_s": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "dev",
+            "back6"
+          ],
+          "original": "6.575514490017667",
+          "replay": "2.7816704525612295",
+          "max_abs_diff": 5.306054279906675,
+          "max_key": [
+            "dev",
+            "base6"
+          ]
+        },
+        "p90_s": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "dev",
+            "back6"
+          ],
+          "original": "7.210392820555716",
+          "replay": "2.8612609350122513",
+          "max_abs_diff": 6.8396025955211375,
+          "max_key": [
+            "dev",
+            "base6"
+          ]
+        }
+      }
+    },
+    "gaussian.csv": {
+      "sha256": [
+        "b0f92fa5d6894179f7584d253db72d41f7bb329a7f3b59f25ae98b6527e8ef14",
+        "b0f92fa5d6894179f7584d253db72d41f7bb329a7f3b59f25ae98b6527e8ef14"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        30,
+        30
+      ],
+      "columns": [
+        6,
+        6
+      ],
+      "keys": [
+        "arm",
+        "tau"
+      ],
+      "common": 30,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 120
+        }
+      },
+      "differences": {}
+    },
+    "phase2-dev/contrasts.csv": {
+      "sha256": [
+        "170add8aa9f88ddef24b2d4824b99411bcad926c3691fb24f5917e42de41f63a",
+        "170add8aa9f88ddef24b2d4824b99411bcad926c3691fb24f5917e42de41f63a"
+      ],
+      "byte_equal": true,
+      "pinned": false,
+      "rows": [
+        483,
+        483
+      ],
+      "columns": [
+        14,
+        14
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric",
+        "group"
+      ],
+      "common": 483,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 4830
+        }
+      },
+      "differences": {}
+    },
+    "phase2-dev/per_image.csv": {
+      "sha256": [
+        "eaac269c6389364d03b88d551f6eeb8755197af67f733b3e12aa17576453d60d",
+        "eaac269c6389364d03b88d551f6eeb8755197af67f733b3e12aa17576453d60d"
+      ],
+      "byte_equal": true,
+      "pinned": false,
+      "rows": [
+        16,
+        16
+      ],
+      "columns": [
+        68,
+        68
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed"
+      ],
+      "common": 16,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1040
+        }
+      },
+      "differences": {}
+    },
+    "phase2-dev/probe.csv": {
+      "sha256": [
+        "028716e79713c17caad367129205c9052be29cc9f7b33ee5c7bbbd82d0741611",
+        "028716e79713c17caad367129205c9052be29cc9f7b33ee5c7bbbd82d0741611"
+      ],
+      "byte_equal": true,
+      "pinned": false,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "step"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 48
+        }
+      },
+      "differences": {}
+    },
+    "phase2-dev/rows.csv": {
+      "sha256": [
+        "6298ee8f00a79e22a46c8f919961bd329f9a149023361d53d2c20990fed220a7",
+        "9c0b0ddddbb0fed496bae44ff70e13adf9c8f476e0b9b9555e7017fb5b454284"
+      ],
+      "byte_equal": false,
+      "pinned": false,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        43,
+        43
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "provenance": {
+          "cells": 1008
+        },
+        "calls": {
+          "cells": 1152
+        },
+        "values": {
+          "cells": 2880
+        },
+        "runtime": {
+          "cells": 432,
+          "changed_cells": 144,
+          "changed_rows": 144
+        },
+        "rgb": {
+          "cells": 144
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 144,
+          "first_key": [
+            "dev",
+            "coco000000001000",
+            "61459",
+            "back"
+          ],
+          "original": "3.7186649651266634",
+          "replay": "1.322867278009653",
+          "max_abs_diff": 10.400980688631535,
+          "max_key": [
+            "dev",
+            "coco000000378454",
+            "61453",
+            "full"
+          ]
+        }
+      }
+    },
+    "phase2-dev/summary.csv": {
+      "sha256": [
+        "ba9dcf3965600c32eed69b6a26761459f9aed01474b7cdea3b24c1358afde43a",
+        "ba9dcf3965600c32eed69b6a26761459f9aed01474b7cdea3b24c1358afde43a"
+      ],
+      "byte_equal": true,
+      "pinned": false,
+      "rows": [
+        36,
+        36
+      ],
+      "columns": [
+        21,
+        21
+      ],
+      "keys": [
+        "split",
+        "arm",
+        "group"
+      ],
+      "common": 36,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 540
+        },
+        "calls": {
+          "cells": 108
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/arms.csv": {
+      "sha256": [
+        "499163e72fc6908d9cdf84c7b74d26d521417face0d8b4814ccaf8235257ae70",
+        "499163e72fc6908d9cdf84c7b74d26d521417face0d8b4814ccaf8235257ae70"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        5,
+        5
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 5,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 45
+        },
+        "calls": {
+          "cells": 5
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/contrasts.csv": {
+      "sha256": [
+        "e4892f0ccbd8db14c469f4b9cf1611607daca71dccf44781d17c6faa6c8644a7",
+        "e4892f0ccbd8db14c469f4b9cf1611607daca71dccf44781d17c6faa6c8644a7"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        30,
+        30
+      ],
+      "columns": [
+        18,
+        18
+      ],
+      "keys": [
+        "metric",
+        "left",
+        "right"
+      ],
+      "common": 30,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 450
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/leave_one_out.csv": {
+      "sha256": [
+        "8658666a0407c31962fade6489a31a368ede4f98036cda52a407b4f81be5290d",
+        "8658666a0407c31962fade6489a31a368ede4f98036cda52a407b4f81be5290d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        240,
+        240
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "metric",
+        "left",
+        "right",
+        "omitted"
+      ],
+      "common": 240,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 960
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/photos.csv": {
+      "sha256": [
+        "2494ce5289982f30f2ee9791d9786b003624ac71e67417da83ae9d166ae43bb3",
+        "2494ce5289982f30f2ee9791d9786b003624ac71e67417da83ae9d166ae43bb3"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        40,
+        40
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "id",
+        "arm"
+      ],
+      "common": 40,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 320
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/prefix_norms.csv": {
+      "sha256": [
+        "2aa0b54c93058263087d0a685dda8c9d6c288d6d7ab281abb221dcc7e74bca0a",
+        "2aa0b54c93058263087d0a685dda8c9d6c288d6d7ab281abb221dcc7e74bca0a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        160,
+        160
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "left",
+        "right",
+        "step"
+      ],
+      "common": 160,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 800
+        }
+      },
+      "differences": {}
+    },
+    "phase2/audit/sensitivity.csv": {
+      "sha256": [
+        "ae9b8e0517ff15a693891dde44ca992f47734b9fb101228fec41c86ad420042a",
+        "ae9b8e0517ff15a693891dde44ca992f47734b9fb101228fec41c86ad420042a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        80,
+        80
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "metric",
+        "left",
+        "right",
+        "low",
+        "high",
+        "radius"
+      ],
+      "common": 80,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 560
+        }
+      },
+      "differences": {}
+    },
+    "phase2/blocks.csv": {
+      "sha256": [
+        "bb5e0b793e91575b596d7c2e783a05ff7c0b228b93f58e9632916e4b129877be",
+        "9ecffea7768bd83b0412db5824631fd2c7adf2c8575b1813311a67e52d30536f"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        320,
+        320
+      ],
+      "columns": [
+        3,
+        3
+      ],
+      "keys": [
+        "id"
+      ],
+      "common": 320,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "runtime_digest": {
+          "cells": 640,
+          "changed_cells": 640,
+          "changed_rows": 320
+        }
+      },
+      "differences": {
+        "json_sha256": {
+          "category": "runtime_digest",
+          "changed": 320,
+          "first_key": [
+            "coco000000000285"
+          ],
+          "original": "122feb7b951800c6fa38bc30ef3ae2e5bdde97b509c17fbd9b3d413ddf49ec19",
+          "replay": "49d222b785056a01b02b8b25ac482d5a3c542b1075c97ff585191483b1e803c2"
+        },
+        "scores_sha256": {
+          "category": "runtime_digest",
+          "changed": 320,
+          "first_key": [
+            "coco000000000285"
+          ],
+          "original": "0c93548f7ef1a40f87aa118760b30b27cd347bab2d888738b81282727be9fe4a",
+          "replay": "cecb8182788d4113ba580f1430270c3e32cf7ab2eacf65731787eee2c98a3d4e"
+        }
+      }
+    },
+    "phase2/calibration/per_image.csv": {
+      "sha256": [
+        "f03334b6c5937be0853c7bdd8941cbf6df4bdcc4f647177c505b074cb8f1c93d",
+        "f03334b6c5937be0853c7bdd8941cbf6df4bdcc4f647177c505b074cb8f1c93d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        1920,
+        1920
+      ],
+      "columns": [
+        12,
+        12
+      ],
+      "keys": [
+        "split",
+        "id",
+        "kind",
+        "bin"
+      ],
+      "common": 1920,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 15360
+        }
+      },
+      "differences": {}
+    },
+    "phase2/calibration/summary.csv": {
+      "sha256": [
+        "9974f2977696c487c6d29f249a76aa1ea229ed47f13e7d32f40ac37d2c8a8934",
+        "9974f2977696c487c6d29f249a76aa1ea229ed47f13e7d32f40ac37d2c8a8934"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        48,
+        48
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "kind",
+        "bin"
+      ],
+      "common": 48,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 816
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/contrasts.csv": {
+      "sha256": [
+        "af5a4e90ceb05d4c7e5d3bbab198521533e57d581678e97679a2366ac306b1ef",
+        "af5a4e90ceb05d4c7e5d3bbab198521533e57d581678e97679a2366ac306b1ef"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        192,
+        192
+      ],
+      "columns": [
+        12,
+        12
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric",
+        "group",
+        "size"
+      ],
+      "common": 192,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1344
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/dev/contrasts.csv": {
+      "sha256": [
+        "a54d2dcf991de9e93457dbd14f13c6d992fc38798b32b918cdb6bb4ed8ef830f",
+        "a54d2dcf991de9e93457dbd14f13c6d992fc38798b32b918cdb6bb4ed8ef830f"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        96,
+        96
+      ],
+      "columns": [
+        12,
+        12
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric",
+        "group",
+        "size"
+      ],
+      "common": 96,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 672
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/dev/per_image.csv": {
+      "sha256": [
+        "0938ac7a5a94b8141d76522d6b86dde95d71fa4cdc3fd6c75e1f44696715491b",
+        "0938ac7a5a94b8141d76522d6b86dde95d71fa4cdc3fd6c75e1f44696715491b"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        288,
+        288
+      ],
+      "columns": [
+        16,
+        16
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm",
+        "size"
+      ],
+      "common": 288,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 3168
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/dev/summary.csv": {
+      "sha256": [
+        "af581ed97c266d1a535be600996e6de571c53a0e305154f0d04ddcea4c8a4afb",
+        "af581ed97c266d1a535be600996e6de571c53a0e305154f0d04ddcea4c8a4afb"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        72,
+        72
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "split",
+        "arm",
+        "group",
+        "size"
+      ],
+      "common": 72,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 648
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/per_image.csv": {
+      "sha256": [
+        "b6686739702f84f37ac1d72e0dddedf566ad0da5c20fe24516766fcb3aaebe7e",
+        "b6686739702f84f37ac1d72e0dddedf566ad0da5c20fe24516766fcb3aaebe7e"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        5760,
+        5760
+      ],
+      "columns": [
+        16,
+        16
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm",
+        "size"
+      ],
+      "common": 5760,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 63360
+        }
+      },
+      "differences": {}
+    },
+    "phase2/coarse/summary.csv": {
+      "sha256": [
+        "872f062d5e128ed7acd8c4ebfbac29f77252a8972020f414259afda2017bd0aa",
+        "872f062d5e128ed7acd8c4ebfbac29f77252a8972020f414259afda2017bd0aa"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "split",
+        "arm",
+        "group",
+        "size"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1296
+        }
+      },
+      "differences": {}
+    },
+    "phase2/color_foils.csv": {
+      "sha256": [
+        "5be67a5c5818d5699be5980e3109e3c720e2d5189226821f9034279914e8a862",
+        "5be67a5c5818d5699be5980e3109e3c720e2d5189226821f9034279914e8a862"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        9,
+        9
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 9,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 45
+        }
+      },
+      "differences": {}
+    },
+    "phase2/colors/contrasts.csv": {
+      "sha256": [
+        "42a314ba40163804b417485bc6e3b187437c8f1b120404553b4b5fcd0b4e0413",
+        "42a314ba40163804b417485bc6e3b187437c8f1b120404553b4b5fcd0b4e0413"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        51,
+        51
+      ],
+      "keys": [
+        "left",
+        "right"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 294
+        }
+      },
+      "differences": {}
+    },
+    "phase2/colors/raw.csv": {
+      "sha256": [
+        "8b3d8d0c4f9b60f080f80de2dc395ec0c783bc0aeeeeead5edad206c25637207",
+        "8b3d8d0c4f9b60f080f80de2dc395ec0c783bc0aeeeeead5edad206c25637207"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        88,
+        88
+      ],
+      "columns": [
+        31,
+        31
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 88,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "provenance": {
+          "cells": 352
+        },
+        "rgb": {
+          "cells": 176
+        },
+        "values": {
+          "cells": 1936
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        88,
+        88
+      ]
+    },
+    "phase2/colors/summary.csv": {
+      "sha256": [
+        "118ed3989eeaecfd165a8b5362ef4ad461269ccf5bad67b5b80bbad0e62e5d9d",
+        "118ed3989eeaecfd165a8b5362ef4ad461269ccf5bad67b5b80bbad0e62e5d9d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        54,
+        54
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 212
+        }
+      },
+      "differences": {}
+    },
+    "phase2/contrasts.csv": {
+      "sha256": [
+        "c7ed19251a52e31577100c62364ec34c91b42440063a7b36e57415ffd0c682f8",
+        "c7ed19251a52e31577100c62364ec34c91b42440063a7b36e57415ffd0c682f8"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        966,
+        966
+      ],
+      "columns": [
+        14,
+        14
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric",
+        "group"
+      ],
+      "common": 966,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 9660
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/calibration/contrasts.csv": {
+      "sha256": [
+        "05445e140c95b8c8fdbdb6697bc6383fd4a25720b0037a97be77e93d59286952",
+        "0fa90943d4bdccb797ec17012b2b5ac7cd9793d49ac147580cbb06965c6a9471"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 32,
+          "changed_cells": 16,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "delta": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ],
+          "original": "-0.13915103984239052",
+          "replay": "-0.1391510398423475",
+          "max_abs_diff": 4.29101199017623e-13,
+          "max_key": [
+            "test",
+            "noise-original",
+            "hf_share"
+          ]
+        },
+        "low": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ],
+          "original": "-0.14566115317109235",
+          "replay": "-0.14566115317112557",
+          "max_abs_diff": 6.311340339237859e-13,
+          "max_key": [
+            "test",
+            "noise-original",
+            "hf_share"
+          ]
+        },
+        "high": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ],
+          "original": "-0.13280702319353255",
+          "replay": "-0.13280702319284604",
+          "max_abs_diff": 6.865064072769655e-13,
+          "max_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ]
+        },
+        "median": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ],
+          "original": "-0.13208689276601127",
+          "replay": "-0.13208689277467653",
+          "max_abs_diff": 8.665262951623731e-12,
+          "max_key": [
+            "test",
+            "blur-original",
+            "hf_share"
+          ]
+        }
+      }
+    },
+    "phase2/detail/calibration/per_image.csv": {
+      "sha256": [
+        "394ab32fdd2b20346c67e4cc3c115ed768187a27c24f9985f702af8be7cc3cc7",
+        "8d369cb57379d1270b44448b6a10c1ee65a41d41422120760c35a698c560cb8b"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        1216,
+        1216
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 1216,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "rgb": {
+          "cells": 1216
+        },
+        "values": {
+          "cells": 4864,
+          "changed_cells": 4862,
+          "changed_rows": 1216
+        }
+      },
+      "differences": {
+        "hf_share": {
+          "category": "values",
+          "changed": 1216,
+          "first_key": [
+            "test",
+            "coco000000000285",
+            "285",
+            "blur"
+          ],
+          "original": "0.09856598670176517",
+          "replay": "0.09856598670171948",
+          "max_abs_diff": 4.0445091720187065e-11,
+          "max_key": [
+            "test",
+            "coco000000389532",
+            "389532",
+            "noise"
+          ]
+        },
+        "fine": {
+          "category": "values",
+          "changed": 1214,
+          "first_key": [
+            "test",
+            "coco000000000285",
+            "285",
+            "blur"
+          ],
+          "original": "4.683169631368875",
+          "replay": "4.683169631370919",
+          "max_abs_diff": 1.0401350891697803e-09,
+          "max_key": [
+            "test",
+            "coco000000000872",
+            "872",
+            "original"
+          ]
+        },
+        "middle": {
+          "category": "values",
+          "changed": 1216,
+          "first_key": [
+            "test",
+            "coco000000000285",
+            "285",
+            "blur"
+          ],
+          "original": "13.051415905940274",
+          "replay": "13.051415905945083",
+          "max_abs_diff": 8.83979112131783e-09,
+          "max_key": [
+            "test",
+            "coco000000519522",
+            "519522",
+            "noise"
+          ]
+        },
+        "coarse": {
+          "category": "values",
+          "changed": 1216,
+          "first_key": [
+            "test",
+            "coco000000000285",
+            "285",
+            "blur"
+          ],
+          "original": "29.7784540829294",
+          "replay": "29.778454082965307",
+          "max_abs_diff": 1.189509646337683e-08,
+          "max_key": [
+            "test",
+            "coco000000147745",
+            "147745",
+            "original"
+          ]
+        }
+      }
+    },
+    "phase2/detail/calibration/summary.csv": {
+      "sha256": [
+        "06b92610eae9fc9df5a4c790f27712d1cfdd8e4b170eb11ac676cab6393174bc",
+        "09b3429534a78f8c5db43ac39fda38cf4d6e40482691ab9c929bd500fcb5ea1d"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 24,
+          "changed_cells": 20,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "hf_share": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur"
+          ],
+          "original": "0.06864859357365177",
+          "replay": "0.0686485935737305",
+          "max_abs_diff": 4.647948692593218e-13,
+          "max_key": [
+            "test",
+            "noise"
+          ]
+        },
+        "median": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur"
+          ],
+          "original": "0.06741678974634553",
+          "replay": "0.06741678974735801",
+          "max_abs_diff": 8.182066135731247e-12,
+          "max_key": [
+            "test",
+            "noise"
+          ]
+        },
+        "fine": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur"
+          ],
+          "original": "3.3000946010575323",
+          "replay": "3.300094601059078",
+          "max_abs_diff": 2.091837814077735e-11,
+          "max_key": [
+            "test",
+            "blur_noise"
+          ]
+        },
+        "middle": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur"
+          ],
+          "original": "11.22729162446156",
+          "replay": "11.227291624469371",
+          "max_abs_diff": 1.8996360040546278e-10,
+          "max_key": [
+            "test",
+            "original"
+          ]
+        },
+        "coarse": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "blur"
+          ],
+          "original": "32.63800084973682",
+          "replay": "32.6380008496839",
+          "max_abs_diff": 9.399059308634605e-11,
+          "max_key": [
+            "test",
+            "noise"
+          ]
+        }
+      }
+    },
+    "phase2/detail/contrasts.csv": {
+      "sha256": [
+        "976c664680288305d40666ebd9bbd38b88c5399c7404c81d4b370bfe5d981ce1",
+        "976c664680288305d40666ebd9bbd38b88c5399c7404c81d4b370bfe5d981ce1"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        10,
+        10
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric"
+      ],
+      "common": 10,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 80
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/dev/contrasts.csv": {
+      "sha256": [
+        "7c5b4c6caab49dd9fad10e1be64d2c9e3fe53eddc0bb0ac47ce21147eb8c46bc",
+        "7c5b4c6caab49dd9fad10e1be64d2c9e3fe53eddc0bb0ac47ce21147eb8c46bc"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        5,
+        5
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric"
+      ],
+      "common": 5,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 40
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/dev/per_image.csv": {
+      "sha256": [
+        "0204feccfdf292f140c99bf97480ceac9b67a763044944ab26a85532067766aa",
+        "0204feccfdf292f140c99bf97480ceac9b67a763044944ab26a85532067766aa"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 144
+        },
+        "values": {
+          "cells": 576
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/dev/summary.csv": {
+      "sha256": [
+        "74a3abfce153c7e23cf38d097e8fe40f34924b9b5877ed362d713ee7f3812ae2",
+        "74a3abfce153c7e23cf38d097e8fe40f34924b9b5877ed362d713ee7f3812ae2"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        9,
+        9
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 9,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 54
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/per_image.csv": {
+      "sha256": [
+        "7556720d76f2ada3776eab0674d014d3c7b3f22b6d6267e60bc0ea58760764be",
+        "7556720d76f2ada3776eab0674d014d3c7b3f22b6d6267e60bc0ea58760764be"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        2880,
+        2880
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 2880,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 2880
+        },
+        "values": {
+          "cells": 11520
+        }
+      },
+      "differences": {}
+    },
+    "phase2/detail/summary.csv": {
+      "sha256": [
+        "2b822d042548f541dd305f67e40e139ffa95dae76c2756de2a338e18ec8a465a",
+        "2b822d042548f541dd305f67e40e139ffa95dae76c2756de2a338e18ec8a465a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        18,
+        18
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 18,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 108
+        }
+      },
+      "differences": {}
+    },
+    "phase2/factorial/contrasts.csv": {
+      "sha256": [
+        "7480d49cf4398ca2762cae9e2314282d2f192d244e4781190966d3e075587cdc",
+        "7480d49cf4398ca2762cae9e2314282d2f192d244e4781190966d3e075587cdc"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        135,
+        135
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "metric",
+        "grid",
+        "effect"
+      ],
+      "common": 135,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 675
+        }
+      },
+      "differences": {}
+    },
+    "phase2/factorial/rows.csv": {
+      "sha256": [
+        "7addcdd4b20ad9aba0eca670ed7ac3bae9869861ad5092d5be3a6f1569dbed65",
+        "7addcdd4b20ad9aba0eca670ed7ac3bae9869861ad5092d5be3a6f1569dbed65"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm",
+        "grid"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 128
+        },
+        "calls": {
+          "cells": 128
+        },
+        "values": {
+          "cells": 1152
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        64,
+        64
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_control": 256
+        },
+        {
+          "n_control": 256
+        }
+      ]
+    },
+    "phase2/factorial/summary.csv": {
+      "sha256": [
+        "212fafd3591a9fa593490c46f12ec93083db8834eed79f6916b96b7d3f9fd34e",
+        "212fafd3591a9fa593490c46f12ec93083db8834eed79f6916b96b7d3f9fd34e"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        8,
+        8
+      ],
+      "columns": [
+        12,
+        12
+      ],
+      "keys": [
+        "arm",
+        "grid"
+      ],
+      "common": 8,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 80
+        }
+      },
+      "differences": {}
+    },
+    "phase2/joint.csv": {
+      "sha256": [
+        "1334a5499015d4699b39619cb11f3a8348dcabc40fe4e1b4b600a6690e6932ee",
+        "1334a5499015d4699b39619cb11f3a8348dcabc40fe4e1b4b600a6690e6932ee"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        16,
+        16
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "contrast",
+        "group"
+      ],
+      "common": 16,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 112
+        }
+      },
+      "differences": {}
+    },
+    "phase2/per_image.csv": {
+      "sha256": [
+        "9fd087e61cbc4bb039d049d37605dbab425d7ae922b786b55505160e25eafebe",
+        "9fd087e61cbc4bb039d049d37605dbab425d7ae922b786b55505160e25eafebe"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        320,
+        320
+      ],
+      "columns": [
+        68,
+        68
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed"
+      ],
+      "common": 320,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 20800
+        }
+      },
+      "differences": {}
+    },
+    "phase2/probe.csv": {
+      "sha256": [
+        "028716e79713c17caad367129205c9052be29cc9f7b33ee5c7bbbd82d0741611",
+        "028716e79713c17caad367129205c9052be29cc9f7b33ee5c7bbbd82d0741611"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "step"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 48
+        }
+      },
+      "differences": {}
+    },
+    "phase2/rows.csv": {
+      "sha256": [
+        "f694d4ea08daff7882ab4c256cdbb4f889539a398cc26151e1974e7dee8f80ea",
+        "23a21f70a0dfbaa3e8a2a7184db3e469014c8b66765abebac46c6046a922690d"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        2880,
+        2880
+      ],
+      "columns": [
+        43,
+        43
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 2880,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "provenance": {
+          "cells": 20160
+        },
+        "calls": {
+          "cells": 23040
+        },
+        "values": {
+          "cells": 57600
+        },
+        "runtime": {
+          "cells": 8640,
+          "changed_cells": 2880,
+          "changed_rows": 2880
+        },
+        "rgb": {
+          "cells": 2880
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 2880,
+          "first_key": [
+            "dev",
+            "coco000000001000",
+            "61459",
+            "back"
+          ],
+          "original": "3.7186649651266634",
+          "replay": "1.322867278009653",
+          "max_abs_diff": 10.400980688631535,
+          "max_key": [
+            "dev",
+            "coco000000378454",
+            "61453",
+            "full"
+          ]
+        }
+      },
+      "rendered_outputs": [
+        2880,
+        2880
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 17280,
+          "n_control": 6400,
+          "computed_dit": 12503,
+          "computed_control": 5463,
+          "diagnostic_dit": 96
+        },
+        {
+          "n_dit": 17280,
+          "n_control": 6400,
+          "computed_dit": 12503,
+          "computed_control": 5463,
+          "diagnostic_dit": 96
+        }
+      ]
+    },
+    "phase2/summary.csv": {
+      "sha256": [
+        "4fb47503cf1c5fbd48e37a191a2c548f24f8a139a4416ee4ea217696f51945af",
+        "4fb47503cf1c5fbd48e37a191a2c548f24f8a139a4416ee4ea217696f51945af"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        72,
+        72
+      ],
+      "columns": [
+        21,
+        21
+      ],
+      "keys": [
+        "split",
+        "arm",
+        "group"
+      ],
+      "common": 72,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1080
+        },
+        "calls": {
+          "cells": 216
+        }
+      },
+      "differences": {}
+    },
+    "phase2/tail/contrasts.csv": {
+      "sha256": [
+        "bf24a82a584b7855b32c42ad609c7d2193ed207188e57f1b5957ea77e308a97d",
+        "bf24a82a584b7855b32c42ad609c7d2193ed207188e57f1b5957ea77e308a97d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        63,
+        63
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "contrast",
+        "metric"
+      ],
+      "common": 63,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 315
+        }
+      },
+      "differences": {}
+    },
+    "phase2/tail/reference.csv": {
+      "sha256": [
+        "1b5f8f963554fd5cd4c6acf8169666f3dc4f80f45e45a6b1d0110a2de2407a7a",
+        "1b5f8f963554fd5cd4c6acf8169666f3dc4f80f45e45a6b1d0110a2de2407a7a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        56,
+        56
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "contrast",
+        "metric"
+      ],
+      "common": 56,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 392
+        }
+      },
+      "differences": {}
+    },
+    "phase2/tail/rows.csv": {
+      "sha256": [
+        "9a49c91dd08563c5c2c82bea55d59b140547355dd117b491cd1dc1e881e55546",
+        "9a49c91dd08563c5c2c82bea55d59b140547355dd117b491cd1dc1e881e55546"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        16,
+        16
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 144
+        },
+        "calls": {
+          "cells": 432
+        },
+        "values": {
+          "cells": 1296
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        80,
+        80
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 864,
+          "n_control": 640
+        },
+        {
+          "n_dit": 864,
+          "n_control": 640
+        }
+      ]
+    },
+    "phase2/tail/summary.csv": {
+      "sha256": [
+        "fb3c1ce21b4bad46141bf98ec48f4e5b27ab16c27c4ce2d8cb275e90e49345da",
+        "fb3c1ce21b4bad46141bf98ec48f4e5b27ab16c27c4ce2d8cb275e90e49345da"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        9,
+        9
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 9,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 90
+        }
+      },
+      "differences": {}
+    },
+    "phase2/timing.csv": {
+      "sha256": [
+        "c0784a7f6891f7c2143770ffb6164e571a810b5511c470c7ec7e2c8a1c0083cb",
+        "bfbaee12a831ef5f302379ca785a681bb92733c164008f1ae57a070f3f9064c7"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        42,
+        42
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "arm",
+        "round"
+      ],
+      "common": 42,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 84
+        },
+        "runtime": {
+          "cells": 126,
+          "changed_cells": 84,
+          "changed_rows": 42
+        },
+        "calls": {
+          "cells": 84
+        },
+        "rgb": {
+          "cells": 42
+        }
+      },
+      "differences": {
+        "gpu": {
+          "category": "runtime",
+          "changed": 42,
+          "first_key": [
+            "back_eq",
+            "1"
+          ],
+          "original": "3",
+          "replay": "1",
+          "max_abs_diff": 2.0,
+          "max_key": [
+            "back_eq",
+            "1"
+          ]
+        },
+        "seconds": {
+          "category": "runtime",
+          "changed": 42,
+          "first_key": [
+            "back_eq",
+            "1"
+          ],
+          "original": "2.8014902169816196",
+          "replay": "2.4014321509748697",
+          "max_abs_diff": 0.5881853252649307,
+          "max_key": [
+            "full",
+            "4"
+          ]
+        }
+      }
+    },
+    "phase2/timing_summary.csv": {
+      "sha256": [
+        "53b10a8775ee41a04aadd9bdad4c4c298491f6bad6b7b03a2583e4f1bd971e29",
+        "b509eb95284a58b411c7fd037a37b63eab9941ea8f4f0f506d85b2ccde98676f"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 18
+        },
+        "runtime": {
+          "cells": 42,
+          "changed_cells": 29,
+          "changed_rows": 6
+        }
+      },
+      "differences": {
+        "median": {
+          "category": "runtime",
+          "changed": 6,
+          "first_key": [
+            "back_eq"
+          ],
+          "original": "2.7902185008861125",
+          "replay": "2.4080572817474604",
+          "max_abs_diff": 0.547469487413764,
+          "max_key": [
+            "full"
+          ]
+        },
+        "min": {
+          "category": "runtime",
+          "changed": 6,
+          "first_key": [
+            "back_eq"
+          ],
+          "original": "2.7522967369295657",
+          "replay": "2.398135907948017",
+          "max_abs_diff": 0.5740784439258277,
+          "max_key": [
+            "full"
+          ]
+        },
+        "max": {
+          "category": "runtime",
+          "changed": 6,
+          "first_key": [
+            "back_eq"
+          ],
+          "original": "2.824037632904947",
+          "replay": "2.4326666677370667",
+          "max_abs_diff": 0.5741146160289645,
+          "max_key": [
+            "full"
+          ]
+        },
+        "p90": {
+          "category": "runtime",
+          "changed": 6,
+          "first_key": [
+            "back_eq"
+          ],
+          "original": "2.819178002420813",
+          "replay": "2.420722793787718",
+          "max_abs_diff": 0.5778327109292145,
+          "max_key": [
+            "full"
+          ]
+        },
+        "median_paired_saving": {
+          "category": "runtime",
+          "changed": 5,
+          "first_key": [
+            "back_eq"
+          ],
+          "original": "0.32148240268932693",
+          "replay": "0.3239492759370006",
+          "max_abs_diff": 0.003631262999919005,
+          "max_key": [
+            "front"
+          ]
+        }
+      }
+    },
+    "phase3/bench/clean/heads.csv": {
+      "sha256": [
+        "602413c114459af62aa842acb71587d1630a1028c001bc2167eab766ad71d128",
+        "6bce19d5876f7f864bbba174651634511851cfa70bdc562b0492eb579e3a09d7"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        30,
+        30
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "arm",
+        "round"
+      ],
+      "common": 30,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 120
+        },
+        "runtime": {
+          "cells": 60,
+          "changed_cells": 60,
+          "changed_rows": 30
+        }
+      },
+      "differences": {
+        "total_ms": {
+          "category": "runtime",
+          "changed": 30,
+          "first_key": [
+            "conv",
+            "1"
+          ],
+          "original": "7.010303974151611",
+          "replay": "7.1045122146606445",
+          "max_abs_diff": 0.32358407974243164,
+          "max_key": [
+            "conv",
+            "5"
+          ]
+        },
+        "ms_per_call": {
+          "category": "runtime",
+          "changed": 30,
+          "first_key": [
+            "conv",
+            "1"
+          ],
+          "original": "0.3505151987075806",
+          "replay": "0.3552256107330322",
+          "max_abs_diff": 0.016179203987121582,
+          "max_key": [
+            "conv",
+            "5"
+          ]
+        }
+      }
+    },
+    "phase3/bench/clean/heads_summary.csv": {
+      "sha256": [
+        "9bc4a8710e9e1ecbcfb02ba0d2f139ed6f01b7f7b84bf54a3ef773087718ece6",
+        "c2de242aa5920254c14e45977b496cec010ea1ebdc202f32182d083605b75cfa"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        2,
+        2
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 2,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 8
+        },
+        "runtime": {
+          "cells": 8,
+          "changed_cells": 8,
+          "changed_rows": 2
+        }
+      },
+      "differences": {
+        "median": {
+          "category": "runtime",
+          "changed": 2,
+          "first_key": [
+            "conv"
+          ],
+          "original": "0.33696959018707273",
+          "replay": "0.34486238956451415",
+          "max_abs_diff": 0.007892799377441417,
+          "max_key": [
+            "conv"
+          ]
+        },
+        "p90": {
+          "category": "runtime",
+          "changed": 2,
+          "first_key": [
+            "conv"
+          ],
+          "original": "0.3403811264038086",
+          "replay": "0.35201632022857665",
+          "max_abs_diff": 0.011635193824768075,
+          "max_key": [
+            "conv"
+          ]
+        },
+        "min": {
+          "category": "runtime",
+          "changed": 2,
+          "first_key": [
+            "conv"
+          ],
+          "original": "0.3351903915405273",
+          "replay": "0.3415215969085693",
+          "max_abs_diff": 0.006331205368041992,
+          "max_key": [
+            "conv"
+          ]
+        },
+        "max": {
+          "category": "runtime",
+          "changed": 2,
+          "first_key": [
+            "conv"
+          ],
+          "original": "0.3505151987075806",
+          "replay": "0.3552256107330322",
+          "max_abs_diff": 0.004710412025451638,
+          "max_key": [
+            "conv"
+          ]
+        }
+      }
+    },
+    "phase3/bench/clean/raw.csv": {
+      "sha256": [
+        "ffabb32978de58b56a0e99d5c007487af83b1733d9c3179616fe38e77dacaebf",
+        "a5a9efe398955fa922dfe412fe82222f7ddf2d83377a29b1300311b713304900"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        35,
+        35
+      ],
+      "columns": [
+        12,
+        12
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm",
+        "round"
+      ],
+      "common": 35,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 105
+        },
+        "runtime": {
+          "cells": 70,
+          "changed_cells": 35,
+          "changed_rows": 35
+        },
+        "calls": {
+          "cells": 70
+        },
+        "rgb": {
+          "cells": 35
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 35,
+          "first_key": [
+            "coco000000392722",
+            "93869",
+            "conv",
+            "1"
+          ],
+          "original": "2.77476241113618",
+          "replay": "2.4758890229277313",
+          "max_abs_diff": 2.742528256960213,
+          "max_key": [
+            "coco000000392722",
+            "93869",
+            "full",
+            "7"
+          ]
+        }
+      }
+    },
+    "phase3/bench/clean/summary.csv": {
+      "sha256": [
+        "7bc42e2c60481e73b22703a4b38592078a0fc0af59e9e11343d66ae8445605e8",
+        "5076bbe38d328f2151b7a05d52051edf457db539904fa3824d943ecf960e28b7"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        5,
+        5
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 5,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 20
+        },
+        "runtime": {
+          "cells": 40,
+          "changed_cells": 28,
+          "changed_rows": 5
+        }
+      },
+      "differences": {
+        "median": {
+          "category": "runtime",
+          "changed": 5,
+          "first_key": [
+            "conv"
+          ],
+          "original": "2.944574360270053",
+          "replay": "2.49644891731441",
+          "max_abs_diff": 0.6500533698126674,
+          "max_key": [
+            "full"
+          ]
+        },
+        "p90": {
+          "category": "runtime",
+          "changed": 5,
+          "first_key": [
+            "conv"
+          ],
+          "original": "3.5852213217876856",
+          "replay": "2.501643725670874",
+          "max_abs_diff": 1.5140858205966659,
+          "max_key": [
+            "full"
+          ]
+        },
+        "min": {
+          "category": "runtime",
+          "changed": 5,
+          "first_key": [
+            "conv"
+          ],
+          "original": "2.77476241113618",
+          "replay": "2.4758890229277313",
+          "max_abs_diff": 0.46899941517040133,
+          "max_key": [
+            "full"
+          ]
+        },
+        "max": {
+          "category": "runtime",
+          "changed": 5,
+          "first_key": [
+            "conv"
+          ],
+          "original": "4.008425401058048",
+          "replay": "2.505566413048655",
+          "max_abs_diff": 2.7183771929703653,
+          "max_key": [
+            "full"
+          ]
+        },
+        "median_paired_saving_vs_full": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "conv"
+          ],
+          "original": "0.32179786629555374",
+          "replay": "0.31723706204407465",
+          "max_abs_diff": 0.009289519468775653,
+          "max_key": [
+            "hold"
+          ]
+        },
+        "median_paired_delta_vs_hold_ms": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "conv"
+          ],
+          "original": "9.053416550159454",
+          "replay": "0.4850011318922043",
+          "max_abs_diff": 170.18499923869967,
+          "max_key": [
+            "full"
+          ]
+        }
+      }
+    },
+    "phase3/bench/grid/raw.csv": {
+      "sha256": [
+        "3a10d096c593271b404a49553de176ce625419c73f2947bf9f0007dc4b0bbcb0",
+        "d52775fa0bfc58f2db6ff953bbff9ece24cdceff1ed1f6e9d39ed090d62886ac"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        28,
+        28
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm",
+        "round"
+      ],
+      "common": 28,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 84
+        },
+        "runtime": {
+          "cells": 56,
+          "changed_cells": 28,
+          "changed_rows": 28
+        },
+        "calls": {
+          "cells": 84
+        },
+        "rgb": {
+          "cells": 28
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 28,
+          "first_key": [
+            "coco000000454798",
+            "74123",
+            "full",
+            "1"
+          ],
+          "original": "3.5607125419192016",
+          "replay": "3.5593646271154284",
+          "max_abs_diff": 0.41975975688546896,
+          "max_key": [
+            "coco000000454798",
+            "74123",
+            "full",
+            "7"
+          ]
+        }
+      }
+    },
+    "phase3/bench/grid/summary.csv": {
+      "sha256": [
+        "a1d7c12054f78b50dcf1e9a964262cf6db28fee7e82ba986561dfd6397ade354",
+        "0584f54c82ecc041eaa278270bb7f329b0bb1e5cefabf34c7a6735f658c183d2"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 4
+        },
+        "runtime": {
+          "cells": 32,
+          "changed_cells": 21,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "median_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "3.798242283053696",
+          "replay": "3.629859395790845",
+          "max_abs_diff": 0.168382887262851,
+          "max_key": [
+            "full"
+          ]
+        },
+        "min_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "3.5607125419192016",
+          "replay": "3.5593646271154284",
+          "max_abs_diff": 0.045579043217003345,
+          "max_key": [
+            "move_conv"
+          ]
+        },
+        "max_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "4.059313139878213",
+          "replay": "3.65189661225304",
+          "max_abs_diff": 0.40741652762517333,
+          "max_key": [
+            "full"
+          ]
+        },
+        "paired_delta_vs_split_ms": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "1213.7886732816696",
+          "replay": "1134.3978429213166",
+          "max_abs_diff": 79.390830360353,
+          "max_key": [
+            "full"
+          ]
+        },
+        "saving_vs_full": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "move"
+          ],
+          "original": "0.32188412081686846",
+          "replay": "0.3185644396922238",
+          "max_abs_diff": 0.0033196811246446467,
+          "max_key": [
+            "move"
+          ]
+        },
+        "paired_saving_vs_full": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "move"
+          ],
+          "original": "0.32188412081686846",
+          "replay": "0.3151115214251926",
+          "max_abs_diff": 0.006772599391675849,
+          "max_key": [
+            "move"
+          ]
+        }
+      }
+    },
+    "phase3/grid/by_seed.csv": {
+      "sha256": [
+        "d5fd168ff2f45674c65b87c1c4c2bcc0b91b31b4789b21fadabeaf88eb8abb2d",
+        "d5fd168ff2f45674c65b87c1c4c2bcc0b91b31b4789b21fadabeaf88eb8abb2d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        96,
+        96
+      ],
+      "columns": [
+        5,
+        5
+      ],
+      "keys": [
+        "id",
+        "metric"
+      ],
+      "common": 96,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 288
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid/means.csv": {
+      "sha256": [
+        "32f80f0430e3e9d529f7ef8d4cdc4b21abb591a36bdb69be3f1f3d2131bcd792",
+        "32f80f0430e3e9d529f7ef8d4cdc4b21abb591a36bdb69be3f1f3d2131bcd792"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 44
+        },
+        "calls": {
+          "cells": 8
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid/paired.csv": {
+      "sha256": [
+        "f4dcef7a685f0478606a8c079153aaaa172c04faa3976295f81876a79783b4bd",
+        "11a23b250dba90750190cfb62bc78c2b17a217aa439855624af8ce07fd15946e"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        36,
+        36
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 36,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 252,
+          "changed_cells": 8,
+          "changed_rows": 8
+        }
+      },
+      "differences": {
+        "high": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "conv",
+            "move",
+            "net_512"
+          ],
+          "original": "-0.0024371176903793",
+          "replay": "-0.0024371176903793005",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "move_conv",
+            "conv",
+            "net_f1"
+          ]
+        },
+        "low": {
+          "category": "values",
+          "changed": 4,
+          "first_key": [
+            "test",
+            "conv",
+            "move_conv",
+            "net_f1"
+          ],
+          "original": "-0.06330055200321122",
+          "replay": "-0.06330055200321123",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "conv",
+            "move_conv",
+            "net_f1"
+          ]
+        }
+      }
+    },
+    "phase3/grid/per_image.csv": {
+      "sha256": [
+        "da3d15c21fee55cef96ffca9310ac5abf130f38b76df591fedee8e47b2509e6c",
+        "da3d15c21fee55cef96ffca9310ac5abf130f38b76df591fedee8e47b2509e6c"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1280
+        },
+        "calls": {
+          "cells": 256
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid/rows.csv": {
+      "sha256": [
+        "00485743a12da51b76447344fd8e77f2b227325aaed8648047bea1decca56c62",
+        "00485743a12da51b76447344fd8e77f2b227325aaed8648047bea1decca56c62"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        256,
+        256
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 256,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 256
+        },
+        "provenance": {
+          "cells": 1024
+        },
+        "calls": {
+          "cells": 512
+        },
+        "values": {
+          "cells": 2304
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        256,
+        256
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1536,
+          "n_control": 512
+        },
+        {
+          "n_dit": 1536,
+          "n_control": 512
+        }
+      ]
+    },
+    "phase3/grid_refs/interaction.csv": {
+      "sha256": [
+        "29bf77c64c2213d493528250a1b46fa31700051cc3cad859c7a70342d6c47ee8",
+        "29bf77c64c2213d493528250a1b46fa31700051cc3cad859c7a70342d6c47ee8"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        3,
+        3
+      ],
+      "columns": [
+        8,
+        8
+      ],
+      "keys": [
+        "metric"
+      ],
+      "common": 3,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 21
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid_refs/means.csv": {
+      "sha256": [
+        "4adb32ddff281f68147b0aa2f11ab8702602f75bdacfcf1a87e2c608f58b0e9a",
+        "4adb32ddff281f68147b0aa2f11ab8702602f75bdacfcf1a87e2c608f58b0e9a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 66
+        },
+        "calls": {
+          "cells": 12
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid_refs/paired.csv": {
+      "sha256": [
+        "24e2008b8583764519714314d94dc090d7b0dfc75e7bb5eae568d7a2b279d5d3",
+        "fe4c14d317a332508060b5bb0e45477e373d89d7d6bf12f6a351e6e835dc313f"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        90,
+        90
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 90,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 630,
+          "changed_cells": 10,
+          "changed_rows": 10
+        }
+      },
+      "differences": {
+        "high": {
+          "category": "values",
+          "changed": 5,
+          "first_key": [
+            "test",
+            "conv",
+            "move",
+            "net_512"
+          ],
+          "original": "-0.0024371176903793",
+          "replay": "-0.0024371176903793005",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "move_conv",
+            "conv",
+            "net_f1"
+          ]
+        },
+        "low": {
+          "category": "values",
+          "changed": 5,
+          "first_key": [
+            "test",
+            "conv",
+            "move_conv",
+            "net_f1"
+          ],
+          "original": "-0.06330055200321122",
+          "replay": "-0.06330055200321123",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "conv",
+            "move_conv",
+            "net_f1"
+          ]
+        }
+      }
+    },
+    "phase3/grid_refs/per_image.csv": {
+      "sha256": [
+        "31b77811d87866aecff7851ed27600afc4afbfce282f01249fec217d6398615d",
+        "31b77811d87866aecff7851ed27600afc4afbfce282f01249fec217d6398615d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        192,
+        192
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 192,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1920
+        },
+        "calls": {
+          "cells": 384
+        }
+      },
+      "differences": {}
+    },
+    "phase3/grid_refs/rows.csv": {
+      "sha256": [
+        "07447e354a0cc03d5ede1101233715687d08f552057adb08545bb3726640290a",
+        "07447e354a0cc03d5ede1101233715687d08f552057adb08545bb3726640290a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        256,
+        256
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 256,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 256
+        },
+        "provenance": {
+          "cells": 1024
+        },
+        "calls": {
+          "cells": 512
+        },
+        "values": {
+          "cells": 2304
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        256,
+        256
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1536,
+          "n_control": 768
+        },
+        {
+          "n_dit": 1536,
+          "n_control": 768
+        }
+      ]
+    },
+    "phase3/oracle/means.csv": {
+      "sha256": [
+        "14b15c59d000a11900d4a79b5736c0ded3511710265bed153cb56cadd367036b",
+        "14b15c59d000a11900d4a79b5736c0ded3511710265bed153cb56cadd367036b"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        8,
+        8
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 8,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 88
+        },
+        "calls": {
+          "cells": 16
+        }
+      },
+      "differences": {}
+    },
+    "phase3/oracle/paired.csv": {
+      "sha256": [
+        "9a72c9d54fa7bd72bd9c5f3998665a2684a21449e609e67046f1f1a42a5fecb8",
+        "69e1f1021c22e3e44da90864d02e23305da8a0fe330f0bb286f8ba77cc9d9d47"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        168,
+        168
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 168,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 1176,
+          "changed_cells": 4,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "low": {
+          "category": "values",
+          "changed": 2,
+          "first_key": [
+            "dev",
+            "fresh1",
+            "full30",
+            "net_f1"
+          ],
+          "original": "-0.046472766034165156",
+          "replay": "-0.04647276603416515",
+          "max_abs_diff": 6.938893903907228e-18,
+          "max_key": [
+            "dev",
+            "fresh1",
+            "full30",
+            "net_f1"
+          ]
+        },
+        "high": {
+          "category": "values",
+          "changed": 2,
+          "first_key": [
+            "dev",
+            "fresh4",
+            "fresh2",
+            "net_512"
+          ],
+          "original": "0.017704037683099336",
+          "replay": "0.017704037683099333",
+          "max_abs_diff": 6.938893903907228e-18,
+          "max_key": [
+            "dev",
+            "full30",
+            "fresh1",
+            "net_f1"
+          ]
+        }
+      }
+    },
+    "phase3/oracle/per_image.csv": {
+      "sha256": [
+        "81a57cffc23be85fd2631bb8812a0cd2127e1cb8d12323a72f2cbb17f867835c",
+        "81a57cffc23be85fd2631bb8812a0cd2127e1cb8d12323a72f2cbb17f867835c"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1280
+        },
+        "calls": {
+          "cells": 256
+        }
+      },
+      "differences": {}
+    },
+    "phase3/oracle/rows.csv": {
+      "sha256": [
+        "c2b375cea643310f92018fc8ae63135461dc45c8b92b9ecea189eaed54a2584b",
+        "c2b375cea643310f92018fc8ae63135461dc45c8b92b9ecea189eaed54a2584b"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 128
+        },
+        "provenance": {
+          "cells": 512
+        },
+        "calls": {
+          "cells": 256
+        },
+        "values": {
+          "cells": 1152
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        128,
+        128
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1280,
+          "n_control": 816
+        },
+        {
+          "n_dit": 1280,
+          "n_control": 816
+        }
+      ]
+    },
+    "phase3/positions/matched.csv": {
+      "sha256": [
+        "956a4bbb87549ce8fb6911074bf72c232dbeae98b8209fe45506d09bfa785d7d",
+        "956a4bbb87549ce8fb6911074bf72c232dbeae98b8209fe45506d09bfa785d7d"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        24,
+        24
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "arm",
+        "metric"
+      ],
+      "common": 24,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 120
+        }
+      },
+      "differences": {}
+    },
+    "phase3/positions/means.csv": {
+      "sha256": [
+        "a81938b61cf005d4e00052a0be7d07993c425e5d24335bca9b5f5fadf53e9a85",
+        "a81938b61cf005d4e00052a0be7d07993c425e5d24335bca9b5f5fadf53e9a85"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        9,
+        9
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 9,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 99
+        },
+        "calls": {
+          "cells": 18
+        }
+      },
+      "differences": {}
+    },
+    "phase3/positions/paired.csv": {
+      "sha256": [
+        "77c85c9ffbcc68efbe7d329d9eb7e7f91f2e6495108441c1f93778ed44268438",
+        "77c85c9ffbcc68efbe7d329d9eb7e7f91f2e6495108441c1f93778ed44268438"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        216,
+        216
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 216,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1512
+        }
+      },
+      "differences": {}
+    },
+    "phase3/positions/per_image.csv": {
+      "sha256": [
+        "c9080ecfd4bf3fccc76ee5226d4780a78c61cdc42c958cc1ff3245af73928295",
+        "c9080ecfd4bf3fccc76ee5226d4780a78c61cdc42c958cc1ff3245af73928295"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1440
+        },
+        "calls": {
+          "cells": 288
+        }
+      },
+      "differences": {}
+    },
+    "phase3/positions/rows.csv": {
+      "sha256": [
+        "131c612669225bb480a1b4badf8261950d915090b69da574c4d89a9b656ba9ce",
+        "131c612669225bb480a1b4badf8261950d915090b69da574c4d89a9b656ba9ce"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        144,
+        144
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 144,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 144
+        },
+        "provenance": {
+          "cells": 576
+        },
+        "calls": {
+          "cells": 288
+        },
+        "values": {
+          "cells": 1296
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        144,
+        144
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1824,
+          "n_control": 736
+        },
+        {
+          "n_dit": 1824,
+          "n_control": 736
+        }
+      ]
+    },
+    "phase3/probe_report/contrasts.csv": {
+      "sha256": [
+        "0a404ea8c07a23a009e9956856b78ed1dcfd0f875b6dfd82afcc0226ff3bb22a",
+        "0a404ea8c07a23a009e9956856b78ed1dcfd0f875b6dfd82afcc0226ff3bb22a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        52,
+        52
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "contrast",
+        "step"
+      ],
+      "common": 52,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 364
+        }
+      },
+      "differences": {}
+    },
+    "phase3/probe_report/layers.csv": {
+      "sha256": [
+        "166c54a8b568f0b9fcc8fb789b6deab6e10670bbf8a7ab2e2c70317714504fb7",
+        "166c54a8b568f0b9fcc8fb789b6deab6e10670bbf8a7ab2e2c70317714504fb7"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        138,
+        138
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "step",
+        "layer"
+      ],
+      "common": 138,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 966
+        }
+      },
+      "differences": {}
+    },
+    "phase3/probe_report/per_image.csv": {
+      "sha256": [
+        "5e0e34af87e3b07ec97d4abaad2c2d0e7384045fff87cbfeb02c95df365658e9",
+        "5e0e34af87e3b07ec97d4abaad2c2d0e7384045fff87cbfeb02c95df365658e9"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        96,
+        96
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "step"
+      ],
+      "common": 96,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1152
+        }
+      },
+      "differences": {}
+    },
+    "phase3/probe_report/steps.csv": {
+      "sha256": [
+        "cafcc850a917fe92a9cf31d348f74287f5b2061ee3a493418751c2f27a150f31",
+        "cafcc850a917fe92a9cf31d348f74287f5b2061ee3a493418751c2f27a150f31"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        6,
+        6
+      ],
+      "columns": [
+        37,
+        37
+      ],
+      "keys": [
+        "step"
+      ],
+      "common": 6,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 216
+        }
+      },
+      "differences": {}
+    },
+    "phase3/relocate/means.csv": {
+      "sha256": [
+        "23808451f53660e378e97d279766f879ced4d2cfd2816e08cd951b445af181ef",
+        "23808451f53660e378e97d279766f879ced4d2cfd2816e08cd951b445af181ef"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        8,
+        8
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 8,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 88
+        },
+        "calls": {
+          "cells": 16
+        }
+      },
+      "differences": {}
+    },
+    "phase3/relocate/paired.csv": {
+      "sha256": [
+        "06450d89febfbf2381cf62c85b175b58783674e120bd0760be297dd72725b83a",
+        "06450d89febfbf2381cf62c85b175b58783674e120bd0760be297dd72725b83a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        168,
+        168
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 168,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1176
+        }
+      },
+      "differences": {}
+    },
+    "phase3/relocate/per_image.csv": {
+      "sha256": [
+        "b1f63fc969f7d3d5e269bd2a8f460c90c7ac1624ec824338baa619c6c5159e44",
+        "b1f63fc969f7d3d5e269bd2a8f460c90c7ac1624ec824338baa619c6c5159e44"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1280
+        },
+        "calls": {
+          "cells": 256
+        }
+      },
+      "differences": {}
+    },
+    "phase3/relocate/rows.csv": {
+      "sha256": [
+        "91057390a6428d85d0c62c36e140c717bfc301b6d0c1e26c934738ba21f76fbb",
+        "91057390a6428d85d0c62c36e140c717bfc301b6d0c1e26c934738ba21f76fbb"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        128,
+        128
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 128,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 128
+        },
+        "provenance": {
+          "cells": 512
+        },
+        "calls": {
+          "cells": 256
+        },
+        "values": {
+          "cells": 1152
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        128,
+        128
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 1152,
+          "n_control": 704
+        },
+        {
+          "n_dit": 1152,
+          "n_control": 704
+        }
+      ]
+    },
+    "phase3/test/by_seed.csv": {
+      "sha256": [
+        "841123c6efea0f405866e13c811694c86b2eee49aa669ce972a58ea623110801",
+        "841123c6efea0f405866e13c811694c86b2eee49aa669ce972a58ea623110801"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        96,
+        96
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "id",
+        "metric"
+      ],
+      "common": 96,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 480
+        }
+      },
+      "differences": {}
+    },
+    "phase3/test/means.csv": {
+      "sha256": [
+        "0331e25b61f989dd7d6d9fad2a397c3f10203713ac0a735b6f0ea5e07c72874a",
+        "0331e25b61f989dd7d6d9fad2a397c3f10203713ac0a735b6f0ea5e07c72874a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        9,
+        9
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 9,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 99
+        },
+        "calls": {
+          "cells": 18
+        }
+      },
+      "differences": {}
+    },
+    "phase3/test/paired.csv": {
+      "sha256": [
+        "f0dbfa8f4db87bbc6191305530f6e6ee013e5a7b3ab6f8867aeaffb5b1a58e5c",
+        "832ee546314d33d17435574492b8c3697ab190eab127024970b4780cda4478e4"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        216,
+        216
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 216,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 1512,
+          "changed_cells": 6,
+          "changed_rows": 6
+        }
+      },
+      "differences": {
+        "high": {
+          "category": "values",
+          "changed": 3,
+          "first_key": [
+            "test",
+            "cache",
+            "full30",
+            "net_512"
+          ],
+          "original": "-0.06185467570966611",
+          "replay": "-0.0618546757096661",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "full30",
+            "cache",
+            "net_f1"
+          ]
+        },
+        "low": {
+          "category": "values",
+          "changed": 3,
+          "first_key": [
+            "test",
+            "cache",
+            "full30",
+            "net_f1"
+          ],
+          "original": "-0.09642255426913683",
+          "replay": "-0.09642255426913682",
+          "max_abs_diff": 1.3877787807814457e-17,
+          "max_key": [
+            "test",
+            "cache",
+            "full30",
+            "net_f1"
+          ]
+        }
+      }
+    },
+    "phase3/test/per_image.csv": {
+      "sha256": [
+        "b62104a6fc160d2d5f504e27a4d0e841271059d501987a86fc3adf665e63b1d4",
+        "b62104a6fc160d2d5f504e27a4d0e841271059d501987a86fc3adf665e63b1d4"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        288,
+        288
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 288,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 2880
+        },
+        "calls": {
+          "cells": 576
+        }
+      },
+      "differences": {}
+    },
+    "phase3/test/rows.csv": {
+      "sha256": [
+        "81b5d445dd44c350ffdcd9302a0d19a8c37069d4ef823c18c7093ef9a02fc894",
+        "81b5d445dd44c350ffdcd9302a0d19a8c37069d4ef823c18c7093ef9a02fc894"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        576,
+        576
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 576,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 576
+        },
+        "provenance": {
+          "cells": 2304
+        },
+        "calls": {
+          "cells": 1152
+        },
+        "values": {
+          "cells": 5184
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        576,
+        576
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 5184,
+          "n_control": 3200
+        },
+        {
+          "n_dit": 5184,
+          "n_control": 3200
+        }
+      ]
+    },
+    "phase3/test/sensitivity.csv": {
+      "sha256": [
+        "fcd3eb53c775fa9d3bdb7a64f62448d3b25bf26aebc2589074bef40f7994c969",
+        "fcd3eb53c775fa9d3bdb7a64f62448d3b25bf26aebc2589074bef40f7994c969"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        3,
+        3
+      ],
+      "columns": [
+        14,
+        14
+      ],
+      "keys": [
+        "metric"
+      ],
+      "common": 3,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 39
+        }
+      },
+      "differences": {}
+    },
+    "phase3/test/velocity.csv": {
+      "sha256": [
+        "e60c99ab278336edfb808d47150345bcc03e21f107e06b73aa77139d1499be08",
+        "e60c99ab278336edfb808d47150345bcc03e21f107e06b73aa77139d1499be08"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        64,
+        64
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "id",
+        "seed"
+      ],
+      "common": 64,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 320
+        }
+      },
+      "differences": {}
+    },
+    "phase3/train/summary.csv": {
+      "replay_path": "phase3/training_summary_recomputed.csv",
+      "sha256": [
+        "4b0f527207d9357a86978ae76a6bca40923ecc520da529f61b22131419b7c1e8",
+        "4b0f527207d9357a86978ae76a6bca40923ecc520da529f61b22131419b7c1e8"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 24
+        },
+        "runtime": {
+          "cells": 8
+        }
+      },
+      "differences": {}
+    },
+    "phase3/val/means.csv": {
+      "sha256": [
+        "c2715343f8f58b30c26a1140ff908da59e8768785a0e684df97e1a4a0722b295",
+        "c2715343f8f58b30c26a1140ff908da59e8768785a0e684df97e1a4a0722b295"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        7,
+        7
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 7,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 77
+        },
+        "calls": {
+          "cells": 14
+        }
+      },
+      "differences": {}
+    },
+    "phase3/val/paired.csv": {
+      "sha256": [
+        "7350edaeb91158db7b441ae0f3c83911d772fdd9fd6a3c48d281e7f2d2ae8447",
+        "85145ab04287a99ca35beb84470fe39cc6d600fa4d7f49ae881a47ece2f0c14c"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        126,
+        126
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 126,
+      "order_equal": true,
+      "stable_equal": false,
+      "counts": {
+        "values": {
+          "cells": 882,
+          "changed_cells": 10,
+          "changed_rows": 10
+        }
+      },
+      "differences": {
+        "low": {
+          "category": "values",
+          "changed": 5,
+          "first_key": [
+            "val",
+            "cache",
+            "linear",
+            "net_512"
+          ],
+          "original": "-0.043088178444150235",
+          "replay": "-0.04308817844415024",
+          "max_abs_diff": 6.938893903907228e-18,
+          "max_key": [
+            "val",
+            "cache",
+            "linear",
+            "net_512"
+          ]
+        },
+        "high": {
+          "category": "values",
+          "changed": 5,
+          "first_key": [
+            "val",
+            "linear",
+            "cache",
+            "net_512"
+          ],
+          "original": "0.043088178444150235",
+          "replay": "0.04308817844415024",
+          "max_abs_diff": 6.938893903907228e-18,
+          "max_key": [
+            "val",
+            "linear",
+            "cache",
+            "net_512"
+          ]
+        }
+      }
+    },
+    "phase3/val/per_image.csv": {
+      "sha256": [
+        "a7f95e325783c9f6befb5096f4da0b890dfd9c14446a4fc8554e65a0308838c1",
+        "a7f95e325783c9f6befb5096f4da0b890dfd9c14446a4fc8554e65a0308838c1"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        56,
+        56
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 56,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 560
+        },
+        "calls": {
+          "cells": 112
+        }
+      },
+      "differences": {}
+    },
+    "phase3/val/rows.csv": {
+      "sha256": [
+        "a07ab467436e01bca2b26d3ae4aa9d306cd5369cbe85f9e4c75e1fc583792b79",
+        "a07ab467436e01bca2b26d3ae4aa9d306cd5369cbe85f9e4c75e1fc583792b79"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        56,
+        56
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 56,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 56
+        },
+        "provenance": {
+          "cells": 224
+        },
+        "calls": {
+          "cells": 112
+        },
+        "values": {
+          "cells": 504
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        56,
+        56
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 360,
+          "n_control": 112
+        },
+        {
+          "n_dit": 360,
+          "n_control": 112
+        }
+      ]
+    },
+    "phase4/latency/p0/raw.csv": {
+      "sha256": [
+        "1674b179cec86f850584da7c0ded0ce1393d88ba0e41e5442cee9249019c5587",
+        "a7f4b4b9252ea09e91922886e97ee9e34eeec1b685070c757dd2cdc0224aaaa3"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        20,
+        20
+      ],
+      "columns": [
+        13,
+        13
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm",
+        "round"
+      ],
+      "common": 20,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 60
+        },
+        "runtime": {
+          "cells": 40,
+          "changed_cells": 20,
+          "changed_rows": 20
+        },
+        "rgb": {
+          "cells": 20
+        },
+        "calls": {
+          "cells": 60
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "coco000000134722",
+            "110721",
+            "full",
+            "1"
+          ],
+          "original": "4.142635750118643",
+          "replay": "3.6521041598170996",
+          "max_abs_diff": 13.139900425914675,
+          "max_key": [
+            "coco000000134722",
+            "110721",
+            "full30",
+            "3"
+          ]
+        }
+      }
+    },
+    "phase4/latency/p0/summary.csv": {
+      "sha256": [
+        "52b9a0d1c33458d0ffc4f8fc86775cb39efeb789f4ea27c23601890479965142",
+        "0a5197a7dba6a2f758b1900971c3ac8e37acb40a64bc6b227577f0011972de4d"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 4
+        },
+        "runtime": {
+          "cells": 32,
+          "changed_cells": 24,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "median_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "6.143744081258774",
+          "replay": "3.6309594558551908",
+          "max_abs_diff": 10.77516908524558,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "min_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "4.142635750118643",
+          "replay": "3.594862150028348",
+          "max_abs_diff": 2.222441469784826,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "max_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "6.288627888076007",
+          "replay": "3.657942343968898",
+          "max_abs_diff": 13.139900425914675,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "speedup_vs_full30": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "4.5871654480080055",
+          "replay": "4.7941051662358705",
+          "max_abs_diff": 0.4907838913748632,
+          "max_key": [
+            "move_conv"
+          ]
+        },
+        "paired_saving_vs_full30": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "0.7951766397443542",
+          "replay": "0.791703222397355",
+          "max_abs_diff": 0.011681130710537002,
+          "max_key": [
+            "move_conv"
+          ]
+        },
+        "paired_delta_vs_split_ms": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "2107.4656802229583",
+          "replay": "1162.6817635260522",
+          "max_abs_diff": 9165.06799357012,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "paired_saving_vs_full": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full30"
+          ],
+          "original": "-3.882255611624921",
+          "replay": "-3.800842391847458",
+          "max_abs_diff": 0.0814132197774633,
+          "max_key": [
+            "full30"
+          ]
+        }
+      }
+    },
+    "phase4/latency/panel/raw.csv": {
+      "sha256": [
+        "607015dd5b5c30a0b88ef371f06bdc73b61df55020b09e6a197d632acc435cfb",
+        "968beb05a31e8f27decd7347712e2e77e7ed0d9117b0399d5129afebb434c30b"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        20,
+        20
+      ],
+      "columns": [
+        14,
+        14
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm",
+        "round"
+      ],
+      "common": 20,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 80
+        },
+        "runtime": {
+          "cells": 40,
+          "changed_cells": 20,
+          "changed_rows": 20
+        },
+        "rgb": {
+          "cells": 20
+        },
+        "calls": {
+          "cells": 60
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 20,
+          "first_key": [
+            "coco000000138856",
+            "110901",
+            "full",
+            "5"
+          ],
+          "original": "6.261628391221166",
+          "replay": "3.949416093993932",
+          "max_abs_diff": 18.271898946724832,
+          "max_key": [
+            "coco000000479912",
+            "110781",
+            "full30",
+            "2"
+          ]
+        }
+      }
+    },
+    "phase4/latency/panel/summary.csv": {
+      "sha256": [
+        "5a9497f442b03c141001739c5219d34b897e73730592000f9508fc92f7eae7c7",
+        "3e17b1ee5b882f3c47a08d72aa509e4b8ebd7fc87bbfd39ea5f137d91b1506c9"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        10,
+        10
+      ],
+      "keys": [
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 4
+        },
+        "runtime": {
+          "cells": 32,
+          "changed_cells": 24,
+          "changed_rows": 4
+        }
+      },
+      "differences": {
+        "median_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "5.965495808050036",
+          "replay": "3.784618401899934",
+          "max_abs_diff": 8.994936059229076,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "min_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "4.549193394836038",
+          "replay": "3.637454268988222",
+          "max_abs_diff": 4.761363234836608,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "max_s": {
+          "category": "runtime",
+          "changed": 4,
+          "first_key": [
+            "full"
+          ],
+          "original": "6.398278137203306",
+          "replay": "3.949416093993932",
+          "max_abs_diff": 16.716808838769794,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "speedup_vs_full30": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "4.534354220230989",
+          "replay": "4.77055626657344",
+          "max_abs_diff": 1.387509301463119,
+          "max_key": [
+            "split"
+          ]
+        },
+        "paired_saving_vs_full30": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "0.8066761630909416",
+          "replay": "0.7908735611022271",
+          "max_abs_diff": 0.015802601988714526,
+          "max_key": [
+            "full"
+          ]
+        },
+        "paired_delta_vs_split_ms": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full"
+          ],
+          "original": "2202.93233031407",
+          "replay": "1209.3126750551164",
+          "max_abs_diff": 8516.170979011804,
+          "max_key": [
+            "full30"
+          ]
+        },
+        "paired_saving_vs_full": {
+          "category": "runtime",
+          "changed": 3,
+          "first_key": [
+            "full30"
+          ],
+          "original": "-4.172667871631425",
+          "replay": "-3.781796148161013",
+          "max_abs_diff": 0.3908717234704122,
+          "max_key": [
+            "full30"
+          ]
+        }
+      }
+    },
+    "phase4/means.csv": {
+      "sha256": [
+        "46ac37694e9942a352ef040ca681ac044d39a0b9208ae81cda13fc86397753b5",
+        "46ac37694e9942a352ef040ca681ac044d39a0b9208ae81cda13fc86397753b5"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        4,
+        4
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 4,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 44
+        },
+        "calls": {
+          "cells": 8
+        }
+      },
+      "differences": {}
+    },
+    "phase4/paired.csv": {
+      "sha256": [
+        "9e6fbb504263a811d948726f6e3f20aef4ec8c7d6bbeb745829126f1a113208e",
+        "9e6fbb504263a811d948726f6e3f20aef4ec8c7d6bbeb745829126f1a113208e"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        36,
+        36
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 36,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 252
+        }
+      },
+      "differences": {}
+    },
+    "phase4/per_image.csv": {
+      "sha256": [
+        "2957cc69c8dbd33f452ac7b6d56c91e5b857b80b9dd629cbb230e3ecf10001d0",
+        "2957cc69c8dbd33f452ac7b6d56c91e5b857b80b9dd629cbb230e3ecf10001d0"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        800,
+        800
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 800,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 8000
+        },
+        "calls": {
+          "cells": 1600
+        }
+      },
+      "differences": {}
+    },
+    "phase4/ref_means.csv": {
+      "sha256": [
+        "13b293d8cdcae0d6cf24a09c04ac09f4b49595d67d5231547cc518bf358f8353",
+        "13b293d8cdcae0d6cf24a09c04ac09f4b49595d67d5231547cc518bf358f8353"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        5,
+        5
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 5,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 55
+        },
+        "calls": {
+          "cells": 10
+        }
+      },
+      "differences": {}
+    },
+    "phase4/ref_paired.csv": {
+      "sha256": [
+        "10248d7cbba7647695bc2b5b2e81dee51a5af3799988ee296ae2ddfec03364f3",
+        "10248d7cbba7647695bc2b5b2e81dee51a5af3799988ee296ae2ddfec03364f3"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        60,
+        60
+      ],
+      "columns": [
+        11,
+        11
+      ],
+      "keys": [
+        "split",
+        "arm_a",
+        "arm_b",
+        "metric"
+      ],
+      "common": 60,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 420
+        }
+      },
+      "differences": {}
+    },
+    "phase4/ref_per_image.csv": {
+      "sha256": [
+        "70d9b7ee1257672252320b85bc28b9f7baef2694a1df6bade07e019276b13228",
+        "70d9b7ee1257672252320b85bc28b9f7baef2694a1df6bade07e019276b13228"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        250,
+        250
+      ],
+      "columns": [
+        15,
+        15
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 250,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 2500
+        },
+        "calls": {
+          "cells": 500
+        }
+      },
+      "differences": {}
+    },
+    "phase4/rows.csv": {
+      "sha256": [
+        "0e505650d6708528afd398c6d8f1805a1e08ad4635cbbf6052a2a29ac92f4ede",
+        "0e505650d6708528afd398c6d8f1805a1e08ad4635cbbf6052a2a29ac92f4ede"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        1700,
+        1700
+      ],
+      "columns": [
+        20,
+        20
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 1700,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "rgb": {
+          "cells": 1700
+        },
+        "provenance": {
+          "cells": 6800
+        },
+        "calls": {
+          "cells": 3400
+        },
+        "values": {
+          "cells": 15300
+        }
+      },
+      "differences": {},
+      "rendered_outputs": [
+        1700,
+        1700
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 12600,
+          "n_control": 7800
+        },
+        {
+          "n_dit": 12600,
+          "n_control": 7800
+        }
+      ]
+    },
+    "pilot/contrasts.csv": {
+      "sha256": [
+        "3ae81515d7fb4a8c651f75da0c797492840317ae6b113a66f0c63623e84d9f39",
+        "b4778e920f4dcdb868947aa67af815afe4210ed27fa88dedd4f320ce853a8fae"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        338,
+        338
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "split",
+        "contrast",
+        "metric"
+      ],
+      "common": 338,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1716
+        },
+        "runtime": {
+          "cells": 312,
+          "changed_cells": 175,
+          "changed_rows": 52
+        }
+      },
+      "differences": {
+        "delta:runtime": {
+          "category": "runtime",
+          "changed": 52,
+          "first_key": [
+            "dev",
+            "base30-off30",
+            "denoise_s"
+          ],
+          "original": "8.886610961914062",
+          "replay": "9.115940185546876",
+          "max_abs_diff": 5.015276698250091,
+          "max_key": [
+            "test",
+            "base4-base30",
+            "seconds"
+          ]
+        },
+        "low:runtime": {
+          "category": "runtime",
+          "changed": 52,
+          "first_key": [
+            "dev",
+            "base30-off30",
+            "denoise_s"
+          ],
+          "original": "8.666778320312499",
+          "replay": "8.994651611328123",
+          "max_abs_diff": 7.803273126734711,
+          "max_key": [
+            "test",
+            "split4-base30",
+            "seconds"
+          ]
+        },
+        "high:runtime": {
+          "category": "runtime",
+          "changed": 52,
+          "first_key": [
+            "dev",
+            "base30-off30",
+            "denoise_s"
+          ],
+          "original": "9.170638427734374",
+          "replay": "9.271962158203124",
+          "max_abs_diff": 6.2921394790806495,
+          "max_key": [
+            "test",
+            "base30-off30",
+            "seconds"
+          ]
+        },
+        "positive:runtime": {
+          "category": "runtime",
+          "changed": 19,
+          "first_key": [
+            "dev",
+            "control_gain_split_vs_4",
+            "denoise_s"
+          ],
+          "original": "0",
+          "replay": "2",
+          "max_abs_diff": 5.0,
+          "max_key": [
+            "test",
+            "flat4-base4",
+            "seconds"
+          ]
+        }
+      }
+    },
+    "pilot/per_image.csv": {
+      "sha256": [
+        "7595415d206fd077bb4bc5ab0989030ff51e022117b4b374bc32372df96ee8d7",
+        "719f1b182ed271a29b9e0f4dbe4d10d8ffe025f66e539fed3bdb6c3ffcad75ec"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        132,
+        132
+      ],
+      "columns": [
+        17,
+        17
+      ],
+      "keys": [
+        "split",
+        "id",
+        "arm"
+      ],
+      "common": 132,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 1452
+        },
+        "runtime": {
+          "cells": 396,
+          "changed_cells": 264,
+          "changed_rows": 132
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 132,
+          "first_key": [
+            "dev",
+            "bulb",
+            "base30"
+          ],
+          "original": "17.7366491840221",
+          "replay": "18.392248381162062",
+          "max_abs_diff": 15.86441672150977,
+          "max_key": [
+            "test",
+            "gravel",
+            "base30"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 132,
+          "first_key": [
+            "dev",
+            "bulb",
+            "base30"
+          ],
+          "original": "17.20966015625",
+          "replay": "17.865216796875",
+          "max_abs_diff": 15.390547851562502,
+          "max_key": [
+            "test",
+            "gravel",
+            "base30"
+          ]
+        }
+      }
+    },
+    "pilot/rows.csv": {
+      "sha256": [
+        "546c7befe756f5fedce3a874022721c73cbe052566945c8c8eebb16ecb238e5e",
+        "eca696c7c14ee29dec93256223564cf852c06e978fa2c88f3627f2880a8e8409"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        264,
+        264
+      ],
+      "columns": [
+        26,
+        26
+      ],
+      "keys": [
+        "split",
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 264,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 2640
+        },
+        "runtime": {
+          "cells": 1056,
+          "changed_cells": 528,
+          "changed_rows": 264
+        },
+        "calls": {
+          "cells": 792
+        },
+        "provenance": {
+          "cells": 1056
+        },
+        "rgb": {
+          "cells": 264
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 264,
+          "first_key": [
+            "dev",
+            "bulb",
+            "317",
+            "base30"
+          ],
+          "original": "17.951251299120486",
+          "replay": "18.951653212308884",
+          "max_abs_diff": 27.735226127319038,
+          "max_key": [
+            "test",
+            "gravel",
+            "317",
+            "base30"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 264,
+          "first_key": [
+            "dev",
+            "bulb",
+            "317",
+            "base30"
+          ],
+          "original": "17.433365234375",
+          "replay": "18.421748046875",
+          "max_abs_diff": 27.002525390625003,
+          "max_key": [
+            "test",
+            "gravel",
+            "317",
+            "base30"
+          ]
+        }
+      },
+      "rendered_outputs": [
+        264,
+        264
+      ],
+      "summed_over_rendered_outputs": [
+        {
+          "n_dit": 2496,
+          "n_control": 1488
+        },
+        {
+          "n_dit": 2496,
+          "n_control": 1488
+        }
+      ]
+    },
+    "pilot/summary.csv": {
+      "sha256": [
+        "ba78a7c326df325e0f74bc2affefb415edd04c1a1366e4cc996fc7d2b4fd8ee7",
+        "fd504f4f979e1de0bb06fa54fbaa0dfbe8c45c0313a7f35537a8b505c3b91321"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        22,
+        22
+      ],
+      "columns": [
+        22,
+        22
+      ],
+      "keys": [
+        "split",
+        "arm"
+      ],
+      "common": 22,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 264
+        },
+        "runtime": {
+          "cells": 132,
+          "changed_cells": 88,
+          "changed_rows": 22
+        },
+        "calls": {
+          "cells": 44
+        }
+      },
+      "differences": {
+        "seconds": {
+          "category": "runtime",
+          "changed": 22,
+          "first_key": [
+            "dev",
+            "base30"
+          ],
+          "original": "18.340687654621433",
+          "replay": "18.61295760195935",
+          "max_abs_diff": 5.9273338863567915,
+          "max_key": [
+            "test",
+            "base30"
+          ]
+        },
+        "denoise_s": {
+          "category": "runtime",
+          "changed": 22,
+          "first_key": [
+            "dev",
+            "base30"
+          ],
+          "original": "17.80629541015625",
+          "replay": "18.084482666015624",
+          "max_abs_diff": 5.784420776367188,
+          "max_key": [
+            "test",
+            "base30"
+          ]
+        },
+        "median_s": {
+          "category": "runtime",
+          "changed": 22,
+          "first_key": [
+            "dev",
+            "base30"
+          ],
+          "original": "18.169589432887733",
+          "replay": "18.691704835975543",
+          "max_abs_diff": 4.005436865845695,
+          "max_key": [
+            "test",
+            "base30"
+          ]
+        },
+        "p90_s": {
+          "category": "runtime",
+          "changed": 22,
+          "first_key": [
+            "dev",
+            "base30"
+          ],
+          "original": "19.53956638746895",
+          "replay": "19.000146921537816",
+          "max_abs_diff": 10.429111211327836,
+          "max_key": [
+            "test",
+            "base30"
+          ]
+        }
+      }
+    },
+    "repeat.csv": {
+      "sha256": [
+        "8ef9548bbe38a195158433b57d08e3a212143d7072e8119dd68095985728ac9b",
+        "61c43780d4a293098aa594b8d900aa3e7d5310b102382b67aa130f7e419e17cd"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "rows": [
+        48,
+        48
+      ],
+      "columns": [
+        7,
+        7
+      ],
+      "keys": [
+        "id",
+        "seed",
+        "arm"
+      ],
+      "common": 48,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 96
+        },
+        "runtime": {
+          "cells": 96,
+          "changed_cells": 96,
+          "changed_rows": 48
+        }
+      },
+      "differences": {
+        "seconds1": {
+          "category": "runtime",
+          "changed": 48,
+          "first_key": [
+            "brick",
+            "317",
+            "base4"
+          ],
+          "original": "3.413515296764672",
+          "replay": "2.750563650857657",
+          "max_abs_diff": 5.061162423808128,
+          "max_key": [
+            "brick",
+            "317",
+            "early4"
+          ]
+        },
+        "seconds2": {
+          "category": "runtime",
+          "changed": 48,
+          "first_key": [
+            "brick",
+            "317",
+            "base4"
+          ],
+          "original": "4.9918603100813925",
+          "replay": "3.0478907111100852",
+          "max_abs_diff": 5.038073977921158,
+          "max_key": [
+            "coffee",
+            "317",
+            "base4"
+          ]
+        }
+      }
+    },
+    "sensitivity.csv": {
+      "sha256": [
+        "35afc17380e5a6fb05e4338d3ad3a6543e7307e415d888b7eefdfc29fa6a7773",
+        "35afc17380e5a6fb05e4338d3ad3a6543e7307e415d888b7eefdfc29fa6a7773"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        84,
+        84
+      ],
+      "columns": [
+        9,
+        9
+      ],
+      "keys": [
+        "run",
+        "arm",
+        "low",
+        "high",
+        "radius"
+      ],
+      "common": 84,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 336
+        }
+      },
+      "differences": {}
+    },
+    "sensitivity_rows.csv": {
+      "sha256": [
+        "3eefa1ec146d956b9cac3b60c01c439d4ff09710d807ccef8e7d75bb6dc7f970",
+        "3eefa1ec146d956b9cac3b60c01c439d4ff09710d807ccef8e7d75bb6dc7f970"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "rows": [
+        1344,
+        1344
+      ],
+      "columns": [
+        14,
+        14
+      ],
+      "keys": [
+        "run",
+        "id",
+        "seed",
+        "arm",
+        "low",
+        "high",
+        "radius"
+      ],
+      "common": 1344,
+      "order_equal": true,
+      "stable_equal": true,
+      "counts": {
+        "values": {
+          "cells": 9408
+        }
+      },
+      "differences": {}
+    }
+  },
+  "documents": {
+    "phase2/colors/verification.json": {
+      "sha256": [
+        "0f306281bf7e30cc5b22e477645b276a5c7bb0fd659e349a912362fb687f03a6",
+        "0f306281bf7e30cc5b22e477645b276a5c7bb0fd659e349a912362fb687f03a6"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase2/decision.json": {
+      "sha256": [
+        "0886f59e3852b32e9f7edabdcff2d2292a9399494c92cc3fdc2299aa1c9c5e74",
+        "0886f59e3852b32e9f7edabdcff2d2292a9399494c92cc3fdc2299aa1c9c5e74"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase2/factorial/verification.json": {
+      "sha256": [
+        "8d6645da857e07e82a4c5bb5e35fe7f72a7f5d42b3ad4423bd2c6e298cb4614b",
+        "8d6645da857e07e82a4c5bb5e35fe7f72a7f5d42b3ad4423bd2c6e298cb4614b"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase2/snapshot.json": {
+      "sha256": [
+        "1c05ce9bd3fbfb8f143dc900c3489316153dac83171a5ee661fa20e7d1e62e91",
+        "c3fc301f8eab769e64130c028c0aafb418b95e0251b74915840b5ce4c88f6e09"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": [
+        {
+          "path": "blocks_sha256",
+          "original": "bb5e0b793e91575b596d7c2e783a05ff7c0b228b93f58e9632916e4b129877be",
+          "replay": "9ecffea7768bd83b0412db5824631fd2c7adf2c8575b1813311a67e52d30536f",
+          "runtime": true
+        },
+        {
+          "path": "traces_sha256",
+          "original": "cf71b25add74ad29dda2b3e7f4ecb2a979505ce8556e296018546bcda2e8d718",
+          "replay": "5858e5d4d856f76a4909e7e59445f8bae79fa0d9575bcc14a2b586209a83c63d",
+          "runtime": true
+        }
+      ]
+    },
+    "phase2/stock.json": {
+      "sha256": [
+        "1b3ce285a31bb04c1c96234e8089e08813416cda981ae01dd457643d517b2b45",
+        "1b3ce285a31bb04c1c96234e8089e08813416cda981ae01dd457643d517b2b45"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase2/verification.json": {
+      "sha256": [
+        "42b1c2b610a20dbec95e6627fca3bfd769fb582ebbb014f2c5cfa78925f1ae42",
+        "42b1c2b610a20dbec95e6627fca3bfd769fb582ebbb014f2c5cfa78925f1ae42"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase3/grid/decision.json": {
+      "sha256": [
+        "c83c79abc89e78d65afd7fc962a6b3f580de3199d35c747d1570f0d242301cfc",
+        "c83c79abc89e78d65afd7fc962a6b3f580de3199d35c747d1570f0d242301cfc"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase3/grid_refs/audit.json": {
+      "sha256": [
+        "4cd3d5dc45274e3bfcf985ac8f72b036efcf6b69b9447c6858997fd49385d833",
+        "4cd3d5dc45274e3bfcf985ac8f72b036efcf6b69b9447c6858997fd49385d833"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase3/probe_report/summary.json": {
+      "sha256": [
+        "f6abe283af89d120427176b70c5f75acb01841dea07543550783f53097b8cd43",
+        "c9b69840e629cc2e5a0795ac62b0bf88a5c66f25b019133fd9e618399e70114e"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": [
+        {
+          "path": "audit.phase2.sha256",
+          "original": "cf71b25add74ad29dda2b3e7f4ecb2a979505ce8556e296018546bcda2e8d718",
+          "replay": "5858e5d4d856f76a4909e7e59445f8bae79fa0d9575bcc14a2b586209a83c63d",
+          "runtime": true
+        }
+      ]
+    },
+    "phase3/test/quality.json": {
+      "sha256": [
+        "d19b04e9405db2fec40243989d2404bc7e7c6f020405c344fe13d8efbcfd8e0c",
+        "d19b04e9405db2fec40243989d2404bc7e7c6f020405c344fe13d8efbcfd8e0c"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase4/audit-remote.json": {
+      "sha256": [
+        "92ce599c80bd820d1410b1d20a46a8bc2d78069007ab234e431a532cd0b501d0",
+        "92ce599c80bd820d1410b1d20a46a8bc2d78069007ab234e431a532cd0b501d0"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase4/crosscheck.json": {
+      "sha256": [
+        "633cb0e9dfa517b95266f4d313400b24e4c9904b97c57095a0377fee5d641757",
+        "c2fd07516df752e88740a20571124e61f21e34d95bb36a7ab9cf0ea7c0a353a0"
+      ],
+      "byte_equal": false,
+      "pinned": true,
+      "stable_equal": false,
+      "differences": [
+        {
+          "path": "max_absolute_differences.decision.json",
+          "original": 5.204170427930421e-18,
+          "replay": 0.0,
+          "runtime": false
+        },
+        {
+          "path": "max_absolute_differences.paired.csv",
+          "original": 5.204170427930421e-18,
+          "replay": 0.0,
+          "runtime": false
+        },
+        {
+          "path": "max_absolute_differences.ref_paired.csv",
+          "original": 4.163336342344337e-17,
+          "replay": 0.0,
+          "runtime": false
+        }
+      ]
+    },
+    "phase4/decision.json": {
+      "sha256": [
+        "38036e6c8c47e0065d709d3b111154d3be5634fa834869c57b87e392f5a1419e",
+        "38036e6c8c47e0065d709d3b111154d3be5634fa834869c57b87e392f5a1419e"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase4/models.json": {
+      "sha256": [
+        "48df07c53fe973bee25ffc04ae1e5f2e8b82eff15805f70c13e69213a1ad2cda",
+        "48df07c53fe973bee25ffc04ae1e5f2e8b82eff15805f70c13e69213a1ad2cda"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase4/rescore.json": {
+      "sha256": [
+        "2cd9f61bed9c9632536e0453628ecf015658ca83800c0b36dd50d97304e5f88a",
+        "2cd9f61bed9c9632536e0453628ecf015658ca83800c0b36dd50d97304e5f88a"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    },
+    "phase4/sensitivity.json": {
+      "sha256": [
+        "ff2657216d68a8a660052707eb487541fb5380c4beb040d15e7e6a3cf4dd2430",
+        "ff2657216d68a8a660052707eb487541fb5380c4beb040d15e7e6a3cf4dd2430"
+      ],
+      "byte_equal": true,
+      "pinned": true,
+      "stable_equal": true,
+      "differences": []
+    }
+  }
+}

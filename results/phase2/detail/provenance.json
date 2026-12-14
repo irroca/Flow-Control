@@ -1,0 +1,21 @@
+{
+  "manifest": "d70858884e896a712b18975c3e74e86f3050eb76fa7518136edc68c39c4ab4e5",
+  "experiment": "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "rows": 2880,
+  "script": "4e70c5da3e4f7466e5a008ce93a4cdd2d8ac0e5c84285137f4d1456f345ec4b5",
+  "pillow": "13.0.0",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "bootstrap_seed": 971,
+  "bootstrap_reps": 10000,
+  "levels": [
+    1,
+    2,
+    4
+  ],
+  "splits": [
+    "dev",
+    "test"
+  ],
+  "calibrate": false
+}

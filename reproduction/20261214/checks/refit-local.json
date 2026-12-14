@@ -1,0 +1,41 @@
+{
+  "linear": {
+    "changed_metadata": [
+      "fit_seconds"
+    ],
+    "sha256": "3685342994affa3104ac783f9d93b0eeb72c193caac7b88d1207d88684c244fe",
+    "max_diff": 0.0,
+    "steps": 1,
+    "source_and_loss_verified": true
+  },
+  "point": {
+    "changed_metadata": [
+      "peak_gib",
+      "fit_seconds"
+    ],
+    "sha256": "327f2a72f3c73f2d6b55474c391874f6e883e4fdd88078e0427cbd1b90c635c3",
+    "max_diff": 0.0,
+    "steps": 1,
+    "source_and_loss_verified": true
+  },
+  "conv": {
+    "changed_metadata": [
+      "peak_gib",
+      "fit_seconds"
+    ],
+    "sha256": "13018f5e679f26370ea7e137c20007058f18285e6e23fcab0fdf9679cdb6d65e",
+    "max_diff": 0.0,
+    "steps": 1120,
+    "source_and_loss_verified": true
+  },
+  "cache": {
+    "changed_metadata": [
+      "peak_gib",
+      "fit_seconds"
+    ],
+    "sha256": "415a3ea08c2facdc9f512243c54aa82df7734f5f97362f8e2197ef34c6c6e76d",
+    "max_diff": 0.0,
+    "steps": 280,
+    "source_and_loss_verified": true
+  }
+}

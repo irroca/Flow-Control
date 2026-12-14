@@ -1,0 +1,55 @@
+{
+ "tag": {
+  "configs/phase3_grid.lock.json": "23a31e1854c31171c8fff050f9595f1b1b17a9f1614ccab2e974737855e3a73b",
+  "configs/phase3_grid_refs.json": "5be68c07743d3ab747fcd19b3268b2fb9402cdf267f0960fb445c75fca47378b",
+  "phase3/gridrefs.py": "38288754ac0ea0cae573bf2ed0b24ce844efba8ffc3edfdab22afed2436829f6",
+  "phase3/bench.py": "b7261ff52f86beb4fbe37ab3aa694ede2dc2806a5c19a42b89b6016b1f7f11ac",
+  "phase3/score.py": "808741fdf1e95dac5ed1a04be583700d4f4a6b008f885c5d26a445d70056faf8",
+  "phase3/aggregate.py": "f293c864b81bfcaf20acfa633628b65960e0de65c3aeeaf04f658b320fc3d67b",
+  "results/phase3/grid/rows.csv": "00485743a12da51b76447344fd8e77f2b227325aaed8648047bea1decca56c62"
+ },
+ "id": "coco000000464786",
+ "seed": 74136,
+ "arms": {
+  "full": {
+   "calls": [
+    6,
+    6,
+    0
+   ],
+   "rgb": "8fc9618566b63dc178fd6abfe934a24c255e95ac33bcd54cbdc874eae11d720a",
+   "metadata": "35f3326187ccd2abf452780c15d0a1db492abf2ac7162bf7a86a9a46e87ff996"
+  },
+  "hold": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "12e562ebb253cb92bd7b83b198d65807f68a579d21d4b054c3a945c9c0f753cd",
+   "metadata": "89523ac932e59773b54eaba0fbd63ae1670d294ade21addedd376cfa122512a5"
+  },
+  "move": {
+   "calls": [
+    6,
+    2,
+    0
+   ],
+   "rgb": "8cb3609078cfc9ce9e5fab1aa377659f16b3bbed2e6c66c92b0b12e08184d87a",
+   "metadata": "b6d8c60f78fa5f8b1bdbbc29abb6a079f0e76669772f4326f4c81f05de8dce95"
+  },
+  "move_conv": {
+   "calls": [
+    6,
+    2,
+    1
+   ],
+   "rgb": "50063cf09e42292b1d7a896fc56895ab8154ab4553ec013129a59edee6c2026b",
+   "metadata": "38a130fabffcedd76682436307953486dff19e5d51fb7ff34e014752c79391e1"
+  }
+ },
+ "noise_hash": "247f74b3128d3b2dd046b104931269aec6fe4a2c1dd3018bdf5ca934959135ea",
+ "condition_hash": "9e2984c0ec1565834e1530c81feb1e7828fb9f317900130ae97dcff07cfd593d",
+ "text_hash": "b52458fcb7fe930f8767cc24e30b6c4101ef15184dc3a94744392ca9b131e57c",
+ "pooled_hash": "e28ed599d5828a1cd6cd4cc61866384f545c8deeecc680af378e3e3ffe8ca483"
+}

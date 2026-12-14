@@ -1,0 +1,14 @@
+{
+  "name": "test",
+  "split": "test",
+  "replicas": 2,
+  "arms": [
+    "hold",
+    "split",
+    "linear",
+    "point",
+    "conv",
+    "cache",
+    "held4"
+  ]
+}

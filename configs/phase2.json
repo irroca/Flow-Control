@@ -1,0 +1,10 @@
+{
+  "manifest": "data/phase2/cases.json",
+  "manifest_sha256": "d70858884e896a712b18975c3e74e86f3050eb76fa7518136edc68c39c4ab4e5",
+  "resolution": 1024, "radius": 2, "n": 6, "cfg": 4.5, "control": 0.8,
+  "negative": "low quality, worst quality, deformed, distorted, disfigured, motion smear, motion artifacts, fused fingers, bad anatomy, weird hand, ugly, monochrome",
+  "seed_start": 61453,
+  "arms": ["front","mid","back","mid_eq","back_eq","off","full","spread","hold"],
+  "diagnostic_split": "dev",
+  "bootstrap_seed": 971, "bootstrap_reps": 10000
+}

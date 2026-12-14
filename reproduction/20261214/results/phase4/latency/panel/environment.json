@@ -1,0 +1,141 @@
+{
+ "panel": [
+  {
+   "index": 20,
+   "id": "coco000000544565",
+   "seed": 110741,
+   "trace_sha256": "b5409f4775af5a7482bac25583f4e9c1c28e5e5ed83030c461ed8cbcaf2cce7d",
+   "noise_hash": "0341c2586eee23e5c3ac73da4f0104990ca4ed3fc2ea5505f6639c1c9820e931",
+   "condition_hash": "55bf277c597b0b5bcb89e24bd35bb123805cac967925b18f88357084e121f48e",
+   "text_hash": "a2ebbdddc8e11b02b7dcf802ace836145c00d63eb625f5bdf8357ff13a10307d",
+   "pooled_hash": "8de28b7556d598e6d6c7d8a5f30a2a94568fbb0a33c670f7c266f4434c9c694a"
+  },
+  {
+   "index": 60,
+   "id": "coco000000479912",
+   "seed": 110781,
+   "trace_sha256": "0c359a8423529b979dde6d20906db01b2761d07b06fad84438c39c10038e22e7",
+   "noise_hash": "71bfff00cfbe9f774e9b72a532379935251aadf664c668cce22d12314edfc305",
+   "condition_hash": "f2d1fd6e2c11fb89541594544747ef96f8950ff8b80937239338597b33c21dab",
+   "text_hash": "abf90feced356a55c85e8a955ebddccf44a8aa9d12ce6100eda93fdf86cc02c4",
+   "pooled_hash": "eb5792203005e02a8a0a1cf1083b290b357df8fbbc539f835ab6b9aac06e37f0"
+  },
+  {
+   "index": 100,
+   "id": "coco000000433515",
+   "seed": 110821,
+   "trace_sha256": "e7aaea12186f00ee53cb544e5f0de5951a839f48d0bd743009fcd82438b57be9",
+   "noise_hash": "f61820dbde34bdd7512dcf1bb5f89fe5e9dd855aa2f8338e179f7abbecdab340",
+   "condition_hash": "9e3d3e4a29dc1e44135a2c3cdeac0cfbc364bf2274d6cb6a64f33ad429dc39ae",
+   "text_hash": "790654577536c47cf7bf69a2fbfeae1592c090b2981a43f1be1b053776c3dcd4",
+   "pooled_hash": "e1bb8e3d1d5e39659eba01e602028d46a0cb301d85ff0a92ddf2dc77e1d117db"
+  },
+  {
+   "index": 140,
+   "id": "coco000000325114",
+   "seed": 110861,
+   "trace_sha256": "f3cf8bfb306cf56679023aac47eacd91bad2dcdaa30a8c6f1a789704d4e562ca",
+   "noise_hash": "abc443040ee556fe7f30912024fdb0babefc8251eb4fc04f3540a27569884d9f",
+   "condition_hash": "46a1c629bcd983ee618560dcd106a109bab6018aaeb497bbb0548637cc332d14",
+   "text_hash": "e8c847321f3c8b1a925053fdd2e711fa18f7f1a892e7436254450aee92e781f6",
+   "pooled_hash": "60da4b9bad02a13eb972389886705a882578ffd2d5eabe0ddcbf8b4da999ee19"
+  },
+  {
+   "index": 180,
+   "id": "coco000000138856",
+   "seed": 110901,
+   "trace_sha256": "f4f48ebfd75e244f246945349c36742e0b8ad61eeac427220f0e8497e935c547",
+   "noise_hash": "6f5d44ede7866842c8cee05b81e9ddd9eeb31eb725a177a1d43cd7e0d71f1988",
+   "condition_hash": "fe06dd366c25040294e6b3e98dbb245f5db65f4d3ea7f39e5e10ecab1100e3e5",
+   "text_hash": "8f4ae632064c2ceab1e929cc4102e4d0d50425a85c99e1a4252f6c69544a3cf2",
+   "pooled_hash": "772de3fa6db7393722bb62531dded29a34366a2ad8e52c6c7ee855986d05aa06"
+  }
+ ],
+ "lock": "9b0b48e481ab555e9c61945fdf2d3ea8ce36fbe009f0d25f7d6304a0fa3a3f34",
+ "script": "b49ad8b1e34f693ca06ba78b0e9af486367d1c0216be35c22cc98bc43fdf4f38",
+ "latency": "252cb245c9e89f40f4ac254475b737e743d5c7bbc4aecaa7ec5423fd1f941532",
+ "bench": "b7261ff52f86beb4fbe37ab3aa694ede2dc2806a5c19a42b89b6016b1f7f11ac",
+ "weights": "13018f5e679f26370ea7e137c20007058f18285e6e23fcab0fdf9679cdb6d65e",
+ "arms": [
+  "split",
+  "move_conv",
+  "full",
+  "full30"
+ ],
+ "rounds": 5,
+ "order_seed": 3578,
+ "unit": "photograph",
+ "status": "complete",
+ "start_utc": "2026-12-14T07:28:00.484003+00:00",
+ "driver": "595.112.07",
+ "device": "NVIDIA L40",
+ "gpu": "0",
+ "pytorch": "2.7.1+cu126",
+ "cuda": "12.6",
+ "cpu_threads": 2,
+ "batch": 1,
+ "cfg": 4.5,
+ "control": 0.8,
+ "timed": "Scheduler reset to PIL with CUDA synchronization and forward counters. Inputs prepared once per photograph. Conv head resident. One warmup per arm on photo 1.",
+ "warmup": [
+  {
+   "arm": "split",
+   "id": "coco000000544565",
+   "seed": 110741,
+   "seconds": 2.446007092949003,
+   "peak_gib": 12.357315063476562,
+   "clients_before": 1,
+   "clients_after": 1,
+   "image_hash": "3363b4d23fbb949114069a5a2589203970e9965d291b5edc69911d70a928640d",
+   "n_dit": 6,
+   "n_control": 2,
+   "n_head": 0
+  },
+  {
+   "arm": "move_conv",
+   "id": "coco000000544565",
+   "seed": 110741,
+   "seconds": 2.427677660714835,
+   "peak_gib": 12.357315063476562,
+   "clients_before": 1,
+   "clients_after": 1,
+   "image_hash": "adc0e69083ff62d02c80c72256af095db8e923b8d051627d60aa32db0f1f42dc",
+   "n_dit": 6,
+   "n_control": 2,
+   "n_head": 1
+  },
+  {
+   "arm": "full",
+   "id": "coco000000544565",
+   "seed": 110741,
+   "seconds": 3.567238738294691,
+   "peak_gib": 11.815811157226562,
+   "clients_before": 1,
+   "clients_after": 1,
+   "image_hash": "61853e6c15a73e0d6ee6bf29888f8e65b47b60aa0bc99cde5841e67aabc87917",
+   "n_dit": 6,
+   "n_control": 6,
+   "n_head": 0
+  },
+  {
+   "arm": "full30",
+   "id": "coco000000544565",
+   "seed": 110741,
+   "seconds": 17.319976876024157,
+   "peak_gib": 11.815811157226562,
+   "clients_before": 1,
+   "clients_after": 1,
+   "image_hash": "34f50dbde1b5739a35d6fec20028cae12417fe47001909e6890c5a6145f6ae6c",
+   "n_dit": 30,
+   "n_control": 30,
+   "n_head": 0
+  }
+ ],
+ "dtype": "torch.float16",
+ "resolution": 1024,
+ "end_utc": "2026-12-14T07:30:45.667216+00:00",
+ "files": {
+  "raw.csv": "968beb05a31e8f27decd7347712e2e77e7ed0d9117b0399d5129afebb434c30b",
+  "summary.csv": "3e17b1ee5b882f3c47a08d72aa509e4b8ebd7fc87bbfd39ea5f137d91b1506c9"
+ }
+}

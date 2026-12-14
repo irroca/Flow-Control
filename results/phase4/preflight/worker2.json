@@ -1,0 +1,17 @@
+{
+ "lock": "9b0b48e481ab555e9c61945fdf2d3ea8ce36fbe009f0d25f7d6304a0fa3a3f34",
+ "id": "coco000000344614",
+ "seed": 74124,
+ "torch": "2.7.1+cu126",
+ "gpu": "NVIDIA L40",
+ "device": "2",
+ "calls": [
+  6,
+  2,
+  1
+ ],
+ "images": {
+  "move": "0007da05d074fa951054c69734c455c1ca084d24f9c1ac5811ba1ecaae831d2b",
+  "move_conv": "3c0e82676febfb6f51a485068ad754345b4deae435eea48e522cdfe2de5f1924"
+ }
+}

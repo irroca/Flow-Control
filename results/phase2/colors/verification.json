@@ -1,0 +1,14 @@
+{
+  "original": "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "edited": "9c7a7d3bd04a512bb24180ca6e1df44dbc6d2bdbe7d591edc5cccb1f85145a2b",
+  "manifest": "d70858884e896a712b18975c3e74e86f3050eb76fa7518136edc68c39c4ab4e5",
+  "siglip_lock": "5cb6efc79b4e5a9628e57b767df5874336578759de526164e8835fa17a1e915a",
+  "scoring": "588fbb7ed4a88f8cf7cdc57eb9c1235e04f5a63170223fd7bdc62a2a7e1236d3",
+  "device": "cpu",
+  "dtype": "float32",
+  "photos": 22,
+  "pairs": 88,
+  "verified_pngs": 176,
+  "bootstrap_seed": 971,
+  "bootstrap_reps": 10000
+}

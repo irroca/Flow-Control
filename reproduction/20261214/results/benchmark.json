@@ -1,0 +1,64 @@
+{
+ "phase2": {
+  "verified_previews": 3200,
+  "unique_rows": 2880,
+  "timing_measurements": 42
+ },
+ "new_benchmark": true,
+ "phase3_clean": {
+  "source": "results/phase3/bench/clean",
+  "seconds": {
+   "conv": 2.49644891731441,
+   "full": 3.6532547581009567,
+   "hold": 2.4916011290624738,
+   "linear": 2.4951517446897924,
+   "split": 2.4938700823113322
+  },
+  "pass_latency": true,
+  "ratio_to_split": 1.0010340695056128,
+  "saving_vs_full": 0.3166507449888001,
+  "matched_val_arms": 4,
+  "head_ms": {
+   "linear": 0.10255839824676513,
+   "conv": 0.34486238956451415
+  }
+ },
+ "phase3_grid": {
+  "full_matches_new_reference": true,
+  "raw_sha256": "d52775fa0bfc58f2db6ff953bbff9ece24cdceff1ed1f6e9d39ed090d62886ac"
+ },
+ "p0": {
+  "thermal": {
+   "samples": 46,
+   "gpu_ids": [
+    0
+   ],
+   "min_c": 45,
+   "max_c": 63,
+   "sw_active": 0,
+   "hw_active": 0
+  },
+  "raw_sha256": "a7f4b4b9252ea09e91922886e97ee9e34eeec1b685070c757dd2cdc0224aaaa3"
+ },
+ "panel": {
+  "thermal": {
+   "samples": 47,
+   "gpu_ids": [
+    0
+   ],
+   "min_c": 44,
+   "max_c": 84,
+   "sw_active": 0,
+   "hw_active": 0
+  },
+  "raw_sha256": "968beb05a31e8f27decd7347712e2e77e7ed0d9117b0399d5129afebb434c30b"
+ },
+ "measurements": {
+  "phase2": 42,
+  "phase3_clean": 35,
+  "phase3_head_groups": 30,
+  "phase3_grid": 28,
+  "p0": 20,
+  "panel": 20
+ }
+}

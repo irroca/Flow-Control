@@ -1,0 +1,14 @@
+{
+  "name": "grid",
+  "split": "test",
+  "replicas": 2,
+  "arms": [
+    "split",
+    "conv",
+    "move",
+    "move_conv"
+  ],
+  "manifest": "data/phase3_grid/cases.json",
+  "sha256": "a0d1d7edd2cc7f3799dff7e099debc88320b5e9b40bd51584456cb58619e8540",
+  "seed": 74123
+}

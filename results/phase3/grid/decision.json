@@ -1,0 +1,106 @@
+{
+ "lock": "23a31e1854c31171c8fff050f9595f1b1b17a9f1614ccab2e974737855e3a73b",
+ "verified_rows": 256,
+ "primary": {
+  "net_512": {
+   "split": "test",
+   "arm_a": "move_conv",
+   "arm_b": "split",
+   "metric": "net_512",
+   "n_images": 32,
+   "delta": 0.042533390147603115,
+   "low": 0.02630481397346277,
+   "high": 0.06001852852431864,
+   "wins": 27,
+   "ties": 0,
+   "losses": 5,
+   "median": 0.028047228845394425,
+   "leave_one": [
+    0.03892835838332708,
+    0.045514535578155386
+   ],
+   "replicas": [
+    0.03790107038707357,
+    0.04716570990813267
+   ],
+   "both_win": 18,
+   "both_lose": 1,
+   "sign_flip": 13
+  },
+  "siglip": {
+   "split": "test",
+   "arm_a": "move_conv",
+   "arm_b": "split",
+   "metric": "siglip",
+   "n_images": 32,
+   "delta": 0.012846687342971563,
+   "low": 0.006461424443841679,
+   "high": 0.02046400354665819,
+   "wins": 27,
+   "ties": 0,
+   "losses": 5,
+   "median": 0.009840806946158409,
+   "leave_one": [
+    0.010198095092369665,
+    0.014348815736030378
+   ],
+   "replicas": [
+    0.015374448208604008,
+    0.010318926477339119
+   ],
+   "both_win": 18,
+   "both_lose": 3,
+   "sign_flip": 11
+  },
+  "net_f1": {
+   "split": "test",
+   "arm_a": "move_conv",
+   "arm_b": "split",
+   "metric": "net_f1",
+   "n_images": 32,
+   "delta": 0.04741805823864183,
+   "low": 0.02263572856571056,
+   "high": 0.07450713263094547,
+   "wins": 20,
+   "ties": 0,
+   "losses": 12,
+   "median": 0.031095989534918614,
+   "leave_one": [
+    0.03982932473495091,
+    0.050961310588244796
+   ],
+   "replicas": [
+    0.05411386011022054,
+    0.04072225636706312
+   ],
+   "both_win": 17,
+   "both_lose": 7,
+   "sign_flip": 8
+  }
+ },
+ "posthoc_joint": {
+  "per_replica": [
+   21,
+   17
+  ],
+  "both_replicas": 12,
+  "either_replica": 26,
+  "neither_metric_improved": [
+   "coco000000214205",
+   "coco000000342128"
+  ]
+ },
+ "joint": {
+  "both": 24,
+  "structure_only": 3,
+  "text_only": 3,
+  "neither": 2
+ },
+ "selected": [
+  "coco000000522940",
+  "coco000000397133",
+  "coco000000084477"
+ ],
+ "structure_and_text_preserved": true,
+ "dual_improvement": true
+}

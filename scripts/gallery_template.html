@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canny 控制生成 · 逐图对照</title>
+<style>
+:root{--ink:#162d32;--muted:#576b70;--line:#d7dfde;--paper:#f5f7f5;--a:#136e65;--b:#a2481c}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1184px;margin:auto;padding:32px 26px 38px}
+header,nav,.controls,.case,figcaption,.table-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:19px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,3vw,29px);font-weight:650;letter-spacing:-.03em}
+h2{font-size:18px}.tag{font:600 11px/1.8 ui-monospace,monospace;color:var(--a);letter-spacing:.13em}
+small,.note,#count,#density,.label{color:var(--muted);font-size:13px}
+a{color:var(--a);text-underline-offset:3px}
+nav{justify-content:start;padding:18px 0 12px;flex-wrap:wrap}
+.controls,.case{gap:6px}nav .controls{margin-left:auto}
+button,select{background:white;border:1px solid #c5cecd;color:var(--ink);border-radius:7px;padding:7px 10px;font-family:inherit;line-height:1.4;font-weight:500;min-height:37px;cursor:pointer;font-size:14px}
+button:hover,select:hover{border-color:var(--a)}
+button:focus-visible,select:focus-visible{outline:3px solid #70bdb2;outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+#prompt{font-size:16px;min-height:28px;margin-bottom:14px}
+section.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+figure{min-width:0}figcaption{margin-bottom:9px;min-height:38px;font-weight:600}
+figcaption select{max-width:calc(100% - 36px);flex:1;color:inherit;font-weight:550}
+.badge{border-radius:7px;font:bold 15px/30px ui-monospace,monospace;width:30px;display:inline-block;text-align:center;color:white}
+.aa{color:var(--a)}.bb{color:var(--b)}.aa .badge{background:var(--a)}.bb .badge{background:var(--b)}
+.frame{aspect-ratio:1;background:#e3e8e7;overflow:hidden;border-radius:9px;display:grid;place-items:center;color:var(--muted)}
+.frame img{display:block;width:100%;height:100%;object-fit:contain;grid-area:1/1}
+.frame:empty::before{content:"此项暂无图片"}
+.table-head{margin:22px 0 10px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:7px 14px;border-bottom:1px solid #e4e8e7}
+th{font-weight:550}th:first-child{text-align:left}thead{background:#e7edeb}
+td:nth-child(4){background:#f1f5f4;font-weight:550}
+td:last-child,th:last-child{text-align:left;color:var(--muted);width:47%;font-size:13px}
+footer{margin-top:15px}.note{margin-top:5px}
+@media(max-width:790px){
+main{padding:18px 13px}header{align-items:start}header>div:last-child{text-align:right}
+section.images{gap:10px}.table-head{gap:4px}th,td{padding:7px 6px}nav .controls{margin-left:0}
+td:last-child,th:last-child{width:34%}figcaption{gap:4px;flex-wrap:wrap}
+}
+@media(max-width:620px){
+main{max-width:480px}header{display:block}.tag{font-size:10px}header>div:last-child{text-align:left}
+section.images{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure:first-child{grid-column:1/-1;width:55%;margin:auto}
+figcaption{font-size:13px}figcaption select{padding:5px 3px;font-size:12px;max-width:calc(100% - 25px)}
+.badge{width:21px;line-height:24px;font-size:12px}#prompt{font-size:14px}
+nav{gap:8px}.controls,.case{flex-wrap:wrap}.case{width:100%}#sample{flex:1;min-width:0}
+table,thead,tbody,tr{display:block}tr{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr}
+td,th{font-size:13px;border:none}th:last-child{display:none}
+td:last-child{width:100%;grid-column:1/-1;padding-top:1px;border-bottom:1px solid var(--line);font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><div class="tag">FLOW MATCHING / SD 3.5 MEDIUM</div><h1>Canny 控制生成 · 逐图对照</h1></div>
+ <div><span id="count"></span>　<a href="rows.csv">原始指标 CSV</a></div>
+</header>
+<nav aria-label="样本与种子">
+ <div class="case"><button type="button" id="prev" aria-label="上一个样本">←</button>
+ <select id="sample" aria-label="选择样本"></select><button type="button" id="next" aria-label="下一个样本">→</button></div>
+ <div class="controls"><label for="seed" class="label">随机种子</label><select id="seed"></select>
+ <button type="button" id="swap">交换 A / B</button></div>
+</nav>
+<p id="prompt" lang="en"></p>
+<section class="images" aria-label="控制图与同种子生成结果">
+ <figure><figcaption>输入边缘图 <span id="density"></span></figcaption><div id="control" class="frame"></div></figure>
+ <figure><figcaption class="aa"><label class="badge" for="a">A</label><select id="a"></select></figcaption><div id="left" class="frame"></div></figure>
+ <figure><figcaption class="bb"><label class="badge" for="b">B</label><select id="b"></select></figcaption><div id="right" class="frame"></div></figure>
+</section>
+<div class="table-head"><h2>同图同种子差值</h2><small id="pair" aria-live="polite"></small></div>
+<table>
+ <thead><tr><th scope="col">指标</th><th scope="col" class="aa">A</th><th scope="col" class="bb">B</th><th scope="col">B − A</th><th scope="col">如何解读</th></tr></thead>
+ <tbody id="scores"></tbody>
+</table>
+<footer>
+<p class="note" id="method"></p>
+<p class="note">服务器部分时段共享 GPU，秒数仅供参考。单张图的差值只用于排查问题。请结合画面细节、文本匹配和耗时，再检查其他样本与随机种子。页面显示缩略图，分数来自原始实验记录。空缺项标为 —。</p>
+</footer>
+</main>
+<script id="data" type="application/json">__PILOT_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("data").textContent);
+const names = {base30:"30 步 · 默认",base8:"8 步 · 默认",base4:"4 步 · 默认",off30:"30 步 · 无控制",off4:"4 步 · 无控制",
+  offsplit4:"4 步 · 平分末段无控制",split4:"4 步 · 平分末段",
+  front5:"5 步 · 前 3 次控制",front6:"6 步 · 前 2 次控制",spread6:"6 步 · 第 1、4 次控制",back6:"6 步 · 后 2 次控制",
+  front7:"7 步 · 仅第 1 次控制",off8:"8 步 · 无控制",base6:"6 步 · 全程控制",off6:"6 步 · 无控制",flat4:"4 步 · 等间距 σ",early4:"4 步 · 前期增强",late4:"4 步 · 后期增强",skip8:"8 步 · 仅前半程控制"};
+const metrics = [
+ ["f1","边缘 F1 ↑",3,"精确率与召回率的调和平均，越高表示边缘重合度越高。"],
+ ["excess_f1","校正 F1 ↑",3,"减去四次环移后的平均 F1，帮助识别密集纹理造成的偶然重合。"],
+ ["siglip","SigLIP ↑",4,"图文特征的余弦相似度，越高通常越贴合提示词。"],
+ ["seconds","耗时 (秒) ↓",3,"同等条件下越短越快，同机其他负载会影响单次耗时。"],
+ ["precision","精确率 ↑",3,"生成图边缘中能在输入图找到匹配的比例。"],
+ ["recall","召回率 ↑",3,"输入图边缘中能在生成图找到匹配的比例。"],
+ ["pred_density","边缘密度",2,"生成图中边缘像素的占比，差值单位为百分点。与输入密度对照看。"],
+ ["n_dit","DiT 调用",0,"主干网络前向调用次数。"],
+ ["n_control","控制调用",0,"ControlNet 前向调用次数，减少调用可能降低延迟。"],
+ ["peak_gib","显存 (GiB) ↓",2,"峰值显存，同口径下越小越省。"]
+];
+const select = (id, values, label, value) => {
+  const menu = $(id);
+  menu.replaceChildren(...values.map((v,i) => new Option(label(v,i),v)));
+  if (values.includes(value)) menu.value = value;
+};
+const renderImage = (id,path,alt) => {
+  const box = $(id);
+  box.replaceChildren();
+  if (!path) return;
+  const im = new Image();
+  im.alt = alt;
+  im.onerror = () => im.remove();
+  im.src = path;
+  box.append(im);
+};
+const current = () => data.samples[$("sample").selectedIndex];
+const record = () => current().seeds[$("seed").value];
+function render() {
+  const group = record();
+  const a = group.arms[$("a").value], b = group.arms[$("b").value];
+  renderImage("control",group.control,"Canny 边缘图");
+  renderImage("left",a?.image,"方案 A " + $("a").value);
+  renderImage("right",b?.image,"方案 B " + $("b").value);
+  const density = a?.target_density ?? b?.target_density;
+  $("density").textContent = density == null ? "" : "密度 " + (100*density).toFixed(2) + "%";
+  $("pair").textContent = b ? "A · " + $("a").value + "　/　B · " + $("b").value : "该样本和种子仅有一个方案";
+  $("scores").replaceChildren();
+  for (const [k,title,places,explain] of metrics) {
+    const x = a?.[k], y = b?.[k];
+    const line = document.createElement("tr");
+    const fmt = (v, delta=false) => {
+      if (v == null) return "—";
+      const pct = k === "pred_density";
+      const n = Number((v * (pct ? 100 : 1)).toFixed(places));
+      return (delta && n > 0 ? "+" : "") + n.toFixed(places) + (pct && !delta ? "%" : "");
+    };
+    [title,fmt(x),fmt(y),fmt(x == null || y == null ? null : y-x,true),explain].forEach((v,i)=>{
+      const cell = document.createElement(i ? "td" : "th");
+      if (!i) cell.scope = "row";
+      cell.textContent = v;
+      line.append(cell);
+    });
+    $("scores").append(line);
+  }
+}
+function chooseArms() {
+  const arms = data.order.filter(k=>Object.hasOwn(record().arms,k));
+  const first = arms.includes($("a").value) ? $("a").value : arms[0];
+  const others = arms.filter(k => k !== first);
+  const second = [ $("b").value, "front6", "base4", ...others ].find(k => others.includes(k));
+  const label = k => names[k] || k;
+  select("a",arms,label,first);
+  select("b",others.length ? arms : [""],k=>k ? label(k) : "暂无对照",second);
+  $("b").disabled = $("swap").disabled = !others.length;
+  render();
+}
+function chooseSample() {
+  const c = current();
+  $("prompt").textContent = c.prompt;
+  select("seed",Object.keys(c.seeds),v=>v,$("seed").value);
+  chooseArms();
+}
+function move(d) {
+  const s = $("sample");
+  s.selectedIndex = (s.selectedIndex + d + s.length) % s.length;
+  chooseSample();
+}
+$("count").textContent = data.samples.length + " 张输入图 · " + data.count + " 条记录";
+$("method").textContent = "边缘匹配容差为 " + data.radius + " 像素。只要一侧没有边缘，匹配分数就记为零。校正 F1 可为负值。";
+select("sample",data.samples.map(c=>c.id),(id,i)=>{
+  const split = data.samples[i].split;
+  return (i+1) + " / " + data.samples.length + "　" + id + " · " + ({dev:"开发集",test:"测试集"}[split] || split || "未分组");
+});
+$("sample").onchange = chooseSample;
+$("prev").disabled = $("next").disabled = data.samples.length < 2;
+$("prev").onclick = ()=>move(-1);
+$("next").onclick = ()=>move(1);
+$("seed").onchange = chooseArms;
+$("a").onchange = $("b").onchange = e => {
+  if ($("a").value === $("b").value) {
+    const other = e.target.id === "a" ? "b" : "a";
+    $(other).value = [...$(other).options].find(o=>o.value!==e.target.value).value;
+  }
+  render();
+};
+$("swap").onclick = ()=>{[$("a").value,$("b").value]=[$("b").value,$("a").value];render()};
+chooseSample();
+</script>
+</body>
+</html>

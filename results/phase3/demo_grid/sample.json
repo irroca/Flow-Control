@@ -1,0 +1,17 @@
+{
+ "arm": "move_conv",
+ "seed": 74123,
+ "image_hash": "00c053ab9134ec28b01c3b94b9ed3d9cccbfe51ef2ff70040eca2a7345f19acb",
+ "source_sha256": "dfbfd893042e08d1abd8285a74ef5d241727f946ecc6d72abc7e4d9918eb5079",
+ "prompt": "there is a young boy that is riding a horse",
+ "calls": {
+  "control": 2,
+  "dit": 6,
+  "head": 1
+ },
+ "noise_hash": "20f1119758676c0fd9b522122f7658784d65532baa6635be4a7f53e2e605f533",
+ "condition_hash": "2e677e65e618d951be5258cbcadc5fe3db3dc9137c2559bbe76d65e4b59ccf35",
+ "text_hash": "0359ead876c50409ca7306271f2d2768b24ed86a9d8fe8bdb5822aecbcdaabce",
+ "pooled_hash": "782c53e17b8edaf775464be62a0f13436d2602bcb8d539d2a69bcc02bf3e0fda",
+ "weights_sha256": "13018f5e679f26370ea7e137c20007058f18285e6e23fcab0fdf9679cdb6d65e"
+}

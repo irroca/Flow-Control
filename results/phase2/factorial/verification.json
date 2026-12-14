@@ -1,0 +1,10 @@
+{
+  "experiment": "1b0a3e7ce76552fe0d705aa6bb231ccee925e452e3ab7456306d3a4e36627ed1",
+  "main": "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "tail": "ba45a29d8b38ad618405ba2fb015338a48be4fc6e10a1e26f9da913422f0be85",
+  "photos": 16,
+  "new": 64,
+  "paired": 64,
+  "score_script": "f3378c13ef7dcd621404181276b01299e88c20e85ea372868f87d6c773de6845",
+  "rows_sha256": "7addcdd4b20ad9aba0eca670ed7ac3bae9869861ad5092d5be3a6f1569dbed65"
+}

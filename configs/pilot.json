@@ -1,0 +1,21 @@
+{
+  "resolution": 1024,
+  "seeds": [317, 941],
+  "cfg": 4.5,
+  "control": 0.8,
+  "radius": 2,
+  "negative": "low quality, worst quality, deformed, distorted, disfigured, motion smear, motion artifacts, fused fingers, bad anatomy, weird hand, ugly, monochrome",
+  "arms": {
+    "base30":  {"n": 30},
+    "base8":   {"n": 8},
+    "base4":   {"n": 4},
+    "off30":   {"n": 30, "policy": "off"},
+    "off4":    {"n": 4, "policy": "off"},
+    "split4":  {"n": 4, "grid": "split"},
+    "offsplit4": {"n": 4, "grid": "split", "policy": "off"},
+    "flat4":   {"n": 4, "grid": "uniform"},
+    "early4":  {"n": 4, "policy": "early"},
+    "late4":   {"n": 4, "policy": "late"},
+    "skip8":   {"n": 8, "policy": "prefix"}
+  }
+}

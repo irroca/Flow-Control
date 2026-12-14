@@ -1,0 +1,27 @@
+{
+  "seed": 6717,
+  "steps": 1200,
+  "batch": 4,
+  "every": 40,
+  "lr": 0.002,
+  "width": 48,
+  "weight_decay": 0.01,
+  "arms": {
+    "linear": [
+      "scalar",
+      "held4"
+    ],
+    "point": [
+      "point",
+      "held4"
+    ],
+    "conv": [
+      "spatial",
+      "held4"
+    ],
+    "cache": [
+      "spatial",
+      "fresh1"
+    ]
+  }
+}

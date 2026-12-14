@@ -1,0 +1,19 @@
+{
+ "lock": "59734d5c531f0368aa3127f8b5c6d3481557d994bde51d253e80e58020f9be4b",
+ "id": "coco000000122217",
+ "seed": 94888,
+ "noise_hash": "5b25e824f9b96b5bfd286a6b42b17b4660fcf8e889ffb196287b95390a2d7fb4",
+ "condition_hash": "c955762c37a34ea37d545a70fd0ddcc3a986b8ed44712357533c85d6e75124d6",
+ "text_hash": "49f8e0d6ffd3f3b972354823498aaef4caac013fad807c059af6955d96dd90b1",
+ "pooled_hash": "c69ba98899686e5d7fd2ebfaeb81f74561851e742c7255a2aa7197139b714423",
+ "outputs": {
+  "full": {
+   "image_hash": "036d3c2e7e1f392d834e27c5b9be3b6bbeaf5ba07fe32b58fa74beb048e2885d",
+   "record_hash": "0cf664a19575e436537c748cb0ae9b13b351379a94b4eaea98f2d637e9ea5e9c"
+  },
+  "full30": {
+   "image_hash": "165cf29f40b1fa89e1aff1863248d18213898cf8f860cfa444c9e8ed3173813f",
+   "record_hash": "4490153e52f0e2f56ca7a55ba5df54ed9fd9264a96eec82c9f05ddde680542f5"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+* -text
+# Preserve locked CRLF CSV tables and byte-for-byte experiment signatures.
+*.safetensors binary
+*.jpg binary
+*.png binary
+*.pdf binary

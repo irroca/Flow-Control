@@ -1,0 +1,9 @@
+{
+ "configs/phase3_grid.json": "3cacfe3d85293f3c642a2dc12e55257a74f0ab02c610da61252c33dc2478b6fa",
+ "phase3/gridtest.py": "114592f0e8ae2cfaaf992a774db1c93b6a051ea6f59e0b1eefa02de3b1ce9ed8",
+ "phase3/relocate.py": "e0fe2c892d54b350cd5e459b4a1430a45e82ef4456e836a82355b86c716384f2",
+ "phase3/newdata.py": "838b97ceff23f50d0750521ac1c3d99b3b754a6bc54572decc5e3c76cd865488",
+ "configs/phase3_test.lock.json": "59734d5c531f0368aa3127f8b5c6d3481557d994bde51d253e80e58020f9be4b",
+ "docs/phase3-grid-protocol.md": "56b073c55197ed43723b6d50e2ce790ca02d6452c49d8db49e0470ab7724da0f",
+ "data/phase3_grid/cases.json": "a0d1d7edd2cc7f3799dff7e099debc88320b5e9b40bd51584456cb58619e8540"
+}

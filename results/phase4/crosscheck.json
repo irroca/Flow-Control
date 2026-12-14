@@ -1,0 +1,15 @@
+{
+  "source": "rows.csv",
+  "max_absolute_differences": {
+    "decision.json": 5.204170427930421e-18,
+    "means.csv": 0.0,
+    "paired.csv": 5.204170427930421e-18,
+    "per_image.csv": 0.0,
+    "ref_means.csv": 0.0,
+    "ref_paired.csv": 4.163336342344337e-17,
+    "ref_per_image.csv": 0.0,
+    "rows.csv": 0.0
+  },
+  "tolerance": 2e-12,
+  "independent_contrasts": 96
+}

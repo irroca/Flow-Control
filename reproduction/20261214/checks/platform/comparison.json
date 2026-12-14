@@ -1,0 +1,222 @@
+{
+  "platform": "Darwin arm64",
+  "python": "3.13.18",
+  "identical_stage3_row_inputs": {
+    "phase3/grid/rows.csv": "00485743a12da51b76447344fd8e77f2b227325aaed8648047bea1decca56c62",
+    "phase3/grid_refs/rows.csv": "07447e354a0cc03d5ede1101233715687d08f552057adb08545bb3726640290a",
+    "phase3/oracle/rows.csv": "c2b375cea643310f92018fc8ae63135461dc45c8b92b9ecea189eaed54a2584b",
+    "phase3/test/rows.csv": "81b5d445dd44c350ffdcd9302a0d19a8c37069d4ef823c18c7093ef9a02fc894",
+    "phase3/val/rows.csv": "a07ab467436e01bca2b26d3ae4aa9d306cd5369cbe85f9e4c75e1fc583792b79"
+  },
+  "tables": {
+    "phase2/detail/calibration/summary.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "06b92610eae9fc9df5a4c790f27712d1cfdd8e4b170eb11ac676cab6393174bc",
+        "09b3429534a78f8c5db43ac39fda38cf4d6e40482691ab9c929bd500fcb5ea1d",
+        "06b92610eae9fc9df5a4c790f27712d1cfdd8e4b170eb11ac676cab6393174bc"
+      ],
+      "remote_vs_original": {
+        "hf_share": {
+          "cells": 4,
+          "max_absolute": 4.647948692593218e-13
+        },
+        "median": {
+          "cells": 4,
+          "max_absolute": 8.182066135731247e-12
+        },
+        "fine": {
+          "cells": 4,
+          "max_absolute": 2.091837814077735e-11
+        },
+        "middle": {
+          "cells": 4,
+          "max_absolute": 1.8996360040546278e-10
+        },
+        "coarse": {
+          "cells": 4,
+          "max_absolute": 9.399059308634605e-11
+        }
+      }
+    },
+    "phase2/detail/calibration/per_image.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "394ab32fdd2b20346c67e4cc3c115ed768187a27c24f9985f702af8be7cc3cc7",
+        "8d369cb57379d1270b44448b6a10c1ee65a41d41422120760c35a698c560cb8b",
+        "394ab32fdd2b20346c67e4cc3c115ed768187a27c24f9985f702af8be7cc3cc7"
+      ],
+      "remote_vs_original": {
+        "hf_share": {
+          "cells": 1216,
+          "max_absolute": 4.0445091720187065e-11
+        },
+        "fine": {
+          "cells": 1214,
+          "max_absolute": 1.0401350891697803e-09
+        },
+        "middle": {
+          "cells": 1216,
+          "max_absolute": 8.83979112131783e-09
+        },
+        "coarse": {
+          "cells": 1216,
+          "max_absolute": 1.189509646337683e-08
+        }
+      }
+    },
+    "phase2/detail/calibration/contrasts.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "05445e140c95b8c8fdbdb6697bc6383fd4a25720b0037a97be77e93d59286952",
+        "0fa90943d4bdccb797ec17012b2b5ac7cd9793d49ac147580cbb06965c6a9471",
+        "05445e140c95b8c8fdbdb6697bc6383fd4a25720b0037a97be77e93d59286952"
+      ],
+      "remote_vs_original": {
+        "delta": {
+          "cells": 4,
+          "max_absolute": 4.29101199017623e-13
+        },
+        "low": {
+          "cells": 4,
+          "max_absolute": 6.311340339237859e-13
+        },
+        "high": {
+          "cells": 4,
+          "max_absolute": 6.865064072769655e-13
+        },
+        "median": {
+          "cells": 4,
+          "max_absolute": 8.665262951623731e-12
+        }
+      }
+    },
+    "phase3/grid/paired.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "f4dcef7a685f0478606a8c079153aaaa172c04faa3976295f81876a79783b4bd",
+        "11a23b250dba90750190cfb62bc78c2b17a217aa439855624af8ce07fd15946e",
+        "f4dcef7a685f0478606a8c079153aaaa172c04faa3976295f81876a79783b4bd"
+      ],
+      "remote_vs_original": {
+        "low": {
+          "cells": 4,
+          "max_absolute": 1.3877787807814457e-17
+        },
+        "high": {
+          "cells": 4,
+          "max_absolute": 1.3877787807814457e-17
+        }
+      }
+    },
+    "phase3/grid_refs/paired.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "24e2008b8583764519714314d94dc090d7b0dfc75e7bb5eae568d7a2b279d5d3",
+        "fe4c14d317a332508060b5bb0e45477e373d89d7d6bf12f6a351e6e835dc313f",
+        "24e2008b8583764519714314d94dc090d7b0dfc75e7bb5eae568d7a2b279d5d3"
+      ],
+      "remote_vs_original": {
+        "high": {
+          "cells": 5,
+          "max_absolute": 1.3877787807814457e-17
+        },
+        "low": {
+          "cells": 5,
+          "max_absolute": 1.3877787807814457e-17
+        }
+      }
+    },
+    "phase3/oracle/paired.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "9a72c9d54fa7bd72bd9c5f3998665a2684a21449e609e67046f1f1a42a5fecb8",
+        "69e1f1021c22e3e44da90864d02e23305da8a0fe330f0bb286f8ba77cc9d9d47",
+        "9a72c9d54fa7bd72bd9c5f3998665a2684a21449e609e67046f1f1a42a5fecb8"
+      ],
+      "remote_vs_original": {
+        "low": {
+          "cells": 2,
+          "max_absolute": 6.938893903907228e-18
+        },
+        "high": {
+          "cells": 2,
+          "max_absolute": 6.938893903907228e-18
+        }
+      }
+    },
+    "phase3/test/paired.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "f0dbfa8f4db87bbc6191305530f6e6ee013e5a7b3ab6f8867aeaffb5b1a58e5c",
+        "832ee546314d33d17435574492b8c3697ab190eab127024970b4780cda4478e4",
+        "f0dbfa8f4db87bbc6191305530f6e6ee013e5a7b3ab6f8867aeaffb5b1a58e5c"
+      ],
+      "remote_vs_original": {
+        "high": {
+          "cells": 3,
+          "max_absolute": 1.3877787807814457e-17
+        },
+        "low": {
+          "cells": 3,
+          "max_absolute": 1.3877787807814457e-17
+        }
+      }
+    },
+    "phase3/val/paired.csv": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "7350edaeb91158db7b441ae0f3c83911d772fdd9fd6a3c48d281e7f2d2ae8447",
+        "85145ab04287a99ca35beb84470fe39cc6d600fa4d7f49ae881a47ece2f0c14c",
+        "7350edaeb91158db7b441ae0f3c83911d772fdd9fd6a3c48d281e7f2d2ae8447"
+      ],
+      "remote_vs_original": {
+        "low": {
+          "cells": 5,
+          "max_absolute": 6.938893903907228e-18
+        },
+        "high": {
+          "cells": 5,
+          "max_absolute": 6.938893903907228e-18
+        }
+      }
+    },
+    "phase4/crosscheck.json": {
+      "matches_historical_bytes": true,
+      "matches_remote_bytes": false,
+      "sha256_original_remote_local": [
+        "633cb0e9dfa517b95266f4d313400b24e4c9904b97c57095a0377fee5d641757",
+        "c2fd07516df752e88740a20571124e61f21e34d95bb36a7ab9cf0ea7c0a353a0",
+        "633cb0e9dfa517b95266f4d313400b24e4c9904b97c57095a0377fee5d641757"
+      ],
+      "local_maxima": {
+        "decision.json": 5.204170427930421e-18,
+        "means.csv": 0.0,
+        "paired.csv": 5.204170427930421e-18,
+        "per_image.csv": 0.0,
+        "ref_means.csv": 0.0,
+        "ref_paired.csv": 4.163336342344337e-17,
+        "ref_per_image.csv": 0.0,
+        "rows.csv": 0.0
+      },
+      "remote_maxima": {
+        "decision.json": 0.0,
+        "means.csv": 0.0,
+        "paired.csv": 0.0,
+        "per_image.csv": 0.0,
+        "ref_means.csv": 0.0,
+        "ref_paired.csv": 0.0,
+        "ref_per_image.csv": 0.0,
+        "rows.csv": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "stage": "all",
+  "expected": 3616,
+  "matched_rgb": 3616,
+  "matched_json": 3616,
+  "passed": 3616,
+  "failed": 0,
+  "by_run": {
+    "budget": {
+      "expected": 240,
+      "matched_rgb": 240,
+      "matched_json": 240,
+      "passed": 240
+    },
+    "phase2": {
+      "expected": 2880,
+      "matched_rgb": 2880,
+      "matched_json": 2880,
+      "passed": 2880
+    },
+    "phase2-color": {
+      "expected": 88,
+      "matched_rgb": 88,
+      "matched_json": 88,
+      "passed": 88
+    },
+    "phase2-factorial": {
+      "expected": 64,
+      "matched_rgb": 64,
+      "matched_json": 64,
+      "passed": 64
+    },
+    "phase2-tail": {
+      "expected": 80,
+      "matched_rgb": 80,
+      "matched_json": 80,
+      "passed": 80
+    },
+    "pilot": {
+      "expected": 264,
+      "matched_rgb": 264,
+      "matched_json": 264,
+      "passed": 264
+    }
+  },
+  "distinct_original_rgb": 3568,
+  "distinct_replay_rgb": 3568,
+  "original_path_rgb_sha256": "15f2321f5073fb798edd5ae77857fe16adace42baff45cb2b4d48a74c18f091a",
+  "replay_path_rgb_sha256": "15f2321f5073fb798edd5ae77857fe16adace42baff45cb2b4d48a74c18f091a",
+  "verified_original_references": {
+    "colors": 88,
+    "tail": 64,
+    "factorial": 64
+  },
+  "sources_sha256": {
+    "results/integrity.sha256": "7a8ba659e700e16920893fa1592f4cf6b189439997da547736f0d33263e091ff",
+    "results/phase2/files.sha256": "56688544c0bcce43210a697b2344019eb6e2433433c93237e464f7cbc37149df",
+    "results/pilot/traces.json": "077b4b485e1d190b938475951bb7396c1e2bf9d5bff79edb469693219d443af7",
+    "results/pilot/rows.csv": "546c7befe756f5fedce3a874022721c73cbe052566945c8c8eebb16ecb238e5e",
+    "results/budget/traces.json": "7458a59f8163d2257d7c21c1f941420a88721d3d60be431971aa7bcc5186f43e",
+    "results/budget/rows.csv": "ee254c7a3f44ded561bbe952ff0bde61b8c1ec6927ba7622a4a672f1dc3ebae3",
+    "results/phase2/traces.json": "cf71b25add74ad29dda2b3e7f4ecb2a979505ce8556e296018546bcda2e8d718",
+    "results/phase2/rows.csv": "f694d4ea08daff7882ab4c256cdbb4f889539a398cc26151e1974e7dee8f80ea",
+    "results/phase2/colors/verification.json": "0f306281bf7e30cc5b22e477645b276a5c7bb0fd659e349a912362fb687f03a6",
+    "results/phase2/factorial/verification.json": "8d6645da857e07e82a4c5bb5e35fe7f72a7f5d42b3ad4423bd2c6e298cb4614b",
+    "results/phase2/colors/raw.csv": "8b3d8d0c4f9b60f080f80de2dc395ec0c783bc0aeeeeead5edad206c25637207",
+    "results/phase2/tail/rows.csv": "9a49c91dd08563c5c2c82bea55d59b140547355dd117b491cd1dc1e881e55546",
+    "results/phase2/factorial/rows.csv": "7addcdd4b20ad9aba0eca670ed7ac3bae9869861ad5092d5be3a6f1569dbed65"
+  },
+  "errors": []
+}

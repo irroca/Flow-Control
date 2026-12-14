@@ -1,0 +1,4 @@
+export HF_HOME="$PWD/cache/hf" XDG_CACHE_HOME="$PWD/cache/xdg" TORCH_HOME="$PWD/cache/torch"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUDA_CACHE_PATH="$PWD/cache/cuda"
+export TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+mkdir -p logs results/phase2 "$CUDA_CACHE_PATH"

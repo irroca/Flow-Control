@@ -1,0 +1,74 @@
+{
+ "status": "incomplete",
+ "start_utc": "2026-12-13T05:28:12.750332+00:00",
+ "args": {
+  "rounds": 7,
+  "head_rounds": 15,
+  "repeats": 20,
+  "shared": false,
+  "tag": null
+ },
+ "gpu": "0",
+ "device": "NVIDIA L40",
+ "driver": "595.112.07",
+ "pytorch": "2.7.1+cu126",
+ "cuda": "12.6",
+ "cudnn": 90501,
+ "python": "3.12.16",
+ "cpu_threads": 2,
+ "dtype": "torch.float16",
+ "resolution": 1024,
+ "batch": 1,
+ "cfg": 4.5,
+ "control": 0.8,
+ "sigmas": [
+  1.0,
+  0.9233425259590149,
+  0.8189233541488647,
+  0.6683266758918762,
+  0.4322250783443451,
+  0.008928571827709675,
+  0.0
+ ],
+ "case": "coco000000392722",
+ "seed": 93869,
+ "noise_hash": "26200c52abcdc2f383e56370823cfad75db28daa18740a2155b12dc3644af8cf",
+ "condition_hash": "557510b8f4c23f6343889a20b91915d5467d11cdd98a6d21712dc49a7689e4f5",
+ "text_hash": "a33c7156ca013a4b5b3b47aaf00f11fde639d9b7927d4673a55439a0b5ba3653",
+ "pooled_hash": "ed00fcc5621e5d7017dcd5a7b0c3110ac26ce4bd67516f7f16639296958a2a2e",
+ "arms": [
+  "hold",
+  "split",
+  "linear",
+  "conv",
+  "full"
+ ],
+ "order_seed": 3578,
+ "version": [
+  "1b244394cb74aa2fc138a027022b390c23cb384ec434fb15eb04daf6ec471cbd",
+  "929811fe30a9ddc15017cc76a1779205eb565294b83bb7baca4343fa98fd5051",
+  "ad27527103bf91e09e241c8d63c8e672121398559dae59c9944f1ba249d81deb",
+  "f03c520083feb060a5a9ade9fddb676b3c3e6bf73aed35a59af6ad06e0908e2b",
+  "f9e8e88bb3a5728b728940efdcefb6b0b956330beb41bc53d6036b61970c7f04"
+ ],
+ "heads": {
+  "linear": {
+   "type": "Head",
+   "parameters": 5,
+   "state_sha256": "729b3d239cd873e1a49c2121de3ffd30ad021b5731f2831f41824ad9b3ab407f",
+   "weights_sha256": "3685342994affa3104ac783f9d93b0eeb72c193caac7b88d1207d88684c244fe",
+   "checkpoint_metadata_sha256": "ad903bbe4db179a93d5738f94df5c02121eeab408cda184cdf65887c686f64fa"
+  },
+  "conv": {
+   "type": "Head",
+   "parameters": 87808,
+   "state_sha256": "6ef55c99ef4a046c37d12b70b50410015d6d060077ee9d1509998d1881dd192d",
+   "weights_sha256": "13018f5e679f26370ea7e137c20007058f18285e6e23fcab0fdf9679cdb6d65e",
+   "checkpoint_metadata_sha256": "4f7323117d6005d0fc957b752fd96d7cbaca94e04034b417b42e14c26467ca59"
+  }
+ },
+ "bench_sha256": "b7261ff52f86beb4fbe37ab3aa694ede2dc2806a5c19a42b89b6016b1f7f11ac",
+ "learner_sha256": "08ae91e39cb7190f2b691e573c005c4519871dabbb5f536ef631b08f0ad877dd",
+ "generation": "Synchronized wall seconds including schedule reset, all six evaluations, VAE decode and PIL. Text, control latent and noise prepared once. Both heads stay resident.",
+ "correction": "Separate CUDA event groups of repeated correct(head,x) on fixed step-5 features, ms per call."
+}
