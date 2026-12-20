@@ -1,0 +1,505 @@
+{
+  "arm": "move_spatial_t",
+  "kind": "spatial_t",
+  "width": 48,
+  "weights_sha256": "95759ee96bba86673094305bf0464668aa16d99149a7db6aca52e4818c0ae65a",
+  "target": "held4",
+  "steps": [
+    3,
+    4,
+    5
+  ],
+  "best_step": 1800,
+  "history": [
+    {
+      "step": 0,
+      "val_mse": 0.011477972380816936,
+      "val_mse_fraction": {
+        "3": 0.9999999403953552,
+        "4": 1.0,
+        "5": 1.0000001192092896
+      }
+    },
+    {
+      "step": 40,
+      "val_mse": 0.009853467345237732,
+      "val_mse_fraction": {
+        "3": 0.8268056511878967,
+        "4": 0.9043641686439514,
+        "5": 0.8597147464752197
+      }
+    },
+    {
+      "step": 80,
+      "val_mse": 0.0070398468524217606,
+      "val_mse_fraction": {
+        "3": 0.8056981563568115,
+        "4": 0.8430876135826111,
+        "5": 0.5226444602012634
+      }
+    },
+    {
+      "step": 120,
+      "val_mse": 0.00574002368375659,
+      "val_mse_fraction": {
+        "3": 0.7813864946365356,
+        "4": 0.8221925497055054,
+        "5": 0.3697375953197479
+      }
+    },
+    {
+      "step": 160,
+      "val_mse": 0.005608684383332729,
+      "val_mse_fraction": {
+        "3": 0.78877192735672,
+        "4": 0.8185845017433167,
+        "5": 0.35181277990341187
+      }
+    },
+    {
+      "step": 200,
+      "val_mse": 0.00533432699739933,
+      "val_mse_fraction": {
+        "3": 0.774648904800415,
+        "4": 0.8163694143295288,
+        "5": 0.3216637074947357
+      }
+    },
+    {
+      "step": 240,
+      "val_mse": 0.0052495370618999004,
+      "val_mse_fraction": {
+        "3": 0.7573737502098083,
+        "4": 0.8092087507247925,
+        "5": 0.3169713020324707
+      }
+    },
+    {
+      "step": 280,
+      "val_mse": 0.0051412275061011314,
+      "val_mse_fraction": {
+        "3": 0.7517920136451721,
+        "4": 0.8145456314086914,
+        "5": 0.3040558397769928
+      }
+    },
+    {
+      "step": 320,
+      "val_mse": 0.00513705238699913,
+      "val_mse_fraction": {
+        "3": 0.7596312165260315,
+        "4": 0.8015389442443848,
+        "5": 0.3034919202327728
+      }
+    },
+    {
+      "step": 360,
+      "val_mse": 0.005152939818799496,
+      "val_mse_fraction": {
+        "3": 0.7517095804214478,
+        "4": 0.7986423969268799,
+        "5": 0.308146595954895
+      }
+    },
+    {
+      "step": 400,
+      "val_mse": 0.0050537544302642345,
+      "val_mse_fraction": {
+        "3": 0.756314218044281,
+        "4": 0.8074904680252075,
+        "5": 0.292987585067749
+      }
+    },
+    {
+      "step": 440,
+      "val_mse": 0.0051261549815535545,
+      "val_mse_fraction": {
+        "3": 0.7678762674331665,
+        "4": 0.808306097984314,
+        "5": 0.29874128103256226
+      }
+    },
+    {
+      "step": 480,
+      "val_mse": 0.004928638227283955,
+      "val_mse_fraction": {
+        "3": 0.7412403225898743,
+        "4": 0.8014389276504517,
+        "5": 0.2824476361274719
+      }
+    },
+    {
+      "step": 520,
+      "val_mse": 0.004963682498782873,
+      "val_mse_fraction": {
+        "3": 0.7561286091804504,
+        "4": 0.8050301671028137,
+        "5": 0.28214308619499207
+      }
+    },
+    {
+      "step": 560,
+      "val_mse": 0.004994852002710104,
+      "val_mse_fraction": {
+        "3": 0.752754807472229,
+        "4": 0.7986710667610168,
+        "5": 0.28802400827407837
+      }
+    },
+    {
+      "step": 600,
+      "val_mse": 0.00487215630710125,
+      "val_mse_fraction": {
+        "3": 0.7441175580024719,
+        "4": 0.7991487979888916,
+        "5": 0.2749423682689667
+      }
+    },
+    {
+      "step": 640,
+      "val_mse": 0.004921904299408197,
+      "val_mse_fraction": {
+        "3": 0.7561990022659302,
+        "4": 0.8018807172775269,
+        "5": 0.2773980498313904
+      }
+    },
+    {
+      "step": 680,
+      "val_mse": 0.005026505794376135,
+      "val_mse_fraction": {
+        "3": 0.7539287805557251,
+        "4": 0.8070496916770935,
+        "5": 0.2903008460998535
+      }
+    },
+    {
+      "step": 720,
+      "val_mse": 0.004879159387201071,
+      "val_mse_fraction": {
+        "3": 0.7426217794418335,
+        "4": 0.7953678965568542,
+        "5": 0.2768518924713135
+      }
+    },
+    {
+      "step": 760,
+      "val_mse": 0.004859623499214649,
+      "val_mse_fraction": {
+        "3": 0.7448999285697937,
+        "4": 0.797317624092102,
+        "5": 0.2734534442424774
+      }
+    },
+    {
+      "step": 800,
+      "val_mse": 0.004882640205323696,
+      "val_mse_fraction": {
+        "3": 0.7480047941207886,
+        "4": 0.801500678062439,
+        "5": 0.27479904890060425
+      }
+    },
+    {
+      "step": 840,
+      "val_mse": 0.004865217953920364,
+      "val_mse_fraction": {
+        "3": 0.748673677444458,
+        "4": 0.7916300296783447,
+        "5": 0.2740419805049896
+      }
+    },
+    {
+      "step": 880,
+      "val_mse": 0.004856419749557972,
+      "val_mse_fraction": {
+        "3": 0.7471845149993896,
+        "4": 0.8069595694541931,
+        "5": 0.2708447277545929
+      }
+    },
+    {
+      "step": 920,
+      "val_mse": 0.004886051174253225,
+      "val_mse_fraction": {
+        "3": 0.7586392760276794,
+        "4": 0.7995437979698181,
+        "5": 0.2726086676120758
+      }
+    },
+    {
+      "step": 960,
+      "val_mse": 0.004811904393136501,
+      "val_mse_fraction": {
+        "3": 0.7601696848869324,
+        "4": 0.7980898022651672,
+        "5": 0.26312315464019775
+      }
+    },
+    {
+      "step": 1000,
+      "val_mse": 0.00485574547201395,
+      "val_mse_fraction": {
+        "3": 0.7541242241859436,
+        "4": 0.8038493990898132,
+        "5": 0.26935118436813354
+      }
+    },
+    {
+      "step": 1040,
+      "val_mse": 0.004842481110244989,
+      "val_mse_fraction": {
+        "3": 0.7524383664131165,
+        "4": 0.7934015393257141,
+        "5": 0.26986050605773926
+      }
+    },
+    {
+      "step": 1080,
+      "val_mse": 0.0047607095912098885,
+      "val_mse_fraction": {
+        "3": 0.746338963508606,
+        "4": 0.7876400947570801,
+        "5": 0.2622304856777191
+      }
+    },
+    {
+      "step": 1120,
+      "val_mse": 0.004846217110753059,
+      "val_mse_fraction": {
+        "3": 0.7580981254577637,
+        "4": 0.8009511232376099,
+        "5": 0.26753172278404236
+      }
+    },
+    {
+      "step": 1160,
+      "val_mse": 0.004760180599987507,
+      "val_mse_fraction": {
+        "3": 0.7526186108589172,
+        "4": 0.7929795384407043,
+        "5": 0.2595566213130951
+      }
+    },
+    {
+      "step": 1200,
+      "val_mse": 0.004752266686409712,
+      "val_mse_fraction": {
+        "3": 0.7531463503837585,
+        "4": 0.7896369695663452,
+        "5": 0.258964478969574
+      }
+    },
+    {
+      "step": 1240,
+      "val_mse": 0.004765075631439686,
+      "val_mse_fraction": {
+        "3": 0.7514491081237793,
+        "4": 0.7963338494300842,
+        "5": 0.2599456012248993
+      }
+    },
+    {
+      "step": 1280,
+      "val_mse": 0.004724318161606789,
+      "val_mse_fraction": {
+        "3": 0.746954619884491,
+        "4": 0.7912762761116028,
+        "5": 0.2569015622138977
+      }
+    },
+    {
+      "step": 1320,
+      "val_mse": 0.004716196563094854,
+      "val_mse_fraction": {
+        "3": 0.7522916197776794,
+        "4": 0.7913139462471008,
+        "5": 0.254402220249176
+      }
+    },
+    {
+      "step": 1360,
+      "val_mse": 0.004754069726914167,
+      "val_mse_fraction": {
+        "3": 0.7534604072570801,
+        "4": 0.7917519211769104,
+        "5": 0.2587582468986511
+      }
+    },
+    {
+      "step": 1400,
+      "val_mse": 0.0047303419560194016,
+      "val_mse_fraction": {
+        "3": 0.7505813241004944,
+        "4": 0.7922645807266235,
+        "5": 0.25649362802505493
+      }
+    },
+    {
+      "step": 1440,
+      "val_mse": 0.004707975313067436,
+      "val_mse_fraction": {
+        "3": 0.7493659853935242,
+        "4": 0.7910265922546387,
+        "5": 0.2542262673377991
+      }
+    },
+    {
+      "step": 1480,
+      "val_mse": 0.004708713851869106,
+      "val_mse_fraction": {
+        "3": 0.7499896287918091,
+        "4": 0.7883795499801636,
+        "5": 0.2545791566371918
+      }
+    },
+    {
+      "step": 1520,
+      "val_mse": 0.004704897757619619,
+      "val_mse_fraction": {
+        "3": 0.748420774936676,
+        "4": 0.7877016663551331,
+        "5": 0.2546447217464447
+      }
+    },
+    {
+      "step": 1560,
+      "val_mse": 0.004696113523095846,
+      "val_mse_fraction": {
+        "3": 0.7486254572868347,
+        "4": 0.788135826587677,
+        "5": 0.25341543555259705
+      }
+    },
+    {
+      "step": 1600,
+      "val_mse": 0.004685140680521727,
+      "val_mse_fraction": {
+        "3": 0.7474426627159119,
+        "4": 0.789081335067749,
+        "5": 0.252211332321167
+      }
+    },
+    {
+      "step": 1640,
+      "val_mse": 0.004691252484917641,
+      "val_mse_fraction": {
+        "3": 0.7501211166381836,
+        "4": 0.7893391251564026,
+        "5": 0.25219589471817017
+      }
+    },
+    {
+      "step": 1680,
+      "val_mse": 0.004697595257312059,
+      "val_mse_fraction": {
+        "3": 0.7498772144317627,
+        "4": 0.7895984649658203,
+        "5": 0.2530164122581482
+      }
+    },
+    {
+      "step": 1720,
+      "val_mse": 0.004690004047006369,
+      "val_mse_fraction": {
+        "3": 0.7484853863716125,
+        "4": 0.7885523438453674,
+        "5": 0.25261974334716797
+      }
+    },
+    {
+      "step": 1760,
+      "val_mse": 0.004681580699980259,
+      "val_mse_fraction": {
+        "3": 0.7494503855705261,
+        "4": 0.7882811427116394,
+        "5": 0.2513408362865448
+      }
+    },
+    {
+      "step": 1800,
+      "val_mse": 0.004674041643738747,
+      "val_mse_fraction": {
+        "3": 0.7470033168792725,
+        "4": 0.789283812046051,
+        "5": 0.2509074807167053
+      }
+    }
+  ],
+  "val_mse_fraction": {
+    "3": 0.7470033168792725,
+    "4": 0.789283812046051,
+    "5": 0.2509074807167053
+  },
+  "nodes": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+  ],
+  "sources": {
+    "train": [
+      "runs/step4/head_cache/train/coco000000434479_93821.safetensors",
+      "runs/step4/head_cache/train/coco000000312720_93822.safetensors",
+      "runs/step4/head_cache/train/coco000000013659_93823.safetensors",
+      "runs/step4/head_cache/train/coco000000338191_93824.safetensors",
+      "runs/step4/head_cache/train/coco000000578922_93825.safetensors",
+      "runs/step4/head_cache/train/coco000000058636_93826.safetensors",
+      "runs/step4/head_cache/train/coco000000464872_93827.safetensors",
+      "runs/step4/head_cache/train/coco000000274460_93828.safetensors",
+      "runs/step4/head_cache/train/coco000000490515_93829.safetensors",
+      "runs/step4/head_cache/train/coco000000571857_93830.safetensors",
+      "runs/step4/head_cache/train/coco000000352760_93831.safetensors",
+      "runs/step4/head_cache/train/coco000000383842_93832.safetensors",
+      "runs/step4/head_cache/train/coco000000392818_93833.safetensors",
+      "runs/step4/head_cache/train/coco000000231747_93834.safetensors",
+      "runs/step4/head_cache/train/coco000000045070_93835.safetensors",
+      "runs/step4/head_cache/train/coco000000154000_93836.safetensors",
+      "runs/step4/head_cache/train/coco000000007574_93837.safetensors",
+      "runs/step4/head_cache/train/coco000000382734_93838.safetensors",
+      "runs/step4/head_cache/train/coco000000163155_93839.safetensors",
+      "runs/step4/head_cache/train/coco000000455085_93840.safetensors",
+      "runs/step4/head_cache/train/coco000000389812_93841.safetensors",
+      "runs/step4/head_cache/train/coco000000378244_93842.safetensors",
+      "runs/step4/head_cache/train/coco000000268375_93843.safetensors",
+      "runs/step4/head_cache/train/coco000000015517_93844.safetensors",
+      "runs/step4/head_cache/train/coco000000527427_93845.safetensors",
+      "runs/step4/head_cache/train/coco000000253835_93846.safetensors",
+      "runs/step4/head_cache/train/coco000000090108_93847.safetensors",
+      "runs/step4/head_cache/train/coco000000168883_93848.safetensors",
+      "runs/step4/head_cache/train/coco000000301135_93849.safetensors",
+      "runs/step4/head_cache/train/coco000000475678_93850.safetensors",
+      "runs/step4/head_cache/train/coco000000080671_93851.safetensors",
+      "runs/step4/head_cache/train/coco000000456496_93852.safetensors",
+      "runs/step4/head_cache/train/coco000000188465_93853.safetensors",
+      "runs/step4/head_cache/train/coco000000290081_93854.safetensors",
+      "runs/step4/head_cache/train/coco000000085772_93855.safetensors",
+      "runs/step4/head_cache/train/coco000000462614_93856.safetensors",
+      "runs/step4/head_cache/train/coco000000343149_93857.safetensors",
+      "runs/step4/head_cache/train/coco000000356505_93858.safetensors",
+      "runs/step4/head_cache/train/coco000000276707_93859.safetensors",
+      "runs/step4/head_cache/train/coco000000160666_93860.safetensors",
+      "runs/step4/head_cache/train/coco000000166918_93861.safetensors",
+      "runs/step4/head_cache/train/coco000000250137_93862.safetensors",
+      "runs/step4/head_cache/train/coco000000181816_93863.safetensors",
+      "runs/step4/head_cache/train/coco000000356424_93864.safetensors",
+      "runs/step4/head_cache/train/coco000000427034_93865.safetensors",
+      "runs/step4/head_cache/train/coco000000242946_93866.safetensors",
+      "runs/step4/head_cache/train/coco000000064898_93867.safetensors",
+      "runs/step4/head_cache/train/coco000000295316_93868.safetensors"
+    ],
+    "val": [
+      "runs/step4/head_cache/val/coco000000392722_93869.safetensors",
+      "runs/step4/head_cache/val/coco000000239537_93870.safetensors",
+      "runs/step4/head_cache/val/coco000000110972_93871.safetensors",
+      "runs/step4/head_cache/val/coco000000343315_93872.safetensors",
+      "runs/step4/head_cache/val/coco000000203931_93873.safetensors",
+      "runs/step4/head_cache/val/coco000000179174_93874.safetensors",
+      "runs/step4/head_cache/val/coco000000579307_93875.safetensors",
+      "runs/step4/head_cache/val/coco000000181859_93876.safetensors"
+    ]
+  }
+}

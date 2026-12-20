@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-control"
+version = "0.1.0"
+description = "FlowMatch schedules, velocity correction and paired image evaluation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.1", "safetensors", "Pillow>=10", "opencv-python-headless"]
+
+[project.optional-dependencies]
+sampling = ["diffusers==0.36.0", "transformers==4.57.3", "accelerate", "peft", "sentencepiece", "protobuf", "ftfy"]
+eval = [
+    "torch>=2.6", "torchvision", "transformers==4.57.3", "sentencepiece", "protobuf",
+    "ftfy", "lpips", "torch-fidelity",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+flow-control = "flow_control.cli:main"

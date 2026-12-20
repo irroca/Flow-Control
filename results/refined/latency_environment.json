@@ -1,0 +1,29 @@
+{
+  "device": "NVIDIA L40",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "matmul_tf32": false,
+  "cudnn_tf32": true,
+  "flash": true,
+  "efficient": true,
+  "math": true,
+  "warmup": 5,
+  "rounds": 20,
+  "seed": 3578,
+  "thermal_before_us": {
+    "SW": 5926903733,
+    "HW": 0
+  },
+  "prepare": {
+    "median_ms": 215.11790249496698,
+    "iqr_ms": 3.4265617141500115,
+    "mean_ms": 216.13260877784342,
+    "std_ms": 3.252361574494679
+  },
+  "thermal_after_us": {
+    "SW": 5926903733,
+    "HW": 0
+  },
+  "thermal_samples": 831,
+  "thermal_exceptions": []
+}

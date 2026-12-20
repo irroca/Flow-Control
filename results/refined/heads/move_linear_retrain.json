@@ -1,0 +1,101 @@
+{
+  "arm": "move_linear_retrain",
+  "kind": "scalar",
+  "width": 48,
+  "weights_sha256": "24ec4008ca5f27b5b9b9da386c65c5ff6932a92fd312422a87313840a94b938d",
+  "target": "held4",
+  "steps": [
+    5
+  ],
+  "best_step": 1,
+  "history": [
+    {
+      "step": 1,
+      "val_mse": 0.008871372789144516,
+      "val_mse_fraction": {
+        "5": 0.37091532349586487
+      }
+    }
+  ],
+  "val_mse_fraction": {
+    "5": 0.37091532349586487
+  },
+  "nodes": [
+    1.0,
+    0.9616712331771851,
+    0.9233425259590149,
+    0.8189233541488647,
+    0.6683266758918762,
+    0.4322250783443451,
+    0.0
+  ],
+  "sources": {
+    "train": [
+      "runs/step4/head_cache/train/coco000000434479_93821.safetensors",
+      "runs/step4/head_cache/train/coco000000312720_93822.safetensors",
+      "runs/step4/head_cache/train/coco000000013659_93823.safetensors",
+      "runs/step4/head_cache/train/coco000000338191_93824.safetensors",
+      "runs/step4/head_cache/train/coco000000578922_93825.safetensors",
+      "runs/step4/head_cache/train/coco000000058636_93826.safetensors",
+      "runs/step4/head_cache/train/coco000000464872_93827.safetensors",
+      "runs/step4/head_cache/train/coco000000274460_93828.safetensors",
+      "runs/step4/head_cache/train/coco000000490515_93829.safetensors",
+      "runs/step4/head_cache/train/coco000000571857_93830.safetensors",
+      "runs/step4/head_cache/train/coco000000352760_93831.safetensors",
+      "runs/step4/head_cache/train/coco000000383842_93832.safetensors",
+      "runs/step4/head_cache/train/coco000000392818_93833.safetensors",
+      "runs/step4/head_cache/train/coco000000231747_93834.safetensors",
+      "runs/step4/head_cache/train/coco000000045070_93835.safetensors",
+      "runs/step4/head_cache/train/coco000000154000_93836.safetensors",
+      "runs/step4/head_cache/train/coco000000007574_93837.safetensors",
+      "runs/step4/head_cache/train/coco000000382734_93838.safetensors",
+      "runs/step4/head_cache/train/coco000000163155_93839.safetensors",
+      "runs/step4/head_cache/train/coco000000455085_93840.safetensors",
+      "runs/step4/head_cache/train/coco000000389812_93841.safetensors",
+      "runs/step4/head_cache/train/coco000000378244_93842.safetensors",
+      "runs/step4/head_cache/train/coco000000268375_93843.safetensors",
+      "runs/step4/head_cache/train/coco000000015517_93844.safetensors",
+      "runs/step4/head_cache/train/coco000000527427_93845.safetensors",
+      "runs/step4/head_cache/train/coco000000253835_93846.safetensors",
+      "runs/step4/head_cache/train/coco000000090108_93847.safetensors",
+      "runs/step4/head_cache/train/coco000000168883_93848.safetensors",
+      "runs/step4/head_cache/train/coco000000301135_93849.safetensors",
+      "runs/step4/head_cache/train/coco000000475678_93850.safetensors",
+      "runs/step4/head_cache/train/coco000000080671_93851.safetensors",
+      "runs/step4/head_cache/train/coco000000456496_93852.safetensors",
+      "runs/step4/head_cache/train/coco000000188465_93853.safetensors",
+      "runs/step4/head_cache/train/coco000000290081_93854.safetensors",
+      "runs/step4/head_cache/train/coco000000085772_93855.safetensors",
+      "runs/step4/head_cache/train/coco000000462614_93856.safetensors",
+      "runs/step4/head_cache/train/coco000000343149_93857.safetensors",
+      "runs/step4/head_cache/train/coco000000356505_93858.safetensors",
+      "runs/step4/head_cache/train/coco000000276707_93859.safetensors",
+      "runs/step4/head_cache/train/coco000000160666_93860.safetensors",
+      "runs/step4/head_cache/train/coco000000166918_93861.safetensors",
+      "runs/step4/head_cache/train/coco000000250137_93862.safetensors",
+      "runs/step4/head_cache/train/coco000000181816_93863.safetensors",
+      "runs/step4/head_cache/train/coco000000356424_93864.safetensors",
+      "runs/step4/head_cache/train/coco000000427034_93865.safetensors",
+      "runs/step4/head_cache/train/coco000000242946_93866.safetensors",
+      "runs/step4/head_cache/train/coco000000064898_93867.safetensors",
+      "runs/step4/head_cache/train/coco000000295316_93868.safetensors"
+    ],
+    "val": [
+      "runs/step4/head_cache/val/coco000000392722_93869.safetensors",
+      "runs/step4/head_cache/val/coco000000239537_93870.safetensors",
+      "runs/step4/head_cache/val/coco000000110972_93871.safetensors",
+      "runs/step4/head_cache/val/coco000000343315_93872.safetensors",
+      "runs/step4/head_cache/val/coco000000203931_93873.safetensors",
+      "runs/step4/head_cache/val/coco000000179174_93874.safetensors",
+      "runs/step4/head_cache/val/coco000000579307_93875.safetensors",
+      "runs/step4/head_cache/val/coco000000181859_93876.safetensors"
+    ]
+  },
+  "coefficients": [
+    -0.10032371431589127,
+    -0.054137859493494034,
+    -0.5308842062950134,
+    0.3376407027244568,
+    0.0011046546278521419
+  ]
+}

@@ -1,0 +1,1517 @@
+{
+  "rows": [
+    {
+      "id": "coco000000268375",
+      "split": "train",
+      "seed": 93843,
+      "full30_seconds": 17.05025174235925,
+      "total_seconds": 17.539819619152695
+    },
+    {
+      "id": "coco000000163155",
+      "split": "train",
+      "seed": 93839,
+      "full30_seconds": 17.20065323403105,
+      "total_seconds": 17.446020364761353
+    },
+    {
+      "id": "coco000000242946",
+      "split": "train",
+      "seed": 93866,
+      "full30_seconds": 17.50289827492088,
+      "total_seconds": 17.769622251857072
+    },
+    {
+      "id": "coco000000336356",
+      "split": "train",
+      "seed": 61619,
+      "full30_seconds": 17.761940681375563,
+      "total_seconds": 18.034512898884714
+    },
+    {
+      "id": "coco000000530624",
+      "split": "train",
+      "seed": 61762,
+      "full30_seconds": 18.052245657891035,
+      "total_seconds": 18.41547002410516
+    },
+    {
+      "id": "coco000000565776",
+      "split": "train",
+      "seed": 61644,
+      "full30_seconds": 18.30127098876983,
+      "total_seconds": 18.648171826265752
+    },
+    {
+      "id": "coco000000066635",
+      "split": "train",
+      "seed": 61487,
+      "full30_seconds": 18.811576151289046,
+      "total_seconds": 19.084660835098475
+    },
+    {
+      "id": "coco000000203389",
+      "split": "train",
+      "seed": 61754,
+      "full30_seconds": 22.60253226198256,
+      "total_seconds": 22.954004611819983
+    },
+    {
+      "id": "coco000000290081",
+      "split": "train",
+      "seed": 93854,
+      "full30_seconds": 24.537204813212156,
+      "total_seconds": 24.829221670981497
+    },
+    {
+      "id": "coco000000301135",
+      "split": "train",
+      "seed": 93849,
+      "full30_seconds": 19.027241100091487,
+      "total_seconds": 19.28423834592104
+    },
+    {
+      "id": "coco000000313588",
+      "split": "train",
+      "seed": 61669,
+      "full30_seconds": 19.034728427883238,
+      "total_seconds": 19.325900331139565
+    },
+    {
+      "id": "coco000000154000",
+      "split": "train",
+      "seed": 93836,
+      "full30_seconds": 19.36881194403395,
+      "total_seconds": 19.62302231695503
+    },
+    {
+      "id": "coco000000287667",
+      "split": "train",
+      "seed": 61667,
+      "full30_seconds": 25.115505342837423,
+      "total_seconds": 25.395230875816196
+    },
+    {
+      "id": "coco000000527427",
+      "split": "train",
+      "seed": 93845,
+      "full30_seconds": 24.633709612302482,
+      "total_seconds": 24.915694252122194
+    },
+    {
+      "id": "coco000000025057",
+      "split": "train",
+      "seed": 61470,
+      "full30_seconds": 20.930876818019897,
+      "total_seconds": 21.296510826330632
+    },
+    {
+      "id": "coco000000359833",
+      "split": "train",
+      "seed": 61741,
+      "full30_seconds": 19.464751550927758,
+      "total_seconds": 19.736842680722475
+    },
+    {
+      "id": "coco000000475678",
+      "split": "train",
+      "seed": 93850,
+      "full30_seconds": 19.84973880695179,
+      "total_seconds": 20.124837838113308
+    },
+    {
+      "id": "coco000000066038",
+      "split": "train",
+      "seed": 61721,
+      "full30_seconds": 21.611870446242392,
+      "total_seconds": 21.891944773029536
+    },
+    {
+      "id": "coco000000462728",
+      "split": "train",
+      "seed": 61638,
+      "full30_seconds": 22.2311145872809,
+      "total_seconds": 22.581809791270643
+    },
+    {
+      "id": "coco000000053994",
+      "split": "train",
+      "seed": 61562,
+      "full30_seconds": 20.63119943300262,
+      "total_seconds": 20.980957267805934
+    },
+    {
+      "id": "coco000000581482",
+      "split": "train",
+      "seed": 61496,
+      "full30_seconds": 19.69118294818327,
+      "total_seconds": 20.06626569200307
+    },
+    {
+      "id": "coco000000142971",
+      "split": "train",
+      "seed": 61654,
+      "full30_seconds": 20.68806109111756,
+      "total_seconds": 21.03176737204194
+    },
+    {
+      "id": "coco000000160666",
+      "split": "train",
+      "seed": 93860,
+      "full30_seconds": 21.06190080102533,
+      "total_seconds": 21.33030505105853
+    },
+    {
+      "id": "coco000000012120",
+      "split": "train",
+      "seed": 61692,
+      "full30_seconds": 21.82123377919197,
+      "total_seconds": 22.173742064274848
+    },
+    {
+      "id": "coco000000007574",
+      "split": "train",
+      "seed": 93837,
+      "full30_seconds": 20.861146926879883,
+      "total_seconds": 21.136460931040347
+    },
+    {
+      "id": "coco000000206487",
+      "split": "train",
+      "seed": 61649,
+      "full30_seconds": 20.05200242390856,
+      "total_seconds": 20.327843749895692
+    },
+    {
+      "id": "coco000000045070",
+      "split": "train",
+      "seed": 93835,
+      "full30_seconds": 20.84329477697611,
+      "total_seconds": 21.11982540693134
+    },
+    {
+      "id": "coco000000464358",
+      "split": "train",
+      "seed": 61744,
+      "full30_seconds": 20.58865376189351,
+      "total_seconds": 22.762669183779508
+    },
+    {
+      "id": "coco000000516677",
+      "split": "train",
+      "seed": 61701,
+      "full30_seconds": 21.636785913724452,
+      "total_seconds": 21.93491271417588
+    },
+    {
+      "id": "coco000000293390",
+      "split": "train",
+      "seed": 61564,
+      "full30_seconds": 20.900015695020556,
+      "total_seconds": 21.25561033701524
+    },
+    {
+      "id": "coco000000546717",
+      "split": "train",
+      "seed": 61479,
+      "full30_seconds": 20.341248690150678,
+      "total_seconds": 20.617497249040753
+    },
+    {
+      "id": "coco000000246454",
+      "split": "train",
+      "seed": 61522,
+      "full30_seconds": 19.913360038772225,
+      "total_seconds": 20.24286872986704
+    },
+    {
+      "id": "coco000000343149",
+      "split": "train",
+      "seed": 93857,
+      "full30_seconds": 19.866784489247948,
+      "total_seconds": 20.140947309788316
+    },
+    {
+      "id": "coco000000519208",
+      "split": "train",
+      "seed": 61670,
+      "full30_seconds": 20.776923469733447,
+      "total_seconds": 21.115622411947697
+    },
+    {
+      "id": "coco000000023781",
+      "split": "train",
+      "seed": 61485,
+      "full30_seconds": 22.115473575890064,
+      "total_seconds": 22.406388100236654
+    },
+    {
+      "id": "coco000000090108",
+      "split": "train",
+      "seed": 93847,
+      "full30_seconds": 22.95425504213199,
+      "total_seconds": 23.21374110970646
+    },
+    {
+      "id": "coco000000091406",
+      "split": "train",
+      "seed": 61545,
+      "full30_seconds": 21.10003673005849,
+      "total_seconds": 21.398712708614767
+    },
+    {
+      "id": "coco000000012667",
+      "split": "train",
+      "seed": 61682,
+      "full30_seconds": 19.27701957570389,
+      "total_seconds": 20.01029664184898
+    },
+    {
+      "id": "coco000000078823",
+      "split": "train",
+      "seed": 61768,
+      "full30_seconds": 19.549683670978993,
+      "total_seconds": 19.892136957962066
+    },
+    {
+      "id": "coco000000533206",
+      "split": "train",
+      "seed": 61504,
+      "full30_seconds": 19.585503404960036,
+      "total_seconds": 19.92969725281
+    },
+    {
+      "id": "coco000000274460",
+      "split": "train",
+      "seed": 93828,
+      "full30_seconds": 22.458950629923493,
+      "total_seconds": 22.734079079236835
+    },
+    {
+      "id": "coco000000133631",
+      "split": "train",
+      "seed": 61718,
+      "full30_seconds": 23.75993432616815,
+      "total_seconds": 24.084812278859317
+    },
+    {
+      "id": "coco000000392818",
+      "split": "train",
+      "seed": 93833,
+      "full30_seconds": 21.7301260009408,
+      "total_seconds": 22.00030754832551
+    },
+    {
+      "id": "coco000000080671",
+      "split": "train",
+      "seed": 93851,
+      "full30_seconds": 19.554563743062317,
+      "total_seconds": 19.805935711134225
+    },
+    {
+      "id": "coco000000529762",
+      "split": "train",
+      "seed": 61576,
+      "full30_seconds": 19.538787053897977,
+      "total_seconds": 19.892635351978242
+    },
+    {
+      "id": "coco000000462614",
+      "split": "train",
+      "seed": 93856,
+      "full30_seconds": 20.280081924051046,
+      "total_seconds": 20.529484484810382
+    },
+    {
+      "id": "coco000000039551",
+      "split": "train",
+      "seed": 61475,
+      "full30_seconds": 22.887180313002318,
+      "total_seconds": 23.17113013798371
+    },
+    {
+      "id": "coco000000064084",
+      "split": "train",
+      "seed": 61700,
+      "full30_seconds": 22.688939834944904,
+      "total_seconds": 23.03941808314994
+    },
+    {
+      "id": "coco000000521259",
+      "split": "train",
+      "seed": 61720,
+      "full30_seconds": 20.45239804079756,
+      "total_seconds": 20.82596190785989
+    },
+    {
+      "id": "coco000000581615",
+      "split": "train",
+      "seed": 61673,
+      "full30_seconds": 19.26692839199677,
+      "total_seconds": 19.530811163131148
+    },
+    {
+      "id": "coco000000097924",
+      "split": "train",
+      "seed": 61719,
+      "full30_seconds": 19.575094825588167,
+      "total_seconds": 19.857286944054067
+    },
+    {
+      "id": "coco000000455085",
+      "split": "train",
+      "seed": 93840,
+      "full30_seconds": 21.575870883185416,
+      "total_seconds": 21.829150547273457
+    },
+    {
+      "id": "coco000000205105",
+      "split": "train",
+      "seed": 61689,
+      "full30_seconds": 22.94040855113417,
+      "total_seconds": 23.22112627327442
+    },
+    {
+      "id": "coco000000400803",
+      "split": "train",
+      "seed": 61761,
+      "full30_seconds": 23.549566463101655,
+      "total_seconds": 23.82786675915122
+    },
+    {
+      "id": "coco000000534673",
+      "split": "train",
+      "seed": 61746,
+      "full30_seconds": 24.588789648842067,
+      "total_seconds": 24.926358281169087
+    },
+    {
+      "id": "coco000000080932",
+      "split": "train",
+      "seed": 61577,
+      "full30_seconds": 21.00102701317519,
+      "total_seconds": 21.274188505951315
+    },
+    {
+      "id": "coco000000181816",
+      "split": "train",
+      "seed": 93863,
+      "full30_seconds": 19.5083607272245,
+      "total_seconds": 19.783561280928552
+    },
+    {
+      "id": "coco000000343218",
+      "split": "train",
+      "seed": 61625,
+      "full30_seconds": 19.28321548597887,
+      "total_seconds": 19.55052848905325
+    },
+    {
+      "id": "coco000000299609",
+      "split": "train",
+      "seed": 61650,
+      "full30_seconds": 19.0064147580415,
+      "total_seconds": 19.37399246217683
+    },
+    {
+      "id": "coco000000353027",
+      "split": "train",
+      "seed": 61711,
+      "full30_seconds": 18.682071247138083,
+      "total_seconds": 18.956420938950032
+    },
+    {
+      "id": "coco000000294350",
+      "split": "train",
+      "seed": 61520,
+      "full30_seconds": 18.376529114320874,
+      "total_seconds": 18.718948460184038
+    },
+    {
+      "id": "coco000000079408",
+      "split": "train",
+      "seed": 61764,
+      "full30_seconds": 17.891287698876113,
+      "total_seconds": 18.22768251877278
+    },
+    {
+      "id": "coco000000015517",
+      "split": "train",
+      "seed": 93844,
+      "full30_seconds": 17.722969023045152,
+      "total_seconds": 17.98948048381135
+    },
+    {
+      "id": "coco000000434479",
+      "split": "train",
+      "seed": 93821,
+      "full30_seconds": 17.744595122989267,
+      "total_seconds": 17.995167321991175
+    },
+    {
+      "id": "coco000000552902",
+      "split": "train",
+      "seed": 61643,
+      "full30_seconds": 17.71465964568779,
+      "total_seconds": 18.016539794858545
+    },
+    {
+      "id": "coco000000447522",
+      "split": "train",
+      "seed": 61471,
+      "full30_seconds": 17.437243205029517,
+      "total_seconds": 17.702233280055225
+    },
+    {
+      "id": "coco000000303818",
+      "split": "train",
+      "seed": 61592,
+      "full30_seconds": 17.673394966870546,
+      "total_seconds": 18.016103075817227
+    },
+    {
+      "id": "coco000000352900",
+      "split": "train",
+      "seed": 61633,
+      "full30_seconds": 17.75111750792712,
+      "total_seconds": 18.004768918268383
+    },
+    {
+      "id": "coco000000547336",
+      "split": "train",
+      "seed": 61566,
+      "full30_seconds": 17.65890068700537,
+      "total_seconds": 18.00688349781558
+    },
+    {
+      "id": "coco000000090284",
+      "split": "train",
+      "seed": 61499,
+      "full30_seconds": 17.965258716139942,
+      "total_seconds": 18.23589637503028
+    },
+    {
+      "id": "coco000000190753",
+      "split": "train",
+      "seed": 61532,
+      "full30_seconds": 18.103325929958373,
+      "total_seconds": 18.407463689800352
+    },
+    {
+      "id": "coco000000353518",
+      "split": "train",
+      "seed": 61582,
+      "full30_seconds": 18.688096567988396,
+      "total_seconds": 19.025308716110885
+    },
+    {
+      "id": "coco000000464872",
+      "split": "train",
+      "seed": 93827,
+      "full30_seconds": 19.573840658180416,
+      "total_seconds": 19.844952885992825
+    },
+    {
+      "id": "coco000000551780",
+      "split": "train",
+      "seed": 61646,
+      "full30_seconds": 27.36873058322817,
+      "total_seconds": 27.70216470817104
+    },
+    {
+      "id": "coco000000553094",
+      "split": "train",
+      "seed": 61626,
+      "full30_seconds": 32.456282780040056,
+      "total_seconds": 32.810848782304674
+    },
+    {
+      "id": "coco000000386134",
+      "split": "train",
+      "seed": 61757,
+      "full30_seconds": 19.312344888225198,
+      "total_seconds": 19.592244998086244
+    },
+    {
+      "id": "coco000000490515",
+      "split": "train",
+      "seed": 93829,
+      "full30_seconds": 18.971890761051327,
+      "total_seconds": 19.240055894013494
+    },
+    {
+      "id": "coco000000312192",
+      "split": "train",
+      "seed": 61490,
+      "full30_seconds": 19.709376468788832,
+      "total_seconds": 20.044053091667593
+    },
+    {
+      "id": "coco000000168883",
+      "split": "train",
+      "seed": 93848,
+      "full30_seconds": 25.870884721167386,
+      "total_seconds": 26.151302215643227
+    },
+    {
+      "id": "coco000000127182",
+      "split": "train",
+      "seed": 61510,
+      "full30_seconds": 26.156916335225105,
+      "total_seconds": 26.486963341012597
+    },
+    {
+      "id": "coco000000571857",
+      "split": "train",
+      "seed": 93830,
+      "full30_seconds": 22.220082477666438,
+      "total_seconds": 22.51379505265504
+    },
+    {
+      "id": "coco000000253835",
+      "split": "train",
+      "seed": 93846,
+      "full30_seconds": 18.702103777322918,
+      "total_seconds": 18.960923272185028
+    },
+    {
+      "id": "coco000000001993",
+      "split": "train",
+      "seed": 61769,
+      "full30_seconds": 18.97854296816513,
+      "total_seconds": 19.250215970911086
+    },
+    {
+      "id": "coco000000232489",
+      "split": "train",
+      "seed": 61623,
+      "full30_seconds": 20.094491771422327,
+      "total_seconds": 20.36736431904137
+    },
+    {
+      "id": "coco000000374369",
+      "split": "train",
+      "seed": 61666,
+      "full30_seconds": 27.28839372470975,
+      "total_seconds": 27.637687760870904
+    },
+    {
+      "id": "coco000000287347",
+      "split": "train",
+      "seed": 61549,
+      "full30_seconds": 27.37139306263998,
+      "total_seconds": 27.681577526032925
+    },
+    {
+      "id": "coco000000410735",
+      "split": "train",
+      "seed": 61555,
+      "full30_seconds": 18.946927262935787,
+      "total_seconds": 19.242586181033403
+    },
+    {
+      "id": "coco000000484404",
+      "split": "train",
+      "seed": 61542,
+      "full30_seconds": 18.596295912284404,
+      "total_seconds": 18.896498122252524
+    },
+    {
+      "id": "coco000000119445",
+      "split": "train",
+      "seed": 61679,
+      "full30_seconds": 18.973088099155575,
+      "total_seconds": 19.263110478874296
+    },
+    {
+      "id": "coco000000153632",
+      "split": "train",
+      "seed": 61707,
+      "full30_seconds": 22.879176400136203,
+      "total_seconds": 23.133241270668805
+    },
+    {
+      "id": "coco000000553990",
+      "split": "train",
+      "seed": 61508,
+      "full30_seconds": 29.4403471830301,
+      "total_seconds": 29.74435267597437
+    },
+    {
+      "id": "coco000000090956",
+      "split": "train",
+      "seed": 61668,
+      "full30_seconds": 21.597723024897277,
+      "total_seconds": 21.863159799017012
+    },
+    {
+      "id": "coco000000377723",
+      "split": "train",
+      "seed": 61641,
+      "full30_seconds": 18.919156038202345,
+      "total_seconds": 19.216352950781584
+    },
+    {
+      "id": "coco000000370818",
+      "split": "train",
+      "seed": 61631,
+      "full30_seconds": 18.67757194628939,
+      "total_seconds": 18.950149663258344
+    },
+    {
+      "id": "coco000000493864",
+      "split": "train",
+      "seed": 61756,
+      "full30_seconds": 19.21510031912476,
+      "total_seconds": 19.547963122837245
+    },
+    {
+      "id": "coco000000322944",
+      "split": "train",
+      "seed": 61580,
+      "full30_seconds": 20.019780887290835,
+      "total_seconds": 20.286612284835428
+    },
+    {
+      "id": "coco000000488710",
+      "split": "train",
+      "seed": 61515,
+      "full30_seconds": 23.695096584036946,
+      "total_seconds": 24.00183415785432
+    },
+    {
+      "id": "coco000000015746",
+      "split": "train",
+      "seed": 61736,
+      "full30_seconds": 23.173410451970994,
+      "total_seconds": 23.47318904940039
+    },
+    {
+      "id": "coco000000458410",
+      "split": "train",
+      "seed": 61551,
+      "full30_seconds": 20.71507314266637,
+      "total_seconds": 21.022847560234368
+    },
+    {
+      "id": "coco000000160012",
+      "split": "train",
+      "seed": 61695,
+      "full30_seconds": 19.464677383191884,
+      "total_seconds": 19.738847821950912
+    },
+    {
+      "id": "coco000000340894",
+      "split": "train",
+      "seed": 61709,
+      "full30_seconds": 19.141293676104397,
+      "total_seconds": 19.426975616253912
+    },
+    {
+      "id": "coco000000134882",
+      "split": "train",
+      "seed": 61728,
+      "full30_seconds": 18.736134042032063,
+      "total_seconds": 19.101917068939656
+    },
+    {
+      "id": "coco000000183709",
+      "split": "train",
+      "seed": 61635,
+      "full30_seconds": 18.142739629838616,
+      "total_seconds": 18.397817040327936
+    },
+    {
+      "id": "coco000000111207",
+      "split": "train",
+      "seed": 61655,
+      "full30_seconds": 17.860985883977264,
+      "total_seconds": 18.129364898893982
+    },
+    {
+      "id": "coco000000414510",
+      "split": "train",
+      "seed": 61525,
+      "full30_seconds": 17.849713975097984,
+      "total_seconds": 18.16228874027729
+    },
+    {
+      "id": "coco000000382734",
+      "split": "train",
+      "seed": 93838,
+      "full30_seconds": 17.44874529680237,
+      "total_seconds": 17.700992695055902
+    },
+    {
+      "id": "coco000000001268",
+      "split": "train",
+      "seed": 61680,
+      "full30_seconds": 17.597810365259647,
+      "total_seconds": 17.948109528049827
+    },
+    {
+      "id": "coco000000119516",
+      "split": "train",
+      "seed": 61500,
+      "full30_seconds": 17.562963735312223,
+      "total_seconds": 17.826320472173393
+    },
+    {
+      "id": "coco000000275198",
+      "split": "train",
+      "seed": 61570,
+      "full30_seconds": 17.65567182423547,
+      "total_seconds": 17.934645276051015
+    },
+    {
+      "id": "coco000000250137",
+      "split": "train",
+      "seed": 93862,
+      "full30_seconds": 17.51057332288474,
+      "total_seconds": 17.762630552984774
+    },
+    {
+      "id": "coco000000415194",
+      "split": "train",
+      "seed": 61552,
+      "full30_seconds": 17.82507492415607,
+      "total_seconds": 18.14874174911529
+    },
+    {
+      "id": "coco000000331075",
+      "split": "train",
+      "seed": 61533,
+      "full30_seconds": 17.969578687101603,
+      "total_seconds": 18.247668284922838
+    },
+    {
+      "id": "coco000000402519",
+      "split": "train",
+      "seed": 61600,
+      "full30_seconds": 18.229115105699748,
+      "total_seconds": 18.486941530834883
+    },
+    {
+      "id": "coco000000410456",
+      "split": "train",
+      "seed": 61674,
+      "full30_seconds": 18.706132099032402,
+      "total_seconds": 19.05187712237239
+    },
+    {
+      "id": "coco000000430286",
+      "split": "train",
+      "seed": 61681,
+      "full30_seconds": 19.365364705678076,
+      "total_seconds": 19.636988963000476
+    },
+    {
+      "id": "coco000000365208",
+      "split": "train",
+      "seed": 61731,
+      "full30_seconds": 25.97854536678642,
+      "total_seconds": 26.260397532954812
+    },
+    {
+      "id": "coco000000037751",
+      "split": "train",
+      "seed": 61690,
+      "full30_seconds": 34.77614543726668,
+      "total_seconds": 35.14326402172446
+    },
+    {
+      "id": "coco000000211825",
+      "split": "train",
+      "seed": 61767,
+      "full30_seconds": 24.566947987303138,
+      "total_seconds": 24.886952170170844
+    },
+    {
+      "id": "coco000000196759",
+      "split": "train",
+      "seed": 61661,
+      "full30_seconds": 21.230593343265355,
+      "total_seconds": 21.50768029084429
+    },
+    {
+      "id": "coco000000187513",
+      "split": "train",
+      "seed": 61688,
+      "full30_seconds": 23.886464106850326,
+      "total_seconds": 24.237914338242263
+    },
+    {
+      "id": "coco000000527695",
+      "split": "train",
+      "seed": 61651,
+      "full30_seconds": 21.913257931359112,
+      "total_seconds": 22.206876000855118
+    },
+    {
+      "id": "coco000000064898",
+      "split": "train",
+      "seed": 93867,
+      "full30_seconds": 19.5537539110519,
+      "total_seconds": 19.807288865093142
+    },
+    {
+      "id": "coco000000233139",
+      "split": "train",
+      "seed": 61748,
+      "full30_seconds": 20.293377751018852,
+      "total_seconds": 20.56114109000191
+    },
+    {
+      "id": "coco000000576566",
+      "split": "train",
+      "seed": 61676,
+      "full30_seconds": 21.229675319045782,
+      "total_seconds": 21.514781828038394
+    },
+    {
+      "id": "coco000000343706",
+      "split": "train",
+      "seed": 61652,
+      "full30_seconds": 22.008062296081334,
+      "total_seconds": 22.338193571195006
+    },
+    {
+      "id": "coco000000345261",
+      "split": "train",
+      "seed": 61573,
+      "full30_seconds": 21.09080402320251,
+      "total_seconds": 21.37739576632157
+    },
+    {
+      "id": "coco000000352760",
+      "split": "train",
+      "seed": 93831,
+      "full30_seconds": 19.537920177914202,
+      "total_seconds": 19.820230992976576
+    },
+    {
+      "id": "coco000000180560",
+      "split": "train",
+      "seed": 61697,
+      "full30_seconds": 19.52600575098768,
+      "total_seconds": 19.79697732673958
+    },
+    {
+      "id": "coco000000090891",
+      "split": "train",
+      "seed": 61630,
+      "full30_seconds": 20.635002441704273,
+      "total_seconds": 21.0202744663693
+    },
+    {
+      "id": "coco000000350148",
+      "split": "train",
+      "seed": 61548,
+      "full30_seconds": 25.43911744421348,
+      "total_seconds": 25.728345185983926
+    },
+    {
+      "id": "coco000000427034",
+      "split": "train",
+      "seed": 93865,
+      "full30_seconds": 28.966311139054596,
+      "total_seconds": 29.259064682759345
+    },
+    {
+      "id": "coco000000034205",
+      "split": "train",
+      "seed": 61687,
+      "full30_seconds": 19.78162342403084,
+      "total_seconds": 20.05029530497268
+    },
+    {
+      "id": "coco000000389812",
+      "split": "train",
+      "seed": 93841,
+      "full30_seconds": 19.512994448188692,
+      "total_seconds": 19.7710740622133
+    },
+    {
+      "id": "coco000000132116",
+      "split": "train",
+      "seed": 61614,
+      "full30_seconds": 20.264723024796695,
+      "total_seconds": 20.610777434892952
+    },
+    {
+      "id": "coco000000338191",
+      "split": "train",
+      "seed": 93824,
+      "full30_seconds": 24.473480278160423,
+      "total_seconds": 24.760651556309313
+    },
+    {
+      "id": "coco000000017182",
+      "split": "train",
+      "seed": 61750,
+      "full30_seconds": 24.97038598684594,
+      "total_seconds": 25.27738448791206
+    },
+    {
+      "id": "coco000000312720",
+      "split": "train",
+      "seed": 93822,
+      "full30_seconds": 22.513623698148876,
+      "total_seconds": 22.78377137426287
+    },
+    {
+      "id": "coco000000378244",
+      "split": "train",
+      "seed": 93842,
+      "full30_seconds": 19.471489424817264,
+      "total_seconds": 19.727662082295865
+    },
+    {
+      "id": "coco000000166918",
+      "split": "train",
+      "seed": 93861,
+      "full30_seconds": 19.636969454120845,
+      "total_seconds": 19.89568594796583
+    },
+    {
+      "id": "coco000000310622",
+      "split": "train",
+      "seed": 61575,
+      "full30_seconds": 20.768586750142276,
+      "total_seconds": 21.02600975893438
+    },
+    {
+      "id": "coco000000407518",
+      "split": "train",
+      "seed": 61579,
+      "full30_seconds": 20.825645129662007,
+      "total_seconds": 21.083179956302047
+    },
+    {
+      "id": "coco000000581206",
+      "split": "train",
+      "seed": 61521,
+      "full30_seconds": 19.559142529964447,
+      "total_seconds": 19.838573071174324
+    },
+    {
+      "id": "coco000000476119",
+      "split": "train",
+      "seed": 61597,
+      "full30_seconds": 19.09289767500013,
+      "total_seconds": 19.38326263613999
+    },
+    {
+      "id": "coco000000252332",
+      "split": "train",
+      "seed": 61620,
+      "full30_seconds": 18.98166281124577,
+      "total_seconds": 19.27118078386411
+    },
+    {
+      "id": "coco000000478286",
+      "split": "train",
+      "seed": 61604,
+      "full30_seconds": 18.539165194146335,
+      "total_seconds": 18.817872221115977
+    },
+    {
+      "id": "coco000000013659",
+      "split": "train",
+      "seed": 93823,
+      "full30_seconds": 18.290065633133054,
+      "total_seconds": 18.542466449085623
+    },
+    {
+      "id": "coco000000284623",
+      "split": "train",
+      "seed": 61506,
+      "full30_seconds": 18.04373370204121,
+      "total_seconds": 18.329391602426767
+    },
+    {
+      "id": "coco000000231747",
+      "split": "train",
+      "seed": 93834,
+      "full30_seconds": 17.918461044318974,
+      "total_seconds": 18.167302240151912
+    },
+    {
+      "id": "coco000000249550",
+      "split": "train",
+      "seed": 61659,
+      "full30_seconds": 17.513561519794166,
+      "total_seconds": 17.794105835724622
+    },
+    {
+      "id": "coco000000206025",
+      "split": "train",
+      "seed": 61493,
+      "full30_seconds": 17.658982621040195,
+      "total_seconds": 17.934008269105107
+    },
+    {
+      "id": "coco000000085772",
+      "split": "train",
+      "seed": 93855,
+      "full30_seconds": 17.612262475304306,
+      "total_seconds": 17.864267629105598
+    },
+    {
+      "id": "coco000000074200",
+      "split": "train",
+      "seed": 61569,
+      "full30_seconds": 17.69729818496853,
+      "total_seconds": 17.950427564792335
+    },
+    {
+      "id": "coco000000446522",
+      "split": "train",
+      "seed": 61755,
+      "full30_seconds": 17.797184953000396,
+      "total_seconds": 18.065027047879994
+    },
+    {
+      "id": "coco000000276434",
+      "split": "train",
+      "seed": 61501,
+      "full30_seconds": 17.94525831611827,
+      "total_seconds": 18.19688486214727
+    },
+    {
+      "id": "coco000000210299",
+      "split": "train",
+      "seed": 61605,
+      "full30_seconds": 18.166686204262078,
+      "total_seconds": 18.43852602178231
+    },
+    {
+      "id": "coco000000161925",
+      "split": "train",
+      "seed": 61599,
+      "full30_seconds": 18.386629988905042,
+      "total_seconds": 18.6455704648979
+    },
+    {
+      "id": "coco000000107226",
+      "split": "train",
+      "seed": 61715,
+      "full30_seconds": 18.809926045127213,
+      "total_seconds": 19.09412021189928
+    },
+    {
+      "id": "coco000000105014",
+      "split": "train",
+      "seed": 61640,
+      "full30_seconds": 22.65211963839829,
+      "total_seconds": 23.022492890711874
+    },
+    {
+      "id": "coco000000389532",
+      "split": "train",
+      "seed": 61612,
+      "full30_seconds": 30.88622835604474,
+      "total_seconds": 31.243402977008373
+    },
+    {
+      "id": "coco000000043737",
+      "split": "train",
+      "seed": 61717,
+      "full30_seconds": 32.653533262200654,
+      "total_seconds": 32.99397646030411
+    },
+    {
+      "id": "coco000000490470",
+      "split": "train",
+      "seed": 61760,
+      "full30_seconds": 23.573931307066232,
+      "total_seconds": 23.88373282086104
+    },
+    {
+      "id": "coco000000398905",
+      "split": "train",
+      "seed": 61722,
+      "full30_seconds": 22.110026463866234,
+      "total_seconds": 22.458104291930795
+    },
+    {
+      "id": "coco000000578922",
+      "split": "train",
+      "seed": 93825,
+      "full30_seconds": 20.60894022276625,
+      "total_seconds": 20.881609781179577
+    },
+    {
+      "id": "coco000000383842",
+      "split": "train",
+      "seed": 93832,
+      "full30_seconds": 19.806264969985932,
+      "total_seconds": 20.05796722183004
+    },
+    {
+      "id": "coco000000356505",
+      "split": "train",
+      "seed": 93858,
+      "full30_seconds": 21.862206246703863,
+      "total_seconds": 22.137118950951844
+    },
+    {
+      "id": "coco000000301421",
+      "split": "train",
+      "seed": 61702,
+      "full30_seconds": 23.85076437983662,
+      "total_seconds": 24.18791186483577
+    },
+    {
+      "id": "coco000000389451",
+      "split": "train",
+      "seed": 61529,
+      "full30_seconds": 23.343334789853543,
+      "total_seconds": 23.62989655090496
+    },
+    {
+      "id": "coco000000286523",
+      "split": "train",
+      "seed": 61716,
+      "full30_seconds": 21.84719878481701,
+      "total_seconds": 22.11900073615834
+    },
+    {
+      "id": "coco000000120584",
+      "split": "train",
+      "seed": 61601,
+      "full30_seconds": 21.221107928082347,
+      "total_seconds": 21.49545984296128
+    },
+    {
+      "id": "coco000000343937",
+      "split": "train",
+      "seed": 61770,
+      "full30_seconds": 21.407571746967733,
+      "total_seconds": 21.728391139768064
+    },
+    {
+      "id": "coco000000526256",
+      "split": "train",
+      "seed": 61536,
+      "full30_seconds": 21.39189080754295,
+      "total_seconds": 21.682413921691477
+    },
+    {
+      "id": "coco000000188465",
+      "split": "train",
+      "seed": 93853,
+      "full30_seconds": 21.910051561892033,
+      "total_seconds": 22.16755688423291
+    },
+    {
+      "id": "coco000000290833",
+      "split": "train",
+      "seed": 61524,
+      "full30_seconds": 22.5300194718875,
+      "total_seconds": 22.835817311890423
+    },
+    {
+      "id": "coco000000276707",
+      "split": "train",
+      "seed": 93859,
+      "full30_seconds": 22.606638027355075,
+      "total_seconds": 22.8759085717611
+    },
+    {
+      "id": "coco000000051938",
+      "split": "train",
+      "seed": 61530,
+      "full30_seconds": 21.86453417688608,
+      "total_seconds": 22.20338142104447
+    },
+    {
+      "id": "coco000000050165",
+      "split": "train",
+      "seed": 61495,
+      "full30_seconds": 22.040602596942335,
+      "total_seconds": 22.32458427315578
+    },
+    {
+      "id": "coco000000560371",
+      "split": "train",
+      "seed": 61678,
+      "full30_seconds": 20.54515933804214,
+      "total_seconds": 20.926048099063337
+    },
+    {
+      "id": "coco000000064499",
+      "split": "train",
+      "seed": 61526,
+      "full30_seconds": 20.991269177757204,
+      "total_seconds": 21.264115613885224
+    },
+    {
+      "id": "coco000000295316",
+      "split": "train",
+      "seed": 93868,
+      "full30_seconds": 20.898854177910835,
+      "total_seconds": 21.171233733184636
+    },
+    {
+      "id": "coco000000297343",
+      "split": "train",
+      "seed": 61591,
+      "full30_seconds": 20.46801481442526,
+      "total_seconds": 20.720379589591175
+    },
+    {
+      "id": "coco000000232348",
+      "split": "train",
+      "seed": 61502,
+      "full30_seconds": 19.913114932365716,
+      "total_seconds": 20.210005492903292
+    },
+    {
+      "id": "coco000000335427",
+      "split": "train",
+      "seed": 61565,
+      "full30_seconds": 19.410759474616498,
+      "total_seconds": 19.67117411736399
+    },
+    {
+      "id": "coco000000166642",
+      "split": "train",
+      "seed": 61653,
+      "full30_seconds": 18.85568536678329,
+      "total_seconds": 19.139411034062505
+    },
+    {
+      "id": "coco000000077460",
+      "split": "train",
+      "seed": 61476,
+      "full30_seconds": 18.622502504847944,
+      "total_seconds": 18.944525429978967
+    },
+    {
+      "id": "coco000000330790",
+      "split": "train",
+      "seed": 61613,
+      "full30_seconds": 18.45537060406059,
+      "total_seconds": 18.793369980994612
+    },
+    {
+      "id": "coco000000315492",
+      "split": "train",
+      "seed": 61512,
+      "full30_seconds": 18.14533990295604,
+      "total_seconds": 18.534568284172565
+    },
+    {
+      "id": "coco000000058636",
+      "split": "train",
+      "seed": 93826,
+      "full30_seconds": 17.921864092350006,
+      "total_seconds": 18.206196035724133
+    },
+    {
+      "id": "coco000000000885",
+      "split": "train",
+      "seed": 61772,
+      "full30_seconds": 17.742557213176042,
+      "total_seconds": 18.01630544103682
+    },
+    {
+      "id": "coco000000356424",
+      "split": "train",
+      "seed": 93864,
+      "full30_seconds": 17.54805166181177,
+      "total_seconds": 17.81705573759973
+    },
+    {
+      "id": "coco000000088265",
+      "split": "train",
+      "seed": 61734,
+      "full30_seconds": 17.71289533097297,
+      "total_seconds": 18.040539138950408
+    },
+    {
+      "id": "coco000000441442",
+      "split": "train",
+      "seed": 61571,
+      "full30_seconds": 17.71428678976372,
+      "total_seconds": 17.997061426751316
+    },
+    {
+      "id": "coco000000456496",
+      "split": "train",
+      "seed": 93852,
+      "full30_seconds": 17.849952599033713,
+      "total_seconds": 18.10413031000644
+    },
+    {
+      "id": "coco000000378454",
+      "split": "val",
+      "seed": 61453,
+      "full30_seconds": 17.91198473609984,
+      "total_seconds": 18.179178988095373
+    },
+    {
+      "id": "coco000000257896",
+      "split": "val",
+      "seed": 61454,
+      "full30_seconds": 18.159766278695315,
+      "total_seconds": 18.409955237992108
+    },
+    {
+      "id": "coco000000421757",
+      "split": "val",
+      "seed": 61455,
+      "full30_seconds": 18.43325143167749,
+      "total_seconds": 18.685537396930158
+    },
+    {
+      "id": "coco000000283412",
+      "split": "val",
+      "seed": 61456,
+      "full30_seconds": 18.9948085648939,
+      "total_seconds": 19.245209735818207
+    },
+    {
+      "id": "coco000000492282",
+      "split": "val",
+      "seed": 61457,
+      "full30_seconds": 22.057380322832614,
+      "total_seconds": 22.33546913228929
+    },
+    {
+      "id": "coco000000369771",
+      "split": "val",
+      "seed": 61458,
+      "full30_seconds": 31.751065431162715,
+      "total_seconds": 32.02779878489673
+    },
+    {
+      "id": "coco000000001000",
+      "split": "val",
+      "seed": 61459,
+      "full30_seconds": 31.250411342363805,
+      "total_seconds": 31.573275097180158
+    },
+    {
+      "id": "coco000000192670",
+      "split": "val",
+      "seed": 61460,
+      "full30_seconds": 23.422921598888934,
+      "total_seconds": 23.707419073209167
+    },
+    {
+      "id": "coco000000418281",
+      "split": "val",
+      "seed": 61461,
+      "full30_seconds": 22.620564020238817,
+      "total_seconds": 22.895043367054313
+    },
+    {
+      "id": "coco000000166165",
+      "split": "val",
+      "seed": 61462,
+      "full30_seconds": 22.353294719941914,
+      "total_seconds": 22.611999912187457
+    },
+    {
+      "id": "coco000000516173",
+      "split": "val",
+      "seed": 61463,
+      "full30_seconds": 19.83362850965932,
+      "total_seconds": 20.09904532926157
+    },
+    {
+      "id": "coco000000170116",
+      "split": "val",
+      "seed": 61464,
+      "full30_seconds": 21.572996411006898,
+      "total_seconds": 21.8259932002984
+    },
+    {
+      "id": "coco000000511599",
+      "split": "val",
+      "seed": 61465,
+      "full30_seconds": 23.70947471819818,
+      "total_seconds": 23.96822206908837
+    },
+    {
+      "id": "coco000000288042",
+      "split": "val",
+      "seed": 61466,
+      "full30_seconds": 22.669849381782115,
+      "total_seconds": 22.930003846995533
+    },
+    {
+      "id": "coco000000161879",
+      "split": "val",
+      "seed": 61467,
+      "full30_seconds": 21.285497365053743,
+      "total_seconds": 21.54088070988655
+    },
+    {
+      "id": "coco000000206218",
+      "split": "val",
+      "seed": 61468,
+      "full30_seconds": 20.108953699003905,
+      "total_seconds": 20.365535210818052
+    },
+    {
+      "id": "coco000000392722",
+      "split": "val",
+      "seed": 93869,
+      "full30_seconds": 21.288347566965967,
+      "total_seconds": 21.571068526711315
+    },
+    {
+      "id": "coco000000239537",
+      "split": "val",
+      "seed": 93870,
+      "full30_seconds": 23.539353976026177,
+      "total_seconds": 23.79674254497513
+    },
+    {
+      "id": "coco000000110972",
+      "split": "val",
+      "seed": 93871,
+      "full30_seconds": 23.045894063077867,
+      "total_seconds": 23.305433833040297
+    },
+    {
+      "id": "coco000000343315",
+      "split": "val",
+      "seed": 93872,
+      "full30_seconds": 21.571416610851884,
+      "total_seconds": 21.861555863171816
+    },
+    {
+      "id": "coco000000203931",
+      "split": "val",
+      "seed": 93873,
+      "full30_seconds": 21.006746797822416,
+      "total_seconds": 21.263729106634855
+    },
+    {
+      "id": "coco000000179174",
+      "split": "val",
+      "seed": 93874,
+      "full30_seconds": 20.287117729894817,
+      "total_seconds": 20.560192733071744
+    },
+    {
+      "id": "coco000000579307",
+      "split": "val",
+      "seed": 93875,
+      "full30_seconds": 21.709734446834773,
+      "total_seconds": 21.965560457203537
+    },
+    {
+      "id": "coco000000181859",
+      "split": "val",
+      "seed": 93876,
+      "full30_seconds": 24.03937765583396,
+      "total_seconds": 24.314725179225206
+    }
+  ],
+  "mean_seconds": 20.800195734529687
+}

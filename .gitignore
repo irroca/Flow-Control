@@ -45,3 +45,5 @@ __pycache__/
 !/results/phase3/train/conv.safetensors
 **/blind/
 **/grid_blind/
+!/results/refined/heads/*.safetensors
+*.egg-info/
