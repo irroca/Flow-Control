@@ -138,8 +138,10 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(pipe.pipe.controlnet.times, [])
 
     def test_legacy_text_key(self):
-        from phase2.encode import key
-        self.assertEqual(text_key("test prompt"), key("test prompt"))
+        self.assertEqual(
+            str(text_key("test prompt")),
+            "cache/phase2_text/d224bb5b3bb155057e3ac85270ac7eb74f7b4a30e83d972555c8537e21412597.safetensors",
+        )
 
 
 

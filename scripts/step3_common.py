@@ -42,8 +42,8 @@ def ref_jobs():
 
 def baseline(jobs):
     expected = {(c["id"], s, a) for c, s in jobs for a in CALLS}
-    with (OUT / "phase4_baseline_rows.csv").open(newline="") as file:
-        rows = [r for r in csv.DictReader(file) if r["ref30"] == "True"]
+    with (OUT / "final_phase4_rows.csv").open(newline="") as file:
+        rows = [r for r in csv.DictReader(file) if r["ref30"] == "True" and r["arm"] in CALLS]
     if len(rows) != len(expected) or {key(r) for r in rows} != expected:
         raise ValueError("Missing or duplicate baseline rows")
     return {key(r): r for r in rows}

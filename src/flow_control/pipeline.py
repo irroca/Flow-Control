@@ -45,9 +45,9 @@ class Prepared:
 
 
 def text_key(prompt: str, root: Path = Path(".")) -> Path:
-    """The encoder file itself is part of the frozen Phase 2 cache namespace."""
+    """Preserve the frozen text-cache namespace from the original encoder contract."""
     digest = sha256((root / "configs/base.lock.json").read_bytes())
-    digest.update((root / "phase2/encode.py").read_bytes())
+    digest.update((root / "configs/text_cache_encode.py").read_bytes())
     digest.update(prompt.encode())
     return root / "cache/phase2_text" / (digest.hexdigest() + ".safetensors")
 

@@ -135,8 +135,8 @@ def run():
     selection = json.loads((OUT / "step4b_selection.json").read_bytes())
     if fingerprint(ADAPTER) != selection["digest"]:
         raise ValueError("Wrong adapter")
-    with (OUT / "step4b_ref30_rows.csv").open() as f:
-        reference = {key(r): r["image_hash"] for r in csv.DictReader(f)}
+    with (OUT / "final_phase4_rows.csv").open() as f:
+        reference = {key(r): r["image_hash"] for r in csv.DictReader(f) if r["ref30"] == "True"}
     pipe = FlowControlPipeline()
     base = pipe.pipe.transformer
     lora = merged(ADAPTER).pipe.transformer.cpu()

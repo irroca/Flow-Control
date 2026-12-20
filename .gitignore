@@ -39,11 +39,7 @@ __pycache__/
 *.pth
 *.ckpt
 *.safetensors
-!/results/phase3/train/linear.safetensors
-!/results/phase3/train/point.safetensors
-!/results/phase3/train/cache.safetensors
-!/results/phase3/train/conv.safetensors
+!/results/refined/heads/*.safetensors
 **/blind/
 **/grid_blind/
-!/results/refined/heads/*.safetensors
 *.egg-info/
